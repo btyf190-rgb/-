@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>مذاكرة الرياضيات</title>
-<meta name="claude:search" content="Arabic right-to-left math study site that solves and explains four secondary-school worksheets: inverse and radical functions, functions and inequalities, matrices, polynomials. Browse questions one at a time, try an option, show or hide a full step-by-step solution, and take a shuffled mock final exam that marks answers and explains each mistake, and review a law sheet and common mistakes. Highlighter yellow and ballpoint blue on white. موقع مذاكرة رياضيات، حل أوراق عمل.">
+<meta name="claude:search" content="Arabic right-to-left math study site that solves and explains four secondary-school worksheets: inverse and radical functions, functions and inequalities, matrices, polynomials. Browse questions one at a time, try an option, show or hide a full step-by-step solution, and take a shuffled mock final exam that marks answers and explains each mistake, solve the open-ended questions separately and self-mark, and review a law sheet and common mistakes. Highlighter yellow and ballpoint blue on white. موقع مذاكرة رياضيات، حل أوراق عمل.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
 <style>
@@ -32,7 +32,7 @@ nav{display:flex;gap:18px}nav a{font-weight:500;border-bottom:4px solid transpar
 main{min-height:80vh;padding-bottom:60px}
 footer{border-top:2px solid var(--ink);padding:20px 0;color:var(--soft);font-size:15px}
 </style>
-<header><div class="wrap"><a class="brand" href="#home">مذاكرة الرياضيات</a><nav aria-label="الأقسام"><a href="#home">الأوراق</a><a href="#exam">الاختبار</a><a href="#laws">القوانين</a><a href="#mistakes">الأخطاء</a></nav></div></header>
+<header><div class="wrap"><a class="brand" href="#home">مذاكرة الرياضيات</a><nav aria-label="الأقسام"><a href="#home">الأوراق</a><a href="#exam">الاختبار</a><a href="#essay">المقالي</a><a href="#laws">القوانين</a><a href="#mistakes">الأخطاء</a></nav></div></header>
 <style>
 .hero{background:var(--hero);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:26px 26px}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center;padding-block:36px}
@@ -88,6 +88,7 @@ svg{display:block;width:100%;height:auto}
 .opts .sel{border-color:var(--blue);background:var(--panel);box-shadow:inset 0 0 0 2px var(--blue)}.opts button:disabled{cursor:default;color:inherit}
 .strip .g{border-color:var(--ok);background:var(--okbg);color:var(--ok)}.strip .b{border-color:var(--red);background:var(--redbg);color:var(--red)}
 .strip button{flex:none;min-width:44px;height:44px;border:1px solid var(--line);background:var(--bg);font-weight:500}.strip button.done{border-color:var(--blue);color:var(--blue);background:var(--panel)}.strip button[aria-current]{background:var(--fill);color:#fff;border-color:var(--fill)}
+.res textarea{display:block;width:100%;min-height:96px;margin-top:6px;padding:10px 12px;font:inherit;font-size:17px;color:inherit;background:var(--bg);border:1.5px solid var(--soft);resize:vertical}.res label{display:block;margin-top:14px;font-weight:700}.mark .btn[aria-pressed=true]{background:var(--fill);color:#fff;border-color:var(--fill)}
 .score{background:var(--hero);padding:28px 0}.score b{display:block;font:700 clamp(48px,14vw,84px)/1.1 Alexandria,Tahoma,sans-serif}
 .res{border:2px solid var(--ink);margin-top:18px}.res>h3{padding:8px 14px;border-bottom:2px solid var(--ink);background:var(--mark)}.res>div{padding:14px}.res .say{margin-top:10px}.res details{margin-top:12px}.res summary{cursor:pointer;font-weight:700;color:var(--blue);min-height:44px;display:flex;align-items:center}
 </style>
@@ -2009,7 +2010,7 @@ const PIC={
  tri:()=>[plot(-5,4,-4,4.5,k=>k.poly([[-3,3],[2,3],[2,-3],[-3,-3]],'none','var(--ink)')+k.poly([[2,3],[1,-3],[-3,1]],sh,'var(--blue)')+k.dot(2,3,'A(2,3)',-4,-10,undefined,'middle')+k.dot(1,-3,'B(1,−3)',0,20,undefined,'middle')+k.dot(-3,1,'C(−3,1)',-6,-10,undefined,'end')+k.txt(-1.7,2.25,'5')+k.txt(1.72,-.6,'3')+k.txt(-1.7,-1.9,'8')+k.txt(-.8,.35,'14'),'المثلث داخل مستطيل محيط'),'المستطيل $5 \\times 6 = 30$ ناقص المثلثات الثلاثة $5 + 3 + 8 = 16$ يساوي $14$']};
 /* ---------- الصفحات ---------- */
 const dig=n=>`<b class="ltr">${n}</b>`,LET=['أ','ب','ج','د','و'];
-function home(){app.innerHTML=`<section class="hero"><div class="wrap"><div><h1>أربع أوراق عمل، وكل سؤال مشروح خطوة بخطوة</h1><p>حاول أولًا، ثم أظهر الحل. في كل سؤال ستجد القانون، وسبب اختياره، والتعويض، وطريقة التأكد.</p><a class="btn" style="margin-top:16px" href="#exam">ابدأ الاختبار الشامل</a></div>${PIC.quad()[0]}</div></section>
+function home(){app.innerHTML=`<section class="hero"><div class="wrap"><div><h1>أربع أوراق عمل، وكل سؤال مشروح خطوة بخطوة</h1><p>حاول أولًا، ثم أظهر الحل. في كل سؤال ستجد القانون، وسبب اختياره، والتعويض، وطريقة التأكد.</p><a class="btn" style="margin-top:16px" href="#exam">ابدأ الاختبار الشامل</a> <a class="btn" style="margin-top:16px" href="#essay">الأسئلة المقالية</a></div>${PIC.quad()[0]}</div></section>
 <div class="wrap sec"><h2>الأوراق</h2><div class="sheets">${Object.entries(W).map(([k,w])=>`<a class="sheet" href="#${k}"><h3>${w.t}</h3><div>${w.s.map(s=>`${s[0].replace(/^.*: /,'')} (${s[1].length})`).join('، ')}<br><small>${w.t===w.f?'ورقة الواجب كاملة':'ملف '+w.f}<br>فهمت ${cnt(w)} من ${w.all.length} سؤالًا</small><div class="bar"><i style="width:${cnt(w)/w.all.length*100}%"></i></div></div></a>`).join('')}</div></div>
 <div class="wrap sec"><h2>ملاحظات على نص الأوراق</h2><ul>
 <li>${T('ورقة الواجب، السؤال الثالث من الاختيار: $x$ في المتباينة الثانية أُضيفت بخط اليد، والرسم يؤكدها.')}</li>
@@ -2064,6 +2065,8 @@ const item=id=>{const q=Q[id],e=EXAM[id];if(e)return{q,t:e.q||q.q,o:e.o.map(([t,
  if(q.kind==='tf')return{q,t:q.q,tf:1,o:[{t:'صح',r:q.why},{t:'خطأ',r:q.why}],right:+q.ok?0:1};return{q,t:q.q,o:q.o,right:+q.ok-1}};
 if(ex&&!(Array.isArray(ex.ids)&&ex.ids.length&&ex.ids.every(id=>AT[id]&&ex.ord?.[id])))ex=null;
 const good=id=>ex.ans[id]===item(id).right;
+/* الأسئلة المقالية لها قسم مستقل، والاختبار الشامل لما يقدر الموقع يصححه */
+const ESSAY=ALL.filter(x=>Q[x.id].kind==='open'),AUTO=ALL.filter(x=>Q[x.id].kind!=='open');
 function begin(ids,mode){ex={ids:mix(ids),ord:{},ans:{},i:0,mode,end:0};for(const id of ex.ids){const x=item(id),n=x.o.map((_,i)=>i);ex.ord[id]=x.tf?n:mix(n)}keep();exam()}
 const optT=(x,i)=>x.o[i].t.replace(/^المجال \$/,'المجال $');
 function why(id){const x=item(id),a=ex.ans[id],ok=a===x.right,q=x.q;
@@ -2090,10 +2093,10 @@ ${shown?`<div class="sec" style="padding-top:14px"><h2>${good(id)?'إجابة ص
   document.getElementById('yes').onclick=close;document.getElementById('no').onclick=()=>go(ex.ids.findIndex(i=>ex.ans[i]==null));document.getElementById('ask').scrollIntoView({block:'center'})};
  const c=app.querySelector('.strip [aria-current]'),st=c.parentElement,r=c.getBoundingClientRect(),s=st.getBoundingClientRect();st.scrollLeft+=r.left+r.width/2-s.left-s.width/2}
 function examStart(){app.innerHTML=`<div class="wrap sec"><h1>الاختبار الشامل</h1><p>أسئلة الأوراق الأربع مخلوطة مثل الاختبار النهائي، وترتيب الخيارات يتغير كل مرة. إجاباتك تُحفظ لو خرجت ورجعت.</p>
-<form id="f"><fieldset class="pick"><legend>عدد الأسئلة</legend><label><input type="radio" id="n-all" name="n" value="all" checked><span>كل الأسئلة (${ALL.length})<small>مراجعة كاملة لكل المنهج في الأوراق</small></span></label><label><input type="radio" id="n-20" name="n" value="20"><span>اختبار سريع (20)<small>خمسة أسئلة من كل ورقة</small></span></label></fieldset>
+<form id="f"><fieldset class="pick"><legend>عدد الأسئلة</legend><label><input type="radio" id="n-all" name="n" value="all" checked><span>كل الأسئلة (${AUTO.length})<small>كل أسئلة الاختيار والمزاوجة وصح أو خطأ</small></span></label><label><input type="radio" id="n-20" name="n" value="20"><span>اختبار سريع (20)<small>خمسة أسئلة من كل ورقة</small></span></label></fieldset>
 <fieldset class="pick"><legend>متى تشوف التصحيح؟</legend><label><input type="radio" id="m-end" name="m" value="end" checked><span>بعد التسليم<small>مثل الاختبار الحقيقي: الدرجة والشرح في النهاية</small></span></label><label><input type="radio" id="m-now" name="m" value="now"><span>بعد كل سؤال<small>تعرف غلطتك وحلها على طول</small></span></label></fieldset>
-<button class="btn" id="go">ابدأ الاختبار</button></form><p class="crumb">الأسئلة المقالية حوّلناها هنا إلى اختيار من متعدد عشان يقدر الموقع يصححها.</p></div>`;
- document.getElementById('f').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);begin(d.get('n')==='all'?ALL.map(x=>x.id):Object.values(W).flatMap(w=>mix(w.all).slice(0,5).map(x=>x.id)),d.get('m'));scrollTo(0,0)}}
+<button class="btn" id="go">ابدأ الاختبار</button></form><p class="crumb">الأسئلة المقالية (${ESSAY.length}) لها <a href="#essay">قسم لحالها</a>.</p></div>`;
+ document.getElementById('f').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);begin(d.get('n')==='all'?AUTO.map(x=>x.id):Object.keys(W).flatMap(k=>mix(AUTO.filter(x=>x.k===k)).slice(0,5).map(x=>x.id)),d.get('m'));scrollTo(0,0)}}
 function examEnd(){const bad=ex.ids.filter(id=>!good(id)),ok=ex.ids.length-bad.length,n=ex.ids.length,p=Math.round(ok/n*100);
  const by=Object.entries(W).map(([k,w])=>{const a=ex.ids.filter(id=>AT[id].k===k);return[w.t,a.filter(good).length,a.length]}).filter(x=>x[2]);
  const card=id=>`<article class="res"><h3>${src(id)}</h3><div>${T(item(id).t)}${Q[id].fig?`<img class="fig" src="${FIG[Q[id].fig]}" alt="الشكل المرفق في ورقة العمل">`:''}${why(id)}</div></article>`;
@@ -2102,8 +2105,27 @@ function examEnd(){const bad=ex.ids.filter(id=>!good(id)),ok=ex.ids.length-bad.l
 <div class="act" style="margin-top:24px">${bad.length?`<button class="btn" type="button" id="again">أعد الأسئلة الخاطئة (${bad.length})</button>`:''}<button class="btn alt" type="button" id="new">اختبار جديد</button></div></div>
 <div class="wrap sec"><h2>${bad.length?`أخطاؤك وحلها (${bad.length})`:'ممتاز، ما عندك ولا خطأ'}</h2>${bad.map(card).join('')}</div>`;
  const m=ex.mode;if(bad.length)document.getElementById('again').onclick=()=>{begin(bad,m);scrollTo(0,0)};document.getElementById('new').onclick=()=>{ex=null;keep();examStart();scrollTo(0,0)}}
+/* ---------- الأسئلة المقالية ---------- */
+let es={};try{es=JSON.parse(localStorage.getItem('math-essay'))||{}}catch{}
+const keepE=()=>{try{localStorage.setItem('math-essay',JSON.stringify(es))}catch{}};
+function essay(){
+ app.innerHTML=`<div class="wrap sec"><h1>الأسئلة المقالية</h1><p>حل السؤال بنفسك على ورقة أو في المربع، ثم أظهر الحل وصحح لنفسك. حلك يُحفظ على جهازك.</p><p id="tot" style="margin-top:12px;font-weight:700"></p><div class="bar"><i id="totb"></i></div>
+${ESSAY.map(({id,href},i)=>{const q=Q[id];return`<article class="res" id="es-${id}"><h3>السؤال ${i+1}: ${q.topic}</h3><div>${T(q.q)}${q.fig?`<img class="fig" src="${FIG[q.fig]}" alt="الشكل المرفق في ورقة العمل">`:''}
+<label for="t-${id}">حلك</label><textarea id="t-${id}" data-id="${id}" dir="auto" placeholder="اكتب خطوات حلك هنا"></textarea>
+<div class="act"><button class="btn" type="button" data-show="${id}" aria-expanded="false" aria-controls="s-${id}">أظهر الحل</button></div>
+<div class="sol" id="s-${id}" hidden><section class="law" style="margin-top:0"><h3>${q.ln}</h3>${q.law?T(q.law):''}</section>${q.p.length?`<section><h3>خطوات الحل</h3><ol>${q.p.map(x=>`<li>${T(x)}</li>`).join('')}</ol></section>`:''}<section><h3>الحل بالتفصيل</h3>${ul([...q.s,...q.c],'calc')}</section>
+<section class="ans"><h3>الإجابة النهائية</h3>${q.a.map(x=>`<p>${T(x)}</p>`).join('')}</section><section><h3>كيف نتأكد؟</h3><p>${T(q.k)}</p></section>
+<section><h3>قارن حلك: كيف كان؟</h3><div class="act mark" style="margin:6px 0"><button class="btn alt" type="button" data-m="1" data-id="${id}">حليته صح</button><button class="btn alt" type="button" data-m="0" data-id="${id}">غلطت فيه</button></div></section></div>
+<a href="#${href}">افتح الشرح الكامل للسؤال</a></div></article>`}).join('')}
+<div class="act" style="margin-top:24px"><button class="btn alt" type="button" id="es-reset">ابدأ المقالي من جديد</button></div></div>`;
+ const $=i=>document.getElementById(i),upd=()=>{const v=ESSAY.map(x=>es[x.id]?.m),ok=v.filter(x=>x===1).length,no=v.filter(x=>x===0).length;$('tot').textContent=`صح ${ok}، غلط ${no}، باقي ${ESSAY.length-ok-no} من ${ESSAY.length}`;$('totb').style.width=(ok+no)/ESSAY.length*100+'%';
+  for(const b of app.querySelectorAll('[data-m]'))b.setAttribute('aria-pressed',es[b.dataset.id]?.m===+b.dataset.m)};
+ for(const t of app.querySelectorAll('textarea')){t.value=es[t.dataset.id]?.t||'';t.oninput=()=>{(es[t.dataset.id]??={}).t=t.value;keepE()}}
+ for(const b of app.querySelectorAll('[data-show]'))b.onclick=()=>{const d=$('s-'+b.dataset.show);d.hidden=!d.hidden;b.textContent=d.hidden?'أظهر الحل':'أخفِ الحل';b.setAttribute('aria-expanded',!d.hidden)};
+ for(const b of app.querySelectorAll('[data-m]'))b.onclick=()=>{(es[b.dataset.id]??={}).m=+b.dataset.m;keepE();upd()};
+ $('es-reset').onclick=e=>{const b=e.target;if(!b.dataset.sure){b.dataset.sure=1;b.textContent='اضغط مرة ثانية لمسح حلولك';return}es={};keepE();essay();scrollTo(0,0)};upd()}
 function route(){const h=location.hash.slice(1)||'home',m=h.match(/^(w[1-4])(?:-(\d+))?$/);
- if(m&&m[2]&&W[m[1]].all[m[2]-1])question(m[1],+m[2]);else if(m)paper(m[1]);else if(h==='exam')exam();else if(h==='laws')laws();else if(h==='mistakes')mistakes();else home();
+ if(m&&m[2]&&W[m[1]].all[m[2]-1])question(m[1],+m[2]);else if(m)paper(m[1]);else if(h==='exam')exam();else if(h==='essay')essay();else if(h==='laws')laws();else if(h==='mistakes')mistakes();else home();
  for(const a of document.querySelectorAll('nav a')){const t=a.hash.slice(1);if(t===h||(t==='home'&&(m||h==='home')))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
  scrollTo(0,0)}
 addEventListener('hashchange',route);
