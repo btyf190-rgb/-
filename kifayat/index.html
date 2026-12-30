@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>مذاكرة الكفايات اللغوية</title>
-<meta name="claude:search" content="Arabic right-to-left study site for secondary-school language skills (grammar, spelling, reading and scientific writing). Seven lessons with their rules, questions to try one at a time with a full explanation, a shuffled mock exam that marks answers and explains mistakes, open questions to self-mark, a rules sheet and common mistakes. Highlighter yellow and ballpoint blue on white. موقع مذاكرة كفايات لغوية، نحو وإملاء.">
+<meta name="claude:search" content="Arabic right-to-left study site for secondary-school language skills (grammar, spelling, reading and scientific writing). Seven lessons with their rules, questions to try one at a time with a full explanation, a shuffled mock exam that opens with short remembrance phrases, marks answers and explains mistakes, open questions to self-mark, a rules sheet and common mistakes. Highlighter yellow and ballpoint blue on white. موقع مذاكرة كفايات لغوية، نحو وإملاء.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
 <style>
 /* نفس لوحة موقع مذاكرة الرياضيات: قلم تظليل أصفر، حبر أزرق، قلم تصحيح أحمر */
@@ -19,15 +19,23 @@ p{margin:0}a{color:var(--blue)}button{font:inherit;color:inherit;cursor:pointer}
 </style></head><body>
 <style>
 header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--ink)}
-header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:20px}
-header a{color:var(--ink);text-decoration:none;min-height:46px;display:inline-flex;align-items:center}
-header .brand{font:700 18px Alexandria,Tahoma,sans-serif}
-nav{display:flex;gap:18px}nav a{font-weight:500;border-bottom:4px solid transparent}nav a[aria-current]{border-color:var(--blue)}
-@media(max-width:640px){header .brand{display:none}nav{width:100%;justify-content:space-between}}
+header .wrap{display:flex;align-items:center;justify-content:space-between;column-gap:20px;min-height:58px}
+header a{color:var(--ink);text-decoration:none}
+header .brand{font:700 18px/1.5 Alexandria,Tahoma,sans-serif}
+nav{display:flex;gap:4px}nav a{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 13px;font-weight:500;border-radius:22px}
+nav svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+nav a:hover{background:var(--panel)}nav a[aria-current]{background:var(--mark);font-weight:700}
+@media(max-width:760px){header .wrap{min-height:50px;justify-content:center}
+nav{position:fixed;inset:auto 0 0;z-index:6;gap:0;background:var(--bg);border-top:2px solid var(--ink);padding:6px 6px 8px}
+nav a{flex:1;flex-direction:column;justify-content:center;gap:1px;padding:3px 0;min-height:54px;font-size:13px;line-height:1.5;border-radius:12px;color:var(--soft)}
+nav svg{width:24px;height:24px}nav a[aria-current]{color:var(--ink)}
+nav .main svg{width:46px;height:46px;padding:11px;margin-top:-25px;border-radius:50%;background:var(--fill);color:#fff;box-shadow:0 0 0 4px var(--bg)}
+nav .main{color:var(--blue);font-weight:700}nav .main[aria-current]{background:none;color:var(--blue)}nav .main[aria-current] svg{box-shadow:0 0 0 4px var(--mark)}
+footer{padding-bottom:104px!important}}
 main{min-height:80vh;padding-bottom:60px}
 footer{border-top:2px solid var(--ink);padding:20px 0;color:var(--soft);font-size:15px}
 </style>
-<header><div class="wrap"><a class="brand" href="#home">مذاكرة الكفايات اللغوية</a><nav aria-label="الأقسام"><a href="#home">الدروس</a><a href="#exam">الاختبار</a><a href="#essay">المقالي</a><a href="#rules">القواعد</a><a href="#mistakes">الأخطاء</a></nav></div></header>
+<header><div class="wrap"><a class="brand" href="#home">مذاكرة الكفايات اللغوية</a><nav aria-label="الأقسام"><a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14"/></svg><span>الدروس</span></a><a href="#rules"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4zM10 8h4"/></svg><span>القواعد</span></a><a href="#exam" class=main><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l5 5L20 6"/></svg><span>الاختبار</span></a><a href="#essay"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19zM13 7l4 4"/></svg><span>المقالي</span></a><a href="#mistakes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4L2.500 20h19zM12 10v4M12 17v.1"/></svg><span>الأخطاء</span></a></nav></div></header>
 <style>
 .hero{background:var(--hero);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:26px 26px}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center;padding-block:36px}
@@ -80,6 +88,9 @@ footer{border-top:2px solid var(--ink);padding:20px 0;color:var(--soft);font-siz
 .mis{border-bottom:1px solid var(--line);padding:16px 0}.mis div{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0}.mis div p{padding:8px 12px}.mis .x{background:var(--redbg)}.mis .v{background:var(--okbg)}
 @media(max-width:600px){.mis div{grid-template-columns:minmax(0,1fr)}}
 .pick{border:0;padding:0;margin:18px 0 0}.pick legend{font-weight:700;padding:0;margin-bottom:8px}.pick label{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border:1.5px solid var(--line);margin-bottom:8px;cursor:pointer}.pick input{width:20px;height:20px;margin:6px 0 0;accent-color:var(--fill);flex:none}.pick small{display:block;color:var(--soft);font-size:15px}.pick label:has(:checked){border-color:var(--blue);background:var(--panel)}
+.dhikr{border:0;padding:0;margin:20px 0 0;display:grid;gap:10px}.dhikr button{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:62px;padding:8px 18px;border:2px solid var(--ink);background:var(--bg);font:700 21px/1.6 Alexandria,Tahoma,sans-serif;text-align:start}
+.dhikr i{flex:none;width:30px;height:30px;border:2px solid var(--blue);border-radius:50%;display:grid;place-items:center;font:700 17px/1 Tahoma,sans-serif;color:transparent}.dhikr [aria-pressed=true]{background:var(--mark)}.dhikr [aria-pressed=true] i{background:var(--fill);border-color:var(--fill);color:#fff}
+.dua{background:var(--panel);padding:14px 18px;margin-top:18px}.dua p{font-size:19px;font-weight:500}
 .score{background:var(--hero);padding:28px 0}.score b{display:block;font:700 clamp(48px,14vw,84px)/1.1 Alexandria,Tahoma,sans-serif}
 .res{border:2px solid var(--ink);margin-top:18px}.res>h3{padding:8px 14px;border-bottom:2px solid var(--ink);background:var(--mark)}.res>div{padding:14px}.res .say{margin-top:10px}.res details{margin-top:12px}.res summary{cursor:pointer;font-weight:700;color:var(--blue);min-height:44px;display:flex;align-items:center}
 .res textarea{display:block;width:100%;min-height:96px;margin-top:6px;padding:10px 12px;font:inherit;font-size:17px;color:inherit;background:var(--bg);border:1.5px solid var(--soft);resize:vertical}.res label{display:block;margin-top:14px;font-weight:700}.mark .btn[aria-pressed=true]{background:var(--fill);color:#fff;border-color:var(--fill)}
@@ -385,7 +396,15 @@ function examStart(){app.innerHTML=`<div class="wrap sec"><h1>الاختبار �
 <form id="f"><fieldset class="pick"><legend>عدد الأسئلة</legend><label><input type="radio" id="n-all" name="n" value="all" checked><span>كل الأسئلة (${AUTO.length})<small>كل أسئلة الاختيار وصح أو خطأ</small></span></label><label><input type="radio" id="n-21" name="n" value="21"><span>اختبار سريع (21)<small>ثلاثة أسئلة من كل درس</small></span></label></fieldset>
 <fieldset class="pick"><legend>متى تشوف التصحيح؟</legend><label><input type="radio" id="m-end" name="m" value="end" checked><span>بعد التسليم<small>مثل الاختبار الحقيقي: الدرجة والشرح في النهاية</small></span></label><label><input type="radio" id="m-now" name="m" value="now"><span>بعد كل سؤال<small>تعرف غلطتك وحلها على طول</small></span></label></fieldset>
 <button class="btn" id="go">ابدأ الاختبار</button></form><p class="crumb">الأسئلة المقالية (${ESSAY.length}) لها <a href="#essay">قسم لحالها</a>.</p></div>`;
- $('f').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);begin((d.get('n')==='all'?AUTO:Object.keys(W).flatMap(k=>mix(AUTO.filter(q=>q.k===k)).slice(0,3))).map(q=>q.id),d.get('m'));scrollTo(0,0)}}
+ $('f').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);dhikr((d.get('n')==='all'?AUTO:Object.keys(W).flatMap(k=>mix(AUTO.filter(q=>q.k===k)).slice(0,3))).map(q=>q.id),d.get('m'));scrollTo(0,0)}}
+/* ---------- أذكار قبل الاختبار ---------- */
+const DHIKR=['سبحان الله','الحمد لله','لا إله إلا الله','الله أكبر','أستغفر الله'];
+function dhikr(ids,mode){app.innerHTML=`<div class="wrap sec"><h1>قبل ما تبدأ، اذكر الله</h1><p>قل كل ذكر واضغط عليه.</p>
+<div class="dhikr">${DHIKR.map(t=>`<button type="button" aria-pressed="false"><span>${t}</span><i aria-hidden="true">✓</i></button>`).join('')}</div>
+<div class="dua"><h3>دعاء التيسير</h3><p>اللهم لا سهل إلا ما جعلته سهلًا، وأنت تجعل الحزن إذا شئت سهلًا.</p></div>
+<div class="act"><button class="btn" type="button" id="bism">بسم الله، ابدأ الاختبار</button></div></div>`;
+ for(const b of app.querySelectorAll('.dhikr button'))b.onclick=()=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');
+ $('bism').onclick=()=>{begin(ids,mode);scrollTo(0,0)}}
 function examEnd(){const n=ex.ids.length,bad=ex.ids.filter(id=>!good(id)),ok=n-bad.length;
  const by=Object.entries(W).map(([k,w])=>{const a=ex.ids.filter(id=>Q[id].k===k);return[w.t,a.filter(good).length,a.length]}).filter(x=>x[2]);
  app.innerHTML=`<section class="score"><div class="wrap"><h1>نتيجتك</h1><b>${Math.round(ok/n*100)}%</b><p>جاوبت صح على ${ok} من ${n}</p></div></section>
