@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>مذاكرة الرياضيات</title>
-<meta name="claude:search" content="Arabic right-to-left math study site that solves and explains four secondary-school worksheets: inverse and radical functions, functions and inequalities, matrices, polynomials. Browse questions one at a time, try an option, show or hide a full step-by-step solution, and take a shuffled mock final exam that marks answers and explains each mistake, solve the open-ended questions separately and self-mark, and review a law sheet and common mistakes. Highlighter yellow and ballpoint blue on white. موقع مذاكرة رياضيات، حل أوراق عمل.">
+<meta name="claude:search" content="Arabic right-to-left math study site that solves and explains four secondary-school worksheets: inverse and radical functions, functions and inequalities, matrices, polynomials. Browse questions one at a time, try an option, show or hide a full step-by-step solution, and take a timed 40-question mock final or a shuffled review test that marks answers and explains each mistake, solve the open-ended questions separately and self-mark, and review a law sheet and common mistakes. Highlighter yellow and ballpoint blue on white. موقع مذاكرة رياضيات، حل أوراق عمل.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
 <style>
@@ -1958,6 +1958,485 @@ c18:{q:R`أوجد ناتج القسمة: $(x^3 + 4x^2 + 3x - 2) \div (x + 2)$`,o
 c19:{o:[[R`$x = 1$ أو $x = -3$`,R`$\frac{-4 \pm 8}{4}$ تعطي $1$ و $-3$.`],[R`$x = -1$ أو $x = 3$`,R`إشارات الحلين معكوسة. بتعويض $-1$: $2 - 4 - 6 = -8 \neq 0$`],[R`$x = 2$ أو $x = -6$`,R`قسمت على 2 بدل $2a = 4$ في القانون العام.`],['لا يوجد حل حقيقي',R`المميز $16 + 48 = 64$ موجب. انتبه: $-4(2)(-6) = +48$.`]]}
 }))(String.raw);
 
+</script><script>
+// الاختبار النهائي المحاكي: 40 سؤالًا جديدًا. في الاختيار الخيار الأول هو الصحيح دائمًا والموقع يخلط الترتيب. ref = السؤال المشابه في الأوراق.
+window.RAW.push(String.raw`
+@n1|mcq|مجموعات الأعداد
+ref= w4-1
+q= العدد $\sqrt{49}$ ينتمي إلى مجموعات الأعداد:
+ln= تصنيف الأعداد الحقيقية
+law= $$N \subset W \subset Z \subset Q \subset R$$
+c= $\sqrt{49} = 7$، والعدد 7 طبيعي، فينتمي إلى كل المجموعات التي تحتوي الطبيعية.
+i= بسّط الجذر أولًا قبل أن تحكم أنه غير نسبي.
+o= $N,\allowbreak W,\allowbreak Z,\allowbreak Q,\allowbreak R$ :: $\sqrt{49} = 7$ عدد طبيعي.
+o= $I, R$ :: 49 مربع كامل، فجذره 7 عدد نسبي.
+o= $Q, R$ فقط :: العدد 7 صحيح وكلي وطبيعي أيضًا.
+o= $Z, Q, R$ فقط :: العدد 7 موجب، فهو كلي وطبيعي أيضًا.
+ok= 1
+@n2|mcq|خصائص الأعداد الحقيقية
+ref= w4-4
+q= النظير الضربي للعدد $-\frac{2}{5}$ هو:
+ln= خاصية النظير الضربي
+law= $$a \cdot \frac{1}{a} = 1$$
+c= نقلب الكسر ونبقي الإشارة: $-\frac{5}{2}$
+c= $-\frac{2}{5} \times -\frac{5}{2} = 1$
+i= الضربي يقلب الكسر ولا يغيّر الإشارة.
+o= $-\frac{5}{2}$ :: حاصل ضربهما يساوي 1.
+o= $\frac{2}{5}$ :: هذا النظير الجمعي، لأن مجموعهما 0.
+o= $\frac{5}{2}$ :: حاصل الضرب $-1$ وليس 1. لا نغيّر الإشارة.
+o= $-\frac{2}{5}$ :: هذا العدد نفسه.
+ok= 1
+@n3|mcq|العلاقات والدوال
+ref= w4-5
+q= أي العلاقات الآتية تمثل دالة؟
+ln= تعريف الدالة
+c= نبحث عن علاقة لا تتكرر فيها قيمة $x$ مع قيمتين مختلفتين لـ $y$.
+i= تكرار $y$ مسموح، وتكرار $x$ بقيم مختلفة ممنوع.
+o= $\{(1,4),\allowbreak(2,4),\allowbreak(3,5)\}$ :: كل $x$ ظهرت مرة واحدة. تكرار 4 في المدى مسموح.
+o= $\{(1,4),\allowbreak(1,5),\allowbreak(3,6)\}$ :: العدد 1 ارتبط بـ 4 و 5.
+o= $\{(2,3),\allowbreak(4,1),\allowbreak(2,7)\}$ :: العدد 2 ارتبط بـ 3 و 7.
+o= $\{(0,1),\allowbreak(0,2),\allowbreak(0,3)\}$ :: العدد 0 ارتبط بثلاث قيم.
+ok= 1
+@n4|mcq|إيجاد قيمة دالة
+ref= w4-9
+q= إذا كانت $f(x) = -2x + 7$ فإن $f(-3)$ تساوي:
+ln= التعويض في الدالة
+law= $$f(x) = -2x + 7$$
+c= $f(-3) = -2(-3) + 7$
+c= $= 6 + 7 = 13$
+i= ضع العدد السالب بين قوسين.
+o= $13$ :: $-2 \times -3 = 6$ ثم $6 + 7 = 13$
+o= $1$ :: حسبت $-2 \times -3$ على أنها $-6$. سالب في سالب موجب.
+o= $-13$ :: الإشارة خاطئة، لأن $6 + 7$ موجب.
+o= $10$ :: نسيت الضرب في 2: حسبت $3 + 7$.
+ok= 1
+@n5|mcq|المجال والمدى
+ref= w4-7
+q= مدى الدالة $f(x) = |x| + 2$ هو:
+ln= مدى دالة القيمة المطلقة
+law= $$|x| \geq 0$$
+c= بما أن $|x| \geq 0$ فإن $|x| + 2 \geq 2$
+i= الإزاحة إلى الأعلى بمقدار 2 ترفع بداية المدى إلى 2.
+o= $\{f(x) \mid f(x) \geq 2\}$ :: أصغر قيمة عند $x = 0$ وهي 2.
+o= جميع الأعداد الحقيقية $R$ :: هذا هو المجال وليس المدى.
+o= $\{f(x) \mid f(x) \geq -2\}$ :: الإزاحة $+2$ إلى الأعلى، وليست إلى الأسفل.
+o= $\{f(x) \mid f(x) > 2\}$ :: القيمة 2 داخلة لأن $f(0) = 2$.
+ok= 1
+@n6|mcq|تمثيل المتباينات بيانيًا
+ref= w4-13
+q= حد المنطقة هو المستقيم $y = 2x - 1$ مرسومًا بخط متقطع، والتظليل أعلاه. المتباينة هي:
+ln= قراءة رسم المتباينة
+c= خط متقطع: لا توجد مساواة، فالرمز $<$ أو $>$
+c= التظليل أعلى: $y$ أكبر، فالرمز $>$
+i= نوع الخط للمساواة، واتجاه التظليل لاتجاه الرمز.
+o= $y > 2x - 1$ :: متقطع وتظليل أعلى.
+o= $y \geq 2x - 1$ :: الرمز $\geq$ يحتاج خطًا متصلًا.
+o= $y < 2x - 1$ :: الرمز $<$ يعني تظليلًا أسفل الحد.
+o= $y \leq 2x - 1$ :: يحتاج خطًا متصلًا وتظليلًا أسفل الحد.
+ok= 1
+@n7|mcq|البرمجة الخطية
+ref= w4-11
+q= رؤوس منطقة الحل هي $(0,0)$ و $(4,0)$ و $(3,4)$ و $(0,6)$. القيمة العظمى للدالة $f(x,y) = 5x + 2y$ هي:
+ln= مبدأ الرؤوس
+law= $$f(x,y) = 5x + 2y$$
+c= $f(0,0) = 0$ و $f(4,0) = 20$
+c= $f(3,4) = 15 + 8 = 23$
+c= $f(0,6) = 12$
+i= عوّض بكل الرؤوس ثم قارن.
+o= $23$ :: عند $(3,4)$ وهي أكبر النواتج.
+o= $20$ :: هذه قيمة الدالة عند $(4,0)$، وتوجد قيمة أكبر عند $(3,4)$.
+o= $26$ :: بدّلت المعاملين فحسبت $2(3) + 5(4)$.
+o= $12$ :: هذه قيمة الدالة عند $(0,6)$، وليست الأكبر.
+ok= 1
+@n8|mcq|أنظمة المتباينات الخطية
+ref= w4-14
+q= أي النقاط الآتية تنتمي إلى منطقة حل النظام $y \geq x + 1$ و $y < 4$ ؟
+ln= حل نظام المتباينات
+c= للنقطة $(1,3)$: الأولى $3 \geq 2$ صحيحة، والثانية $3 < 4$ صحيحة.
+i= يجب أن تحقق النقطة كل المتباينات معًا.
+o= $(1,3)$ :: تحقق المتباينتين معًا.
+o= $(3,2)$ :: الأولى $2 \geq 4$ خاطئة.
+o= $(2,5)$ :: تحقق الأولى، لكن $5 < 4$ خاطئة.
+o= $(0,4)$ :: تحقق الأولى، لكن $4 < 4$ خاطئة لأن الرمز بلا مساواة.
+ok= 1
+@n9|mcq|رتبة المصفوفة
+ref= w2-1
+q= رتبة المصفوفة $\begin{bmatrix}1&2\\3&4\\5&6\end{bmatrix}$ هي:
+ln= رتبة المصفوفة
+law= $$m \times n$$
+c= عدد الصفوف 3، وعدد الأعمدة 2
+i= الصفوف أولًا ثم الأعمدة.
+o= $3 \times 2$ :: ثلاثة صفوف وعمودان.
+o= $2 \times 3$ :: عكست الترتيب. الصفوف تُكتب أولًا.
+o= $3 \times 3$ :: عدد الأعمدة 2 وليس 3.
+o= $6 \times 1$ :: العدد 6 هو عدد العناصر.
+ok= 1
+@n10|mcq|طرح المصفوفات
+ref= w2-3
+q= ناتج $\begin{bmatrix}4&-1\\2&5\end{bmatrix} - \begin{bmatrix}1&3\\-2&6\end{bmatrix}$ هو:
+ln= طرح المصفوفات
+c= $4 - 1 = 3$ و $-1 - 3 = -4$
+c= $2 - (-2) = 4$ و $5 - 6 = -1$
+i= انتبه عند طرح العدد السالب: يتحول إلى جمع.
+o= $\begin{bmatrix}3&-4\\4&-1\end{bmatrix}$ :: كل عنصر طُرح من نظيره.
+o= $\begin{bmatrix}5&2\\0&11\end{bmatrix}$ :: هذا ناتج الجمع وليس الطرح.
+o= $\begin{bmatrix}3&-4\\0&-1\end{bmatrix}$ :: الخطأ في $2 - (-2)$: الناتج 4 وليس 0.
+o= $\begin{bmatrix}3&2\\4&-1\end{bmatrix}$ :: الخطأ في $-1 - 3$: الناتج $-4$ وليس 2.
+ok= 1
+@n11|mcq|رتبة ناتج الضرب
+ref= w2-5
+q= رتبة المصفوفة الناتجة من $\underline{A}_{3 \times 5} \cdot \underline{B}_{5 \times 4}$ هي:
+ln= رتبة حاصل الضرب
+law= $$\underline{A}_{m \times r} \cdot \underline{B}_{r \times t} = \underline{(AB)}_{m \times t}$$
+c= الداخليان $5 = 5$ فالضرب ممكن، والخارجيان 3 و 4
+i= الداخليان للشرط، والخارجيان للناتج.
+o= $3 \times 4$ :: البعدان الخارجيان بالترتيب.
+o= $5 \times 5$ :: هذان البعدان الداخليان، وهما للشرط فقط.
+o= $4 \times 3$ :: عكست الترتيب.
+o= $3 \times 5$ :: هذه رتبة $\underline{A}$ فقط.
+ok= 1
+@n12|mcq|ضرب المصفوفات
+ref= w2-7
+q= ناتج $\begin{bmatrix}1&2\\3&4\end{bmatrix} \cdot \begin{bmatrix}2&0\\1&5\end{bmatrix}$ هو:
+ln= ضرب صف في عمود
+c= الصف 1: $1(2) + 2(1) = 4$ و $1(0) + 2(5) = 10$
+c= الصف 2: $3(2) + 4(1) = 10$ و $3(0) + 4(5) = 20$
+i= صف من الأولى في عمود من الثانية ثم اجمع.
+o= $\begin{bmatrix}4&10\\10&20\end{bmatrix}$ :: كل عنصر من صف في عمود.
+o= $\begin{bmatrix}2&0\\3&20\end{bmatrix}$ :: ضربت العناصر المتناظرة، وهذه ليست طريقة ضرب المصفوفات.
+o= $\begin{bmatrix}2&4\\16&22\end{bmatrix}$ :: هذا ناتج الضرب بالترتيب المعكوس. الضرب ليس إبداليًا.
+o= $\begin{bmatrix}3&2\\4&9\end{bmatrix}$ :: هذا ناتج الجمع.
+ok= 1
+@n13|mcq|المحددات
+ref= w2-8
+q= قيمة المحددة $\begin{vmatrix}6&2\\-3&4\end{vmatrix}$ تساوي:
+ln= محددة الدرجة الثانية
+law= $$\begin{vmatrix}a&b\\c&d\end{vmatrix} = ad - cb$$
+c= $6(4) - (-3)(2)$
+c= $= 24 + 6 = 30$
+i= طرح السالب يصير جمعًا.
+o= $30$ :: $24 - (-6) = 30$
+o= $18$ :: حسبت $24 - 6$ ونسيت أن $-3 \times 2 = -6$.
+o= $24$ :: هذا القطر الرئيس فقط.
+o= $-30$ :: عكست ترتيب الطرح: القطر الرئيس يأتي أولًا.
+ok= 1
+@n14|mcq|مساحة المثلث بالمحددات
+ref= w2-9
+q= مساحة المثلث الذي رؤوسه $(0,0)$ و $(6,0)$ و $(0,4)$ بالوحدات المربعة هي:
+ln= مساحة المثلث بالمحددات
+law= $$A = \frac{1}{2}\left|\,\begin{vmatrix}a&b&1\\c&d&1\\e&f&1\end{vmatrix}\,\right|$$
+c= قيمة المحددة: $6 \times 4 = 24$
+c= $\frac{1}{2} \times 24 = 12$
+i= لا تنسَ النصف والقيمة المطلقة.
+o= $12$ :: نصف القيمة المطلقة للمحددة 24.
+o= $24$ :: هذه قيمة المحددة، ونسيت الضرب في $\frac{1}{2}$.
+o= $-12$ :: المساحة لا تكون سالبة.
+o= $10$ :: جمعت الضلعين $6 + 4$.
+ok= 1
+@n15|mcq|قاعدة كرامر
+ref= w2-12
+q= حل النظام $2x + y = 7$ و $x - y = 2$ باستعمال قاعدة كرامر هو:
+ln= قاعدة كرامر
+law= $$x = \frac{\begin{vmatrix}m&b\\n&g\end{vmatrix}}{|C|} \quad , \quad y = \frac{\begin{vmatrix}a&m\\f&n\end{vmatrix}}{|C|}$$
+c= $|C| = 2(-1) - 1(1) = -3$
+c= $x = \frac{7(-1) - 2(1)}{-3} = \frac{-9}{-3} = 3$
+c= $y = \frac{2(2) - 1(7)}{-3} = \frac{-3}{-3} = 1$
+i= تحقق بالتعويض في المعادلتين معًا.
+o= $(3,1)$ :: يحقق المعادلتين: $6 + 1 = 7$ و $3 - 1 = 2$
+o= $(1,3)$ :: بدّلت $x$ و $y$. بالتعويض: $2 + 3 = 5 \neq 7$
+o= $(7,2)$ :: هذان الثابتان في الطرف الأيمن وليسا الحل.
+o= $(-3,-1)$ :: الإشارات خاطئة. بالتعويض: $-6 - 1 = -7 \neq 7$
+ok= 1
+@n16|mcq|الأعداد التخيلية
+ref= w3-1
+q= أبسط صورة للعدد $\sqrt{-50}$ هي:
+ln= الجذر التربيعي لعدد سالب
+law= $$\sqrt{-b} = \sqrt{b} \cdot i$$
+c= $\sqrt{-50} = \sqrt{-1 \cdot 25 \cdot 2}$
+c= $= 5\sqrt{2}\,i$
+i= أخرج $i$ أولًا، ثم أكبر مربع كامل.
+o= $5\sqrt{2}\,i$ :: مربعه $25 \times 2 \times (-1) = -50$
+o= $25\sqrt{2}\,i$ :: نسيت أخذ جذر 25.
+o= $-5\sqrt{2}$ :: السالب داخل الجذر يعطي $i$ وليس إشارة سالبة خارجه.
+o= $2\sqrt{5}\,i$ :: مربعه $-20$ وليس $-50$.
+ok= 1
+@n17|mcq|ضرب الأعداد المركبة
+ref= w3-2
+q= ناتج $(2 + 3i)(1 - i)$ هو:
+ln= ضرب الأعداد المركبة
+law= $$i^2 = -1$$
+c= $2 - 2i + 3i - 3i^2$
+c= $-3i^2 = +3$
+c= $= 2 + 3 + i = 5 + i$
+i= بعد الفك استبدل $i^2$ بـ $-1$.
+o= $5 + i$ :: $2 + 3 = 5$ و $-2i + 3i = i$
+o= $-1 + i$ :: اعتبرت $i^2 = 1$ فطرحت 3 بدل جمعها.
+o= $2 - 3i$ :: ضربت الأول في الأول والثاني في الثاني فقط.
+o= $5 - 5i$ :: الخطأ في جمع $-2i + 3i$، والناتج $i$.
+ok= 1
+@n18|mcq|المميز وأنواع الجذور
+ref= w3-7
+q= جذرا المعادلة $2x^2 - 3x + 5 = 0$ هما:
+ln= المميز
+law= $$b^2 - 4ac$$
+c= $(-3)^2 - 4(2)(5) = 9 - 40 = -31$
+c= المميز سالب، فالجذران مركبان مترافقان.
+i= إشارة المميز تكفي لمعرفة النوع دون حل المعادلة.
+o= مركبان مترافقان :: المميز $-31$ سالب.
+o= حقيقيان نسبيان :: يحتاج مميزًا موجبًا ومربعًا كاملًا.
+o= حقيقيان غير نسبيين :: يحتاج مميزًا موجبًا.
+o= جذر حقيقي مكرر :: يحتاج مميزًا يساوي صفرًا.
+ok= 1
+@n19|mcq|حل المعادلة التربيعية
+ref= w3-19
+q= حلا المعادلة $x^2 - 5x + 6 = 0$ هما:
+ln= التحليل وخاصية الضرب الصفري
+law= $$ab = 0 \Rightarrow a = 0 \text{ or } b = 0$$
+c= $(x - 2)(x - 3) = 0$
+c= $x = 2$ أو $x = 3$
+i= إشارة الجذر عكس إشارة العدد داخل القوس.
+o= $2, 3$ :: مجموعهما 5 وحاصل ضربهما 6.
+o= $-2, -3$ :: بتعويض $-2$: $4 + 10 + 6 = 20 \neq 0$
+o= $1, 6$ :: حاصل ضربهما 6، لكن مجموعهما 7 وليس 5.
+o= $-1, 6$ :: مجموعهما 5، لكن حاصل ضربهما $-6$.
+ok= 1
+@n20|mcq|درجة كثيرة الحدود
+ref= w3-10
+q= درجة كثيرة الحدود $5x^2 - 7x^6 + x^3$ ومعاملها الرئيس هما:
+ln= الدرجة والمعامل الرئيس
+c= بالترتيب التنازلي: $-7x^6 + x^3 + 5x^2$
+i= رتّب تنازليًا أولًا، وخذ المعامل بإشارته.
+o= الدرجة 6، والمعامل $-7$ :: أكبر أس 6 ومعامله $-7$.
+o= الدرجة 2، والمعامل 5 :: أخذت الحد الأول المكتوب، والحدود غير مرتبة.
+o= الدرجة 6، والمعامل 7 :: نسيت إشارة المعامل.
+o= الدرجة 3، والمعامل 1 :: العدد 3 ليس أكبر أس.
+ok= 1
+@n21|mcq|قسمة كثيرة حدود على وحيدة حد
+ref= w3-9
+q= أبسط صورة للعبارة $\frac{6x^3y - 9x^2y^2}{3xy}$ هي:
+ln= القسمة على وحيدة حد
+law= $$\frac{x^m}{x^n} = x^{m-n}$$
+c= $\frac{6x^3y}{3xy} = 2x^2$
+c= $\frac{9x^2y^2}{3xy} = 3xy$
+i= المعاملات تُقسم، والأسس تُطرح.
+o= $2x^2 - 3xy$ :: كل حد قُسم على $3xy$.
+o= $3x^2 - 6xy$ :: طرحت المعاملات بدل قسمتها.
+o= $2x^4y^2 - 3x^3y^3$ :: جمعت الأسس، وفي القسمة نطرحها.
+o= $2x^2 - 3$ :: اختفى $xy$ من الحد الثاني، وناتجه $3xy$.
+ok= 1
+@n22|mcq|القسمة التركيبية
+ref= w3-18
+q= ناتج $(x^3 - 2x^2 - 5x + 6) \div (x - 1)$ هو:
+ln= القسمة التركيبية
+c= $r = 1$ والمعاملات $1, -2, -5, 6$
+c= $$\begin{array}{r|rrrr} 1 & 1 & -2 & -5 & 6 \\ & & 1 & -1 & -6 \\ \hline & 1 & -1 & -6 & 0 \end{array}$$
+c= الناتج $x^2 - x - 6$ والباقي 0
+i= $x - 1$ تعطي $r = 1$، والناتج يبدأ بدرجة أقل بواحد.
+o= $x^2 - x - 6$ :: المعاملات $1, -1, -6$ والباقي 0.
+o= $x^2 - 3x - 2$ والباقي 8 :: استعملت $r = -1$، والصحيح $r = 1$.
+o= $x^2 + x - 6$ :: الخطأ في $-2 + 1 = -1$ وليس $1$.
+o= $x^3 - x^2 - 6x$ :: درجة الناتج أقل بواحد، فتبدأ من $x^2$.
+ok= 1
+@n23|mcq|قراءة التمثيل البياني لكثيرة حدود
+ref= w3-17
+q= طرف منحنى الدالة الأيسر يتجه إلى الأسفل، والأيمن إلى الأعلى، ويقطع المحور $x$ في ثلاث نقاط. إذن:
+ln= سلوك طرفي كثيرة الحدود
+c= الطرفان في اتجاهين مختلفين، فالدرجة فردية.
+c= عدد مرات قطع المحور $x$ هو عدد الأصفار الحقيقية: 3
+i= مختلفان يعني فردية، ومتشابهان يعني زوجية.
+o= الدرجة فردية، والأصفار الحقيقية 3 :: اتجاهان مختلفان وثلاثة تقاطعات.
+o= الدرجة زوجية، والأصفار الحقيقية 3 :: الزوجية يتجه طرفاها في الاتجاه نفسه.
+o= الدرجة فردية، والأصفار الحقيقية 1 :: عدد التقاطعات مع المحور 3.
+o= الدرجة زوجية، والأصفار الحقيقية 2 :: الطرفان مختلفان، والتقاطعات 3.
+ok= 1
+@n24|mcq|العمليات على الدوال
+ref= w1-1
+q= إذا كان $f(x) = x^2 + 1$ و $g(x) = 3x - 2$ فإن $(f - g)(x)$ تساوي:
+ln= طرح دالتين
+law= $$(f-g)(x) = f(x) - g(x)$$
+c= $x^2 + 1 - (3x - 2)$
+c= $= x^2 + 1 - 3x + 2 = x^2 - 3x + 3$
+i= وزع السالب على كل حدود الدالة الثانية.
+o= $x^2 - 3x + 3$ :: $1 + 2 = 3$ بعد توزيع السالب.
+o= $x^2 + 3x - 1$ :: هذا ناتج الجمع.
+o= $x^2 - 3x - 1$ :: نسيت توزيع السالب على $-2$.
+o= $x^2 + 3x + 3$ :: لم تغيّر إشارة $3x$.
+ok= 1
+@n25|mcq|تركيب الدوال
+ref= w1-2
+q= إذا كان $f(x) = 2x + 1$ و $g(x) = x^2$ فإن $(f \circ g)(3)$ تساوي:
+ln= تركيب دالتين
+law= $$(f \circ g)(x) = f(g(x))$$
+c= $g(3) = 3^2 = 9$
+c= $f(9) = 2(9) + 1 = 19$
+i= ابدأ بالدالة الأقرب إلى العدد.
+o= $19$ :: $g$ أولًا ثم $f$.
+o= $49$ :: هذه $(g \circ f)(3)$، لأنك بدأت بـ $f$.
+o= $63$ :: ضربت $f(3) \times g(3)$، والتركيب ليس ضربًا.
+o= $16$ :: جمعت $f(3) + g(3)$، والتركيب ليس جمعًا.
+ok= 1
+@n26|mcq|الدالة العكسية
+ref= w1-12
+q= الدالة العكسية للدالة $f(x) = 2x - 6$ هي:
+ln= إيجاد الدالة العكسية
+c= نبدل: $x = 2y - 6$
+c= $2y = x + 6$
+c= $y = \frac{1}{2}x + 3$
+i= اعكس العمليات بترتيب معكوس: اجمع 6 ثم اقسم على 2.
+o= $f^{-1}(x) = \frac{1}{2}x + 3$ :: تركيبها مع $f$ يعطي $x$.
+o= $f^{-1}(x) = \frac{1}{2x - 6}$ :: هذا مقلوب الدالة وليس معكوسها.
+o= $f^{-1}(x) = -2x + 6$ :: غيّرت الإشارات فقط، والعكس يعني عكس العمليات.
+o= $f^{-1}(x) = \frac{1}{2}x - 3$ :: عكس طرح 6 هو جمع 6، فالثابت $+3$.
+ok= 1
+@n27|mcq|مجال دالة الجذر التربيعي
+ref= w1-4
+q= مجال الدالة $f(x) = \sqrt{2x - 10}$ هو:
+ln= مجال دالة الجذر التربيعي
+law= $$\sqrt{A} \in R \;\Leftrightarrow\; A \geq 0$$
+c= $2x - 10 \geq 0$
+c= $2x \geq 10 \Rightarrow x \geq 5$
+i= ما تحت الجذر أكبر من أو يساوي صفرًا.
+o= $\{x \mid x \geq 5\}$ :: حل المتباينة $2x - 10 \geq 0$
+o= $\{x \mid x > 5\}$ :: القيمة 5 مسموحة لأن $\sqrt{0} = 0$
+o= $\{x \mid x \geq -5\}$ :: الإشارة خاطئة: ننقل $-10$ فتصبح $+10$.
+o= $\{x \mid x \geq 10\}$ :: نسيت القسمة على 2.
+ok= 1
+@n28|mcq|إنطاق المقام
+ref= w1-5
+q= أبسط صورة للعبارة $\frac{1}{\sqrt{5} - 2}$ هي:
+ln= الضرب في مرافق المقام
+law= $$(\sqrt{a} - b)(\sqrt{a} + b) = a - b^2$$
+c= $\frac{1}{\sqrt{5} - 2} \cdot \frac{\sqrt{5} + 2}{\sqrt{5} + 2}$
+c= المقام: $5 - 4 = 1$
+i= المرافق يغيّر الإشارة بين الحدين فقط.
+o= $\sqrt{5} + 2$ :: المقام أصبح $5 - 4 = 1$
+o= $\sqrt{5} - 2$ :: المقام لا يصعد إلى البسط كما هو. نضرب في المرافق.
+o= $\frac{\sqrt{5} + 2}{9}$ :: جمعت $5 + 4$ في المقام، والصحيح $5 - 4 = 1$.
+o= $\frac{\sqrt{5} + 2}{3}$ :: طرحت $5 - 2$ ونسيت تربيع العدد 2.
+ok= 1
+@n29|mcq|حل المعادلات الجذرية
+ref= w1-7
+q= حل المعادلة $\sqrt{x - 1} + 3 = 8$ هو:
+ln= حل المعادلة الجذرية
+c= $\sqrt{x - 1} = 5$
+c= $x - 1 = 25$
+c= $x = 26$، والتحقق: $\sqrt{25} + 3 = 8$
+i= اعزل، ربّع، حل، تحقق.
+o= $x = 26$ :: $\sqrt{25} + 3 = 8$
+o= $x = 24$ :: طرحت 1 من 25 بدل جمعه.
+o= $x = 6$ :: نسيت تربيع العدد 5.
+o= $x = 122$ :: جمعت 3 مع 8 بدل طرحها عند عزل الجذر.
+ok= 1
+@n30|mcq|الأسس النسبية
+ref= w1-10
+q= قيمة $81^{\ef{3}{4}}$ تساوي:
+ln= الأس النسبي
+law= $$a^{\ef{m}{n}} = (\sqrt[n]{a})^m$$
+c= $\sqrt[4]{81} = 3$ لأن $3^4 = 81$
+c= $3^3 = 27$
+i= المقام جذر والبسط قوة. ابدأ بالجذر لأن الأعداد تصغر.
+o= $27$ :: الجذر الرابع 3 ثم تكعيبه.
+o= $3$ :: هذا الجذر الرابع فقط، ونسيت البسط 3.
+o= $9$ :: هذا الجذر التربيعي للعدد 81.
+o= $60.75$ :: ضربت 81 في $\frac{3}{4}$، والأس ليس ضربًا.
+ok= 1
+@n31|tf|أنظمة المتباينات الخطية
+ref= w4-21
+q= إذا لم توجد منطقة مشتركة بين متباينات النظام فإن مجموعة الحل هي جميع الأعداد الحقيقية.
+ln= حل نظام المتباينات
+why= الحل هو المنطقة المشتركة، فإذا لم توجد فلا يوجد حل.
+i= لا منطقة مشتركة يعني $\varnothing$.
+ok= 0
+a= التصحيح: مجموعة الحل هي $\varnothing$.
+@n32|tf|خصائص الأعداد الحقيقية
+ref= w4-6
+q= العبارة $5(x + 2) = 5x + 10$ توضح خاصية التوزيع.
+ln= خاصية التوزيع
+law= $$a(b+c) = ab + ac$$
+why= العدد 5 ضُرب في كل حد داخل القوس.
+i= التوزيع يشمل كل حدود القوس.
+ok= 1
+a= العدد 5 وُزع على $x$ وعلى 2.
+@n33|tf|النظير الضربي للمصفوفة
+ref= w2-19
+q= للمصفوفة $\begin{bmatrix}2&1\\4&2\end{bmatrix}$ نظير ضربي.
+ln= شرط وجود النظير الضربي
+law= $$ad - cb \neq 0$$
+c= $2(2) - 4(1) = 4 - 4 = 0$
+why= المحددة تساوي صفرًا، فلا يوجد نظير ضربي.
+i= احسب المحددة أولًا.
+ok= 0
+a= التصحيح: لا يوجد لها نظير ضربي لأن محددتها صفر.
+@n34|tf|أنواع المصفوفات
+ref= w2-13
+q= ضرب أي مصفوفة مربعة في مصفوفة الوحدة (من الرتبة نفسها) يعطي المصفوفة نفسها.
+ln= مصفوفة الوحدة
+law= $$\underline{A} \cdot \underline{I} = \underline{A}$$
+why= مصفوفة الوحدة محايدة في الضرب، مثل العدد 1.
+i= الوحدة محايدة في الضرب، والصفرية محايدة في الجمع.
+ok= 1
+a= مصفوفة الوحدة هي العنصر المحايد في الضرب.
+@n35|tf|ضرب المصفوفات
+ref= w2-18
+q= يمكن ضرب مصفوفة رتبتها $2 \times 3$ في مصفوفة رتبتها $2 \times 3$
+ln= شرط ضرب المصفوفات
+law= $$\underline{A}_{m \times r} \cdot \underline{B}_{r \times t}$$
+c= أعمدة الأولى 3، وصفوف الثانية 2، و $3 \neq 2$
+why= تساوي الرتبتين شرط للجمع. الضرب يحتاج أعمدة الأولى = صفوف الثانية.
+i= لا تخلط شرط الجمع بشرط الضرب.
+ok= 0
+a= التصحيح: لا يمكن ضربهما، لكن يمكن جمعهما.
+@n36|tf|الوحدة التخيلية
+ref= w3-11
+q= $i^4 = 1$
+ln= قوى الوحدة التخيلية
+law= $$i^2 = -1$$
+c= $i^4 = i^2 \cdot i^2 = (-1)(-1) = 1$
+why= $i^4$ هو مربع $i^2$، أي مربع $-1$.
+i= القوى تتكرر كل أربع: $i,\,-1,\,-i,\,1$
+ok= 1
+a= لأن $(-1)(-1) = 1$.
+@n37|tf|الجذور المكررة
+ref= w3-16
+q= للمعادلة $x^2 - 10x + 25 = 0$ جذر حقيقي مكرر هو $-5$
+ln= المربع الكامل
+c= $(x - 5)^2 = 0$
+c= $x = 5$
+why= الجذر مكرر فعلًا، لكن إشارته موجبة.
+i= إشارة الجذر عكس إشارة العدد داخل القوس.
+ok= 0
+a= التصحيح: الجذر المكرر هو $5$.
+@n38|tf|الأسس النسبية
+ref= w1-11
+q= $x^{\ef{2}{3}}$ تساوي $\sqrt[3]{x^2}$
+ln= الأس النسبي والجذر
+law= $$x^{\ef{m}{n}} = \sqrt[n]{x^m}$$
+why= البسط 2 هو القوة، والمقام 3 هو دليل الجذر.
+i= المقام دليل الجذر.
+ok= 1
+a= البسط قوة والمقام جذر.
+@n39|tf|تبسيط العبارات الجذرية
+ref= w1-13
+q= $\sqrt[3]{-8x^9}$ تساوي $2x^3$
+ln= الجذر التكعيبي
+c= $\sqrt[3]{-8} = -2$ و $\sqrt[3]{x^9} = x^3$
+why= الجذر التكعيبي لعدد سالب يكون سالبًا.
+i= الجذر الفردي يحافظ على الإشارة.
+ok= 0
+a= التصحيح: $-2x^3$
+@n40|tf|الدالة العكسية
+ref= w1-12
+q= الدالتان $f(x) = 5x$ و $g(x) = \frac{x}{5}$ كل منهما عكسية للأخرى.
+ln= اختبار الدالتين المتعاكستين
+law= $$(f \circ g)(x) = (g \circ f)(x) = x$$
+c= $f(g(x)) = 5 \cdot \frac{x}{5} = x$
+c= $g(f(x)) = \frac{5x}{5} = x$
+why= التركيبان يعطيان $x$.
+i= الضرب في 5 يعكسه القسمة على 5.
+ok= 1
+a= لأن التركيبين يعطيان $x$.
+`);
+
 </script>
 <script>
 {
@@ -2010,7 +2489,7 @@ const PIC={
  tri:()=>[plot(-5,4,-4,4.5,k=>k.poly([[-3,3],[2,3],[2,-3],[-3,-3]],'none','var(--ink)')+k.poly([[2,3],[1,-3],[-3,1]],sh,'var(--blue)')+k.dot(2,3,'A(2,3)',-4,-10,undefined,'middle')+k.dot(1,-3,'B(1,−3)',0,20,undefined,'middle')+k.dot(-3,1,'C(−3,1)',-6,-10,undefined,'end')+k.txt(-1.7,2.25,'5')+k.txt(1.72,-.6,'3')+k.txt(-1.7,-1.9,'8')+k.txt(-.8,.35,'14'),'المثلث داخل مستطيل محيط'),'المستطيل $5 \\times 6 = 30$ ناقص المثلثات الثلاثة $5 + 3 + 8 = 16$ يساوي $14$']};
 /* ---------- الصفحات ---------- */
 const dig=n=>`<b class="ltr">${n}</b>`,LET=['أ','ب','ج','د','و'];
-function home(){app.innerHTML=`<section class="hero"><div class="wrap"><div><h1>أربع أوراق عمل، وكل سؤال مشروح خطوة بخطوة</h1><p>حاول أولًا، ثم أظهر الحل. في كل سؤال ستجد القانون، وسبب اختياره، والتعويض، وطريقة التأكد.</p><a class="btn" style="margin-top:16px" href="#exam">ابدأ الاختبار الشامل</a> <a class="btn" style="margin-top:16px" href="#essay">الأسئلة المقالية</a></div>${PIC.quad()[0]}</div></section>
+function home(){app.innerHTML=`<section class="hero"><div class="wrap"><div><h1>أربع أوراق عمل، وكل سؤال مشروح خطوة بخطوة</h1><p>حاول أولًا، ثم أظهر الحل. في كل سؤال ستجد القانون، وسبب اختياره، والتعويض، وطريقة التأكد.</p><a class="btn" style="margin-top:16px" href="#final">الاختبار النهائي (40 سؤالًا)</a> <a class="btn" style="margin-top:16px" href="#exam">مراجعة كل الأسئلة</a> <a class="btn" style="margin-top:16px" href="#essay">الأسئلة المقالية</a></div>${PIC.quad()[0]}</div></section>
 <div class="wrap sec"><h2>الأوراق</h2><div class="sheets">${Object.entries(W).map(([k,w])=>`<a class="sheet" href="#${k}"><h3>${w.t}</h3><div>${w.s.map(s=>`${s[0].replace(/^.*: /,'')} (${s[1].length})`).join('، ')}<br><small>${w.t===w.f?'ورقة الواجب كاملة':'ملف '+w.f}<br>فهمت ${cnt(w)} من ${w.all.length} سؤالًا</small><div class="bar"><i style="width:${cnt(w)/w.all.length*100}%"></i></div></div></a>`).join('')}</div></div>
 <div class="wrap sec"><h2>ملاحظات على نص الأوراق</h2><ul>
 <li>${T('ورقة الواجب، السؤال الثالث من الاختيار: $x$ في المتباينة الثانية أُضيفت بخط اليد، والرسم يؤكدها.')}</li>
@@ -2059,6 +2538,8 @@ function mistakes(){app.innerHTML=`<div class="wrap sec"><h1>الأخطاء ال
 let ex=null;try{ex=JSON.parse(localStorage.getItem('math-exam'))}catch{}
 const keep=()=>{try{localStorage.setItem('math-exam',JSON.stringify(ex))}catch{}};
 const ALL=Object.entries(W).flatMap(([k,w])=>w.all.map((x,i)=>({id:x.id,k,href:`${k}-${i+1}`,lb:x.lb}))),AT=Object.fromEntries(ALL.map(x=>[x.id,x]));
+/* أسئلة الاختبار النهائي المحاكي جديدة، وكل سؤال يشير إلى سؤال مشابه في الأوراق */
+const FIN=Object.keys(Q).filter(id=>/^n\d+$/.test(id)),LIMIT=90;for(const id of FIN)AT[id]={id,k:Q[id].ref.split('-')[0],href:Q[id].ref,fin:1};
 const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 /* سؤال بصيغة الاختبار: النص والخيارات ورقم الخيار الصحيح في الترتيب الأصلي */
 const item=id=>{const q=Q[id],e=EXAM[id];if(e)return{q,t:e.q||q.q,o:e.o.map(([t,r])=>({t,r})),right:0};
@@ -2067,41 +2548,44 @@ if(ex&&!(Array.isArray(ex.ids)&&ex.ids.length&&ex.ids.every(id=>AT[id]&&ex.ord?.
 const good=id=>ex.ans[id]===item(id).right;
 /* الأسئلة المقالية لها قسم مستقل، والاختبار الشامل لما يقدر الموقع يصححه */
 const ESSAY=ALL.filter(x=>Q[x.id].kind==='open'),AUTO=ALL.filter(x=>Q[x.id].kind!=='open');
-function begin(ids,mode){ex={ids:mix(ids),ord:{},ans:{},i:0,mode,end:0};for(const id of ex.ids){const x=item(id),n=x.o.map((_,i)=>i);ex.ord[id]=x.tf?n:mix(n)}keep();exam()}
+function begin(ids,mode,fin){const tf=id=>Q[id].kind==='tf';ex={ids:fin?[...mix(ids.filter(x=>!tf(x))),...mix(ids.filter(tf))]:mix(ids),ord:{},ans:{},i:0,mode,end:0,fin:fin?1:0,t0:Date.now()};for(const id of ex.ids){const x=item(id),n=x.o.map((_,i)=>i);ex.ord[id]=x.tf?n:mix(n)}keep();exam()}
 const optT=(x,i)=>x.o[i].t.replace(/^المجال \$/,'المجال $');
 function why(id){const x=item(id),a=ex.ans[id],ok=a===x.right,q=x.q;
  return`${a==null?'<div class="say no"><b>ما جاوبت على هذا السؤال.</b></div>':ok?'':`<div class="say no"><b>إجابتك:</b> ${T(optT(x,a))}<br><b>ليش غلط؟</b> ${T(x.tf?q.why:x.o[a].r)}</div>`}
 <div class="say yes"><b>الإجابة الصحيحة:</b> ${T(optT(x,x.right))}${x.tf?`<br>${T(q.a[0])}`:`<br>${T(x.o[x.right].r)}`}</div>
 ${q.w?`<div class="warn"><b>تنبيه:</b> ${T(q.w)}</div>`:''}
 <details ${ok?'':'open'}><summary>كيف الحل الصحيح؟</summary><div class="sol"><section class="law" style="margin-top:0"><h3>${q.ln}</h3>${q.law?T(q.law):''}</section>${q.s.length||q.c.length?ul([...q.s,...q.c],'calc'):`<p style="margin-top:10px">${T(q.why)}</p>`}<p style="margin-top:12px"><b>الفكرة:</b> ${T(q.i)}</p></div></details>
-<a class="btn alt" style="margin-top:12px" href="#${AT[id].href}">افتح الشرح الكامل للسؤال</a>`}
-const src=id=>`${W[AT[id].k].t}، سؤال ${AT[id].lb}`;
+<a class="btn alt" style="margin-top:12px" href="#${AT[id].href}">${AT[id].fin?'راجع سؤالًا مشابهًا مشروحًا':'افتح الشرح الكامل للسؤال'}</a>`}
+const src=id=>AT[id].fin?`${W[AT[id].k].t}: ${Q[id].topic}`:`${W[AT[id].k].t}، سؤال ${AT[id].lb}`;
 function exam(){if(!ex)return examStart();if(ex.end)return examEnd();const n=ex.ids.length,id=ex.ids[ex.i],x=item(id),q=x.q,ord=ex.ord[id],a=ex.ans[id],shown=ex.mode==='now'&&a!=null,left=ex.ids.filter(i=>ex.ans[i]==null).length;
  const pics=!EXAM[id]&&q.kind==='mcq'&&x.o[0].t.startsWith('[['),long=Math.max(...x.o.map(o=>o.t.length))>34;
- app.innerHTML=`<div class="wrap"><div class="crumb">الاختبار الشامل، جاوبت على ${n-left} من ${n}</div>
+ app.innerHTML=`<div class="wrap"><div class="crumb">${ex.fin?`الاختبار النهائي، ${x.tf?'صح أو خطأ':'اختيار من متعدد'}، `:'الاختبار الشامل، '}جاوبت على ${n-left} من ${n}${ex.fin?'<br><b id="clock"></b>':''}</div>
 <div class="strip" aria-label="أسئلة الاختبار">${ex.ids.map((d,i)=>`<button type="button" data-go="${i}" class="${ex.ans[d]==null?'':ex.mode==='now'?(good(d)?'g':'b'):'done'}" ${i===ex.i?'aria-current="true"':''}>${i+1}</button>`).join('')}</div>
 <section class="q"><h2>السؤال ${ex.i+1} من ${n}</h2><div class="qb">${T(x.t)}${q.fig?`<img class="fig" src="${FIG[q.fig]}" alt="الشكل المرفق في ورقة العمل">`:''}
 <div class="opts ${pics?'w pics':long?'long':''}" id="opts">${ord.map((o,i)=>`<button type="button" data-o="${o}" ${shown?'disabled':''} aria-pressed="${a===o}" class="${shown?(o===x.right?'yes':o===a?'no':''):a===o?'sel':''}">${x.tf?'':`<b>${LET[i]}</b>`}<span>${T(optT(x,o))}</span></button>`).join('')}</div></div></section>
 ${shown?`<div class="sec" style="padding-top:14px"><h2>${good(id)?'إجابة صحيحة':'إجابة خاطئة'}</h2>${why(id)}</div>`:''}
 <div class="pn"><button class="btn alt" type="button" data-go="${ex.i-1}" ${ex.i?'':'aria-disabled="true" disabled'}>→ السابق</button>${ex.i<n-1?`<button class="btn" type="button" data-go="${ex.i+1}">التالي ←</button>`:`<button class="btn" type="button" id="fin">سلّم الاختبار</button>`}</div>
 <div id="ask" aria-live="polite"></div><div class="act">${ex.i<n-1?'<button class="btn alt" type="button" id="fin">سلّم الاختبار</button>':''}</div></div>`;
+ if(ex.fin)tick();
  const go=i=>{ex.i=i;keep();exam();scrollTo(0,0)};
  for(const b of app.querySelectorAll('[data-go]'))b.onclick=()=>go(+b.dataset.go);
  document.getElementById('opts').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const y=scrollY;ex.ans[id]=+b.dataset.o;keep();exam();scrollTo(0,y)};
- document.getElementById('fin').onclick=()=>{const close=()=>{ex.end=1;keep();examEnd();scrollTo(0,0)};if(!left)return close();
+ document.getElementById('fin').onclick=()=>{const close=()=>{ex.end=Date.now();keep();examEnd();scrollTo(0,0)};if(!left)return close();
   document.getElementById('ask').innerHTML=`<div class="warn"><p><b>باقي ${left} بدون إجابة.</b> إذا سلّمت الآن تُحسب خطأ.</p><div class="act"><button class="btn" type="button" id="yes">سلّم الآن</button><button class="btn alt" type="button" id="no">كمّل الاختبار</button></div></div>`;
   document.getElementById('yes').onclick=close;document.getElementById('no').onclick=()=>go(ex.ids.findIndex(i=>ex.ans[i]==null));document.getElementById('ask').scrollIntoView({block:'center'})};
  const c=app.querySelector('.strip [aria-current]'),st=c.parentElement,r=c.getBoundingClientRect(),s=st.getBoundingClientRect();st.scrollLeft+=r.left+r.width/2-s.left-s.width/2}
-function examStart(){app.innerHTML=`<div class="wrap sec"><h1>الاختبار الشامل</h1><p>أسئلة الأوراق الأربع مخلوطة مثل الاختبار النهائي، وترتيب الخيارات يتغير كل مرة. إجاباتك تُحفظ لو خرجت ورجعت.</p>
-<form id="f"><fieldset class="pick"><legend>عدد الأسئلة</legend><label><input type="radio" id="n-all" name="n" value="all" checked><span>كل الأسئلة (${AUTO.length})<small>كل أسئلة الاختيار والمزاوجة وصح أو خطأ</small></span></label><label><input type="radio" id="n-20" name="n" value="20"><span>اختبار سريع (20)<small>خمسة أسئلة من كل ورقة</small></span></label></fieldset>
+function tick(){const c=document.getElementById('clock');if(!c||!ex)return;const m=Math.floor((Date.now()-ex.t0)/60000);c.textContent=m<LIMIT?`باقي من الوقت: ${LIMIT-m} دقيقة`:'انتهى الوقت، سلّم الاختبار'}
+setInterval(tick,15000);
+function examStart(fin){app.innerHTML=`<div class="wrap sec"><h1>الاختبار</h1><p>اختبر نفسك قبل المدرسة. ترتيب الأسئلة والخيارات يتغير كل مرة. إجاباتك تُحفظ لو خرجت ورجعت.</p>
+<form id="f"><fieldset class="pick"><legend>نوع الاختبار</legend><label><input type="radio" id="n-fin" name="n" value="fin" ${fin?'checked':''}><span>اختبار نهائي محاكي (${FIN.length} سؤالًا جديدًا)<small>أرقام جديدة على نفس الأفكار: 30 اختيار و10 صح أو خطأ، ${LIMIT} دقيقة</small></span></label><label><input type="radio" id="n-all" name="n" value="all" ${fin?'':'checked'}><span>كل أسئلة الأوراق (${AUTO.length})<small>كل أسئلة الاختيار والمزاوجة وصح أو خطأ</small></span></label><label><input type="radio" id="n-20" name="n" value="20"><span>اختبار سريع (20)<small>خمسة أسئلة من كل ورقة</small></span></label></fieldset>
 <fieldset class="pick"><legend>متى تشوف التصحيح؟</legend><label><input type="radio" id="m-end" name="m" value="end" checked><span>بعد التسليم<small>مثل الاختبار الحقيقي: الدرجة والشرح في النهاية</small></span></label><label><input type="radio" id="m-now" name="m" value="now"><span>بعد كل سؤال<small>تعرف غلطتك وحلها على طول</small></span></label></fieldset>
 <button class="btn" id="go">ابدأ الاختبار</button></form><p class="crumb">الأسئلة المقالية (${ESSAY.length}) لها <a href="#essay">قسم لحالها</a>.</p></div>`;
- document.getElementById('f').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);begin(d.get('n')==='all'?AUTO.map(x=>x.id):Object.keys(W).flatMap(k=>mix(AUTO.filter(x=>x.k===k)).slice(0,5).map(x=>x.id)),d.get('m'));scrollTo(0,0)}}
+ document.getElementById('f').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);if(d.get('n')==='fin')begin(FIN,d.get('m'),1);else begin(d.get('n')==='all'?AUTO.map(x=>x.id):Object.keys(W).flatMap(k=>mix(AUTO.filter(x=>x.k===k)).slice(0,5).map(x=>x.id)),d.get('m'));scrollTo(0,0)}}
 function examEnd(){const bad=ex.ids.filter(id=>!good(id)),ok=ex.ids.length-bad.length,n=ex.ids.length,p=Math.round(ok/n*100);
  const by=Object.entries(W).map(([k,w])=>{const a=ex.ids.filter(id=>AT[id].k===k);return[w.t,a.filter(good).length,a.length]}).filter(x=>x[2]);
  const card=id=>`<article class="res"><h3>${src(id)}</h3><div>${T(item(id).t)}${Q[id].fig?`<img class="fig" src="${FIG[Q[id].fig]}" alt="الشكل المرفق في ورقة العمل">`:''}${why(id)}</div></article>`;
- app.innerHTML=`<section class="score"><div class="wrap"><h1>نتيجتك</h1><b>${p}%</b><p>جاوبت صح على ${ok} من ${n}</p></div></section>
-<div class="wrap sec"><h2>نتيجتك في كل ورقة</h2>${by.map(([t,a,b])=>`<p style="margin-top:12px">${t}: ${a} من ${b}</p><div class="bar"><i style="width:${a/b*100}%"></i></div>`).join('')}
+ app.innerHTML=`<section class="score"><div class="wrap"><h1>نتيجتك</h1><b>${p}%</b><p>جاوبت صح على ${ok} من ${n}${ex.fin?`، والوقت ${Math.max(1,Math.round((ex.end-ex.t0)/60000))} دقيقة`:''}</p></div></section>
+<div class="wrap sec"><h2>${ex.fin?'نتيجتك في كل باب':'نتيجتك في كل ورقة'}</h2>${by.map(([t,a,b])=>`<p style="margin-top:12px">${t}: ${a} من ${b}</p><div class="bar"><i style="width:${a/b*100}%"></i></div>`).join('')}
 <div class="act" style="margin-top:24px">${bad.length?`<button class="btn" type="button" id="again">أعد الأسئلة الخاطئة (${bad.length})</button>`:''}<button class="btn alt" type="button" id="new">اختبار جديد</button></div></div>
 <div class="wrap sec"><h2>${bad.length?`أخطاؤك وحلها (${bad.length})`:'ممتاز، ما عندك ولا خطأ'}</h2>${bad.map(card).join('')}</div>`;
  const m=ex.mode;if(bad.length)document.getElementById('again').onclick=()=>{begin(bad,m);scrollTo(0,0)};document.getElementById('new').onclick=()=>{ex=null;keep();examStart();scrollTo(0,0)}}
@@ -2125,8 +2609,8 @@ ${ESSAY.map(({id,href},i)=>{const q=Q[id];return`<article class="res" id="es-${i
  for(const b of app.querySelectorAll('[data-m]'))b.onclick=()=>{(es[b.dataset.id]??={}).m=+b.dataset.m;keepE();upd()};
  $('es-reset').onclick=e=>{const b=e.target;if(!b.dataset.sure){b.dataset.sure=1;b.textContent='اضغط مرة ثانية لمسح حلولك';return}es={};keepE();essay();scrollTo(0,0)};upd()}
 function route(){const h=location.hash.slice(1)||'home',m=h.match(/^(w[1-4])(?:-(\d+))?$/);
- if(m&&m[2]&&W[m[1]].all[m[2]-1])question(m[1],+m[2]);else if(m)paper(m[1]);else if(h==='exam')exam();else if(h==='essay')essay();else if(h==='laws')laws();else if(h==='mistakes')mistakes();else home();
- for(const a of document.querySelectorAll('nav a')){const t=a.hash.slice(1);if(t===h||(t==='home'&&(m||h==='home')))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
+ if(m&&m[2]&&W[m[1]].all[m[2]-1])question(m[1],+m[2]);else if(m)paper(m[1]);else if(h==='exam')exam();else if(h==='final'){if(ex?.fin)exam();else examStart(1)}else if(h==='essay')essay();else if(h==='laws')laws();else if(h==='mistakes')mistakes();else home();
+ for(const a of document.querySelectorAll('nav a')){const t=a.hash.slice(1);if(t===h||(t==='exam'&&h==='final')||(t==='home'&&(m||h==='home')))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
  scrollTo(0,0)}
 addEventListener('hashchange',route);
 addEventListener('keydown',e=>{const m=location.hash.match(/^#(w[1-4])-(\d+)$/);if(!m||e.altKey||e.metaKey||e.ctrlKey||e.target.closest?.('.strip'))return;const n=+m[2]+(e.key==='ArrowLeft'?1:e.key==='ArrowRight'?-1:0);if(n!==+m[2]&&W[m[1]].all[n-1])location.hash=m[1]+'-'+n});
