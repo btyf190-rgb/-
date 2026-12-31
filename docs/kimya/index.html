@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>مذاكرة الكيمياء</title>
-<meta name="claude:search" content="Arabic right-to-left chemistry study site for a secondary-school final: seven short chapters with worked problems, an essay section with hidden solutions, a guided mode that teaches one short fact then quizzes it at once and repeats mistakes, a one-line cheat list, an animated motion-graphics explainer for every question, a football penalty-shootout quiz game where the goal corners are the answers, small interactive drawings inside the lessons, a formula-naming drill, flashcards and a marked mock exam. Copper-sulfate blue with cobalt pink on white. موقع مذاكرة كيمياء، شرح واختبار نهائي.">
+<meta name="claude:search" content="Arabic right-to-left chemistry study site for a secondary-school final: seven short chapters with worked problems, an essay section with hidden solutions, a guided mode that teaches one short fact then quizzes it at once and repeats mistakes, a one-line cheat list, an animated motion-graphics explainer with a Saudi Arabic voice-over for every question, a football penalty-shootout quiz game where the goal corners are the answers, small interactive drawings inside the lessons, a formula-naming drill, flashcards and a marked mock exam. Copper-sulfate blue with cobalt pink on white. موقع مذاكرة كيمياء، شرح واختبار نهائي.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Readex+Pro:wght@500;700&display=swap">
 <style>
 /* الألوان من بلورات الدرس نفسه: أزرق كبريتات النحاس المائية وزهري كلوريد الكوبلت المائي */
@@ -714,6 +714,69 @@ ideal(el){let k='n';el.innerHTML=`<h3>حلّال الغاز المثالي</h3><
 };
 </script>
 <script>
+/* تعليق نورة: نهاية كل جملة بالثواني داخل voice/<المفتاح>.mp3، وآخر رقم طول المقطع */
+const VO={quanta:[2.92,6.37,11.84],
+photon:[3.3,7.6,13.76],
+levels:[5.22,9.1,13.44],
+sub:[4.34,6.54,11.36],
+orb:[2.5,5.8,8.5,11.84],
+atom11:[3.94,8.48,11.12,15.04],
+atom12:[3.7,8.4,10.8,14.56],
+sci0:[2.3,6.54,11.68],
+sci2:[2.14,6.6,11.84],
+sci3:[2.19,6.6,11.52],
+ptper:[2.61,5.60],
+ptgrp:[2.93,6.56],
+pt17:[2.8,8.00],
+pt18:[2.78,8.00],
+pt1:[2.4,8.32],
+pttm:[2.88,6.88],
+ptla:[3.41,8.00],
+ptnm:[2.8,7.20],
+ptBr:[2.69,6.88],
+ptO:[2.89,7.20],
+rad0:[2.36,6.1,10.56],
+rad1:[2.82,6.64,11.84],
+ion:[3.15,5.8,10.40],
+gain:[3.6,6.95,9.60],
+crys0:[2.64,7.1,11.68],
+crys1:[3.2,6.87,12.00],
+crys2:[2.66,5.44,8.96],
+cross:[3.3,8.87,11.36],
+oxyS:[2.73,6.33,10.08],
+oxyCl:[2.43,5.35,6.67,8.23,11.04],
+share:[3.45,7.07,10.72],
+sig:[4.57,8.4,12.48],
+pre:[2.33,7.37,11.18,13.12],
+acidO:[2.14,3.99,8.23,9.44],
+acidH:[2.22,5.09,6.40],
+lewis:[3.65,6.2,8.77,11.7,15.84],
+vs:[3.69,7.22,10.24],
+en:[2.02,5.79,8.32],
+empA:[2.45,5.39,8.32],
+empB:[3.04,5.05,8.32],
+hydn:[2.77,5.36,9.28],
+heat:[1.51,4.86,7.35,10.72],
+dry:[2.55,5.46,8.16],
+stoich:[4.32,7.4,12.00],
+limit:[2.75,7.02,10.08],
+yield:[2.9,7.3,10.88],
+press:[2.44,6.23,9.60],
+alt:[3.49,6.15,10.40],
+baro:[2.86,7.01,9.60],
+mano:[4.3,7.4,11.84],
+units:[3.6,8.64,11.52],
+dalton:[3.04,6.5,10.88],
+disp:[3.28,7.72,14.72],
+visc:[2.08,7.08,10.56],
+boil:[3.5,5.57,11.36],
+kel:[2.8,4.83,10.56],
+char:[2.54,6.58,11.84],
+gay:[2.67,5.49,8.96],
+ideal:[4.01,6.8,9.3,12.64]};
+const vkey=s=>{const[a,b='']=s.split(':');return/^(pt|rad|sci|atom|crys|oxy)$/.test(a)?a+b:a==='acid'?/O/.test(b)?'acidO':'acidH':a==='emp'?b==='H2O2'?'empA':'empB':a};
+</script>
+<script>
 /* الشرح المتحرك: كل مشهد يعيد الجمل c ودالة رسم d(رقم الجملة، تقدمها 0-1، الزمن). الرسم محسوب من الزمن فقط، فيمكن التقديم والترجيع. */
 const cl=(p,a=0,b=1)=>{const x=Math.max(0,Math.min(1,(p-a)/(b-a)));return x*x*(3-2*x)},lp=(a,b,p)=>a+(b-a)*p,Wh='#fff',Pk='#ffb0cc',Sk='#9fd0ff',Dk='#0b1a2e';
 const uc=s=>String(s).replace(/([A-Za-z)])(\d+)/g,(_,a,n)=>a+[...n].map(x=>'₀₁₂₃₄₅₆₇₈₉'[x]).join('')),chg=(n,s)=>(n>1?'⁰¹²³'[n]:'')+(s>0?'⁺':'⁻');
@@ -783,22 +846,19 @@ const scene=s=>{const[a,...b]=s.split(':');return SC[a](b.length?b.join(':'):und
 /* بيانات العرض لأي سؤال: النص، والخطوات، والجواب */
 function vdata(id){const[,k,n]=id.match(/^(m|t|e|c\d-)(\d+)$/),i=+n,key=k.replace('-',''),spec=VM[key][i];if(k==='m'){const q=MCQ[i];return{spec,q:q[1],st:[],an:q[2][0],w:q[3]}}if(k==='t'){const q=TF[i];return{spec,q:q[1],st:[],an:q[2]?'العبارة صحيحة':'العبارة خاطئة',w:q[3]}}if(k==='e'){const q=ES[i];return{spec,q:q[2],st:q[3],an:q[4]}}const q=CH[+key[1]-1].pb[i];return{spec,q:q[1],st:q[2],an:q[3]}}
 const vbtn=id=>`<button type="button" class="vb" data-v="${id}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg>شاهد الشرح</button>`;
-let VS=0;
-/* الصوت: نقدّم الصوت السعودي (ar-SA) والأعلى جودة، ثم أي صوت عربي */
-const saudi=()=>{const r=x=>(/^ar[-_]SA/i.test(x.lang)?10:0)+(/natural|neural|premium|enhanced|محسن|محسّن/i.test(x.name)?4:0)+(/hamed|majed|ماجد|حامد/i.test(x.name)?2:0);return(window.speechSynthesis?.getVoices()||[]).filter(x=>/^ar/i.test(x.lang)).sort((a,b)=>r(b)-r(a))[0]};
-try{speechSynthesis.getVoices()}catch{}
-/* نحوّل الرموز إلى كلمات حتى تُنطق صح */
-const speak=s=>s.replace(/(^|[^ء-ي])ص (\d+)/g,'$1صفحة $2').replace(/\[([^\]|]+)\|([^\]]+)\]/g,'$1 على $2').replace(/ ?= ?/g,' يساوي ').replace(/ ?× ?/g,' في ').replace(/ ?÷ ?/g,' على ').replace(/ ?\+ ?(?=\d)/g,' زائد ').replace(/ [−-] ?(?=\d)/g,' ناقص ').replace(/%/g,' بالمئة').replace(/°C/g,' درجة سيليزية').replace(/→|←/g,' يصير ').replace(/[₀-₉]/g,c=>' '+'₀₁₂₃₄₅₆₇₈₉'.indexOf(c)+' ');
-function vplay(id){const v=vdata(id),s=scene(v.spec),seg=[{c:v.q,q:1},...s.c.map((c,i)=>({c,i,h:s.html})),...(v.st.length?v.st.map((c,n)=>({c,s:n})):[]),{c:v.w||'',a:1}],plain=x=>x.replace(/<[^>]+>|[$@~{}*^_]/g,'');let t0=0;for(const g of seg){g.t=t0;g.d=Math.max(g.i!=null?3.4:2.6,1.3+plain(g.c).length*.065);t0+=g.d}const tot=t0;
- const D=document.createElement('dialog');D.className='vp';D.setAttribute('aria-label','شرح متحرك');D.innerHTML=`<div class="vh"><b>شرح السؤال</b><button type="button" data-k="x" aria-label="إغلاق">✕</button></div><div class="vs"><svg viewBox="0 0 360 240" aria-hidden="true"></svg><div class="vo"></div></div><div class="vc" aria-live="polite"></div><input type="range" class="vr" min="0" max="${tot}" step="0.05" value="0" aria-label="موضع الشرح"><div class="vk"><button type="button" data-k="p">إيقاف</button><button type="button" data-k="r">من البداية</button><button type="button" data-k="v" aria-pressed="${!!VS}">قراءة صوتية</button></div>`;document.body.append(D);D.showModal();
- const $=q=>D.querySelector(q),svg=$('.vs svg'),ov=$('.vo'),cp=$('.vc'),rg=$('.vr'),pb=$('[data-k=p]'),sy=window.speechSynthesis;let t=0,on=1,last=0,cur=-1,raf;
- const say=g=>{if(!sy)return;sy.cancel();if(!VS||!on)return;const u=new SpeechSynthesisUtterance(speak(plain(g.a?`الجواب: ${v.an}. ${g.c}`:g.c)));u.lang='ar-SA';const vo=saudi();if(vo)u.voice=vo;u.rate=.98;sy.speak(u)};
+let VS=1;try{VS=+(localStorage.getItem('chem-vo')??1)}catch{}
+function vplay(id){const v=vdata(id),s=scene(v.spec),seg=[{c:v.q,q:1},...s.c.map((c,i)=>({c,i,h:s.html})),...(v.st.length?v.st.map((c,n)=>({c,s:n})):[]),{c:v.w||'',a:1}],plain=x=>x.replace(/<[^>]+>|[$@~{}*^_]/g,'');let t0=0;const vo=VO[vkey(v.spec)];for(const g of seg){g.t=t0;g.d=g.i!=null&&vo?vo[g.i]-(vo[g.i-1]||0):g.q?Math.min(4.8,Math.max(2.4,1+plain(g.c).length*.05)):Math.max(2.6,1.3+plain(g.c).length*.065);t0+=g.d}const tot=t0,cA=seg[1].t,cB=cA+vo.at(-1),A=new Audio(`voice/${vkey(v.spec)}.mp3`);A.preload='auto';let bad=0,wait=0;A.onerror=()=>bad=1;/* نسخة كاملة في الذاكرة حتى يعمل التقديم والترجيع على أي استضافة */let U;fetch(A.src).then(r=>r.ok?r.blob():0).then(b=>{if(b&&D.isConnected&&t<cA){U=URL.createObjectURL(b);A.src=U}}).catch(()=>{});
+ const D=document.createElement('dialog');D.className='vp';D.setAttribute('aria-label','شرح متحرك');D.innerHTML=`<div class="vh"><b>شرح السؤال</b><button type="button" data-k="x" aria-label="إغلاق">✕</button></div><div class="vs"><svg viewBox="0 0 360 240" aria-hidden="true"></svg><div class="vo"></div></div><div class="vc" aria-live="polite"></div><input type="range" class="vr" min="0" max="${tot}" step="0.05" value="0" aria-label="موضع الشرح"><div class="vk"><button type="button" data-k="p">إيقاف</button><button type="button" data-k="r">من البداية</button><button type="button" data-k="v" aria-pressed="${!!VS}">صوت الشرح</button></div>`;document.body.append(D);D.showModal();
+ const $=q=>D.querySelector(q),svg=$('.vs svg'),ov=$('.vo'),cp=$('.vc'),rg=$('.vr'),pb=$('[data-k=p]');let t=0,on=1,last=0,cur=-1,raf;
+ /* المتصفح يسمح بالصوت بعد الضغطة فقط، فنفتحه مكتومًا الآن ونشغله وقت الفكرة */
+ A.muted=true;A.play().then(()=>{if(t<cA){A.pause();A.currentTime=0}A.muted=false}).catch(()=>{A.muted=false});
  const draw=()=>{let n=seg.length-1;while(n&&t<seg[n].t)n--;const g=seg[n],p=Math.min(1,(t-g.t)/g.d);if(n!==cur){cur=n;cp.innerHTML=g.q||g.s!=null?'':g.h?g.c:fmt(g.c);
-   ov.className='vo'+(g.q||g.s!=null||g.a?' on':'');ov.innerHTML=g.q?`<p class="vq">${fmt(v.q)}</p>`:g.s!=null?`<ol class="o">${v.st.slice(0,g.s+1).map((x,k)=>`<li${k===g.s?' class="nw"':''}>${fmt(x)}</li>`).join('')}</ol>`:g.a?`<div class="va"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="28" fill="#ffb0cc"/><path d="M17 31l9 9 18-20" fill="none" stroke="#3b0a20" stroke-width="6" stroke-linecap="round"/></svg><p>${v.an?fmt(v.an):'مثل الرسم اللي شفته، خطوة خطوة.'}</p></div>`:'';ov.scrollTop=1e4;say(g)}
+   ov.className='vo'+(g.q||g.s!=null||g.a?' on':'');ov.innerHTML=g.q?`<p class="vq">${fmt(v.q)}</p>`:g.s!=null?`<ol class="o">${v.st.slice(0,g.s+1).map((x,k)=>`<li${k===g.s?' class="nw"':''}>${fmt(x)}</li>`).join('')}</ol>`:g.a?`<div class="va"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="28" fill="#ffb0cc"/><path d="M17 31l9 9 18-20" fill="none" stroke="#3b0a20" stroke-width="6" stroke-linecap="round"/></svg><p>${v.an?fmt(v.an):'مثل الرسم اللي شفته، خطوة خطوة.'}</p></div>`:'';ov.scrollTop=1e4}
   svg.innerHTML=g.i!=null?s.d(g.i,p,t):'';rg.value=t};
- const loop=now=>{const dt=Math.min(.1,(now-last)/1000);last=now;if(on){const g=seg[Math.max(0,cur)],end=g.t+g.d;let nt=t+dt;if(VS&&sy&&sy.speaking&&nt>=end&&cur<seg.length-1)nt=end-.001;t=Math.min(tot,nt);if(t>=tot){on=0;pb.textContent='شغّل'}draw()}raf=requestAnimationFrame(loop)};
- const stop=()=>{cancelAnimationFrame(raf);sy?.cancel();D.remove()};D.addEventListener('close',stop);D.onclick=e=>{if(e.target===D)return D.close();const k=e.target.closest('[data-k]')?.dataset.k;if(k==='x')D.close();if(k==='p'){on=1-on;if(on&&t>=tot){t=0;cur=-1}pb.textContent=on?'إيقاف':'شغّل';if(!on)sy?.cancel()}if(k==='r'){t=0;cur=-1;on=1;pb.textContent='إيقاف';draw()}if(k==='v'){VS=VS?0:1;$('[data-k=v]').setAttribute('aria-pressed',!!VS);if(VS&&cur>=0)say(seg[cur]);else sy?.cancel()}};
- rg.oninput=()=>{t=+rg.value;cur=-1;draw()};D.seek=x=>{on=0;t=x;cur=-1;draw()};D.seg=seg;last=performance.now();draw();raf=requestAnimationFrame(loop)}
+ const loop=now=>{const dt=Math.min(.1,(now-last)/1000);last=now;if(on){let nt=t+dt;const inA=t>=cA&&t<cB-.02;
+  if(inA&&VS&&!bad){if(A.ended){nt=Math.abs(cA+A.duration-t)<1?cB:t;if(nt===t)A.currentTime=t-cA}else if(A.paused){if(Math.abs(A.currentTime-(t-cA))>.25)A.currentTime=t-cA;A.muted=false;A.play().catch(()=>bad=1);nt=t}else if(A.readyState<3){nt=t;wait+=dt;if(wait>6)bad=1}else nt=Math.min(cB,cA+A.currentTime)}else if(!A.paused&&!A.muted)A.pause();t=Math.min(tot,nt);if(t>=tot){on=0;pb.textContent='شغّل'}draw()}raf=requestAnimationFrame(loop)};
+ const stop=()=>{cancelAnimationFrame(raf);A.pause();A.onerror=null;A.removeAttribute('src');if(U)URL.revokeObjectURL(U);D.remove()};D.addEventListener('close',stop);D.onclick=e=>{if(e.target===D)return D.close();const k=e.target.closest('[data-k]')?.dataset.k;if(k==='x')D.close();if(k==='p'){on=1-on;if(on&&t>=tot){t=0;cur=-1}pb.textContent=on?'إيقاف':'شغّل';if(!on)A.pause()}if(k==='r'){A.pause();t=0;cur=-1;on=1;pb.textContent='إيقاف';draw()}if(k==='v'){VS=VS?0:1;$('[data-k=v]').setAttribute('aria-pressed',!!VS);try{localStorage.setItem('chem-vo',VS)}catch{}if(!VS)A.pause()}};
+ rg.oninput=()=>{A.pause();t=+rg.value;cur=-1;draw()};D.aud=A;D.info=()=>({t,cA,cB,on,bad});D.seek=x=>{A.pause();on=0;t=x;cur=-1;draw()};D.seg=seg;last=performance.now();draw();raf=requestAnimationFrame(loop)}
 document.addEventListener('click',e=>{const b=e.target.closest('.vb');if(b)vplay(b.dataset.v)});
 </script>
 <script>
