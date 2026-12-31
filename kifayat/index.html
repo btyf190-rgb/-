@@ -38,7 +38,7 @@ footer{padding:20px 0;color:var(--soft);font-size:15px}
 .say3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0 26px;text-align:center}
 .say3 b{display:block;font:700 clamp(34px,10vw,76px)/1.75 "Baloo Bhaijaan 2",Tahoma,sans-serif;white-space:nowrap}
 .say3 span{display:block;font-size:clamp(14px,3.6vw,18px);line-height:1.6}.say3 div{border-radius:22px;padding-bottom:10px}.say3 div:last-child{background:var(--peach);color:#10292b}
-.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.hero .btn{background:var(--peach);color:#10292b}.hero .btn.alt{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}:is(.hero,.score) .btn{background:var(--peach);color:#10292b}:is(.hero,.score) .btn.alt{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
 .sheets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}@media(max-width:700px){.sheets{grid-template-columns:minmax(0,1fr)}}
 .sheet{display:grid;grid-template-columns:96px minmax(0,1fr) 54px;gap:14px;align-items:center;min-height:104px;padding-inline-end:14px;background:var(--card);border-radius:24px;overflow:hidden;color:var(--ink);text-decoration:none;transition:transform .15s}
 .sheet:hover{transform:translateY(-3px)}.sheet:last-child:nth-child(odd){grid-column:1/-1}
@@ -85,6 +85,10 @@ footer{padding:20px 0;color:var(--soft);font-size:15px}
 .k{padding:2px 0;border-radius:7px;color:var(--teal);font-weight:700}
 .hid .k{background:var(--teal);color:#0000;cursor:pointer;user-select:none;-webkit-user-select:none;box-decoration-break:clone;-webkit-box-decoration-break:clone}.hid .k.on{background:var(--mark);color:var(--ink)}
 .tool{position:sticky;top:51px;z-index:4;background:var(--bg);padding:10px 0;display:flex;flex-wrap:wrap;gap:8px}@media(min-width:761px){.tool{top:62px}}
+.fc{display:block;background:var(--star) center/72px var(--deep);color:#fff;border-radius:24px;padding:18px 20px;margin:20px 0 4px;text-decoration:none}.fc b{display:block;font:700 22px/1.5 "Baloo Bhaijaan 2",Tahoma,sans-serif;color:var(--peach)}
+.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px;text-align:center}.info div{border:2px solid #ffffff55;border-radius:18px;padding:8px 4px;font-size:14px;line-height:1.6}.info b{display:block;font-size:22px}
+.fq{background:var(--card);border-radius:22px;padding:16px;margin-top:12px;font-size:19px}.fq .n{color:var(--teal);font-weight:700}.fq textarea{display:block;width:100%;min-height:110px;margin-top:10px;padding:12px 14px;font:inherit;font-size:17px;color:inherit;background:var(--bg);border:2px solid var(--line);border-radius:16px;resize:vertical}
+.fq .mk{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.fq .mk [aria-pressed=true]{background:var(--fill);color:#fff}
 .pick{border:0;padding:0;margin:20px 0 0}.pick legend{font-weight:700;padding:0;margin-bottom:8px}.pick label{display:flex;gap:12px;align-items:flex-start;padding:14px 18px;border-radius:20px;background:var(--card);box-shadow:inset 0 0 0 2px #0000;margin-bottom:8px;cursor:pointer}.pick input{width:20px;height:20px;margin:6px 0 0;accent-color:var(--fill);flex:none}.pick small{display:block;color:var(--soft);font-size:15px}.pick label:has(:checked){box-shadow:inset 0 0 0 2px var(--teal)}
 .dhikr{display:grid;gap:10px;margin-top:20px}.dhikr button{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:62px;padding:6px 20px;border:2px solid #ffffff66;border-radius:22px;background:var(--deep);color:#fff;font:700 23px/1.6 "Baloo Bhaijaan 2",Tahoma,sans-serif;text-align:start}
 .dhikr i{flex:none;width:30px;height:30px;border:2px solid #fff;border-radius:50%;display:grid;place-items:center;font:700 17px/1 Tahoma,sans-serif;color:#0000}.dhikr [aria-pressed=true]{background:var(--peach);border-color:var(--peach);color:#10292b}.dhikr [aria-pressed=true] i{background:#10292b;border-color:#10292b;color:#fff}
@@ -364,6 +368,54 @@ rows:[['المستوى','أين؟','ماذا تفعل؟'],['1. الحرفي','[�
 'الاستقراء: من [الأمثلة إلى القاعدة]. الاستنتاج: من [القاعدة إلى الحالة]. المماثلة: [مثال على مثال] لنفس العلة.']}
 };
 </script>
+<script>
+/* الاختبار النهائي المحاكي: 26 اختيار + 10 صح أو خطأ + 4 مقالي = 40. الخيار الأول هو الصحيح والموقع يخلط */
+window.FINAL={
+mcq:[
+['tab','التوابع أربعة: الصفة، والتوكيد، والبدل، و:',['المعطوف','الحال','التمييز','المستثنى'],'الرابع هو المعطوف.'],
+['badm','«فاز اللاعبُ سالمٌ بالجائزة». إعراب (سالمٌ):',['بدل مطابق مرفوع','مفعول به منصوب','مضاف إليه مجرور','توكيد معنوي مرفوع'],'سالم هو اللاعب نفسه، واللاعب فاعل مرفوع.'],
+['badb','«انكسر الكرسيُّ رِجلُه». نوع البدل:',['بعض من كل','اشتمال','مطابق','لا يوجد بدل'],'الرِّجل جزء حقيقي من الكرسي.'],
+['bads','«أفادني المعلمُ علمُه». نوع البدل:',['اشتمال','بعض من كل','مطابق','لا يوجد بدل'],'العلم معنى مرتبط بالمعلم وليس جزءًا منه.'],
+['tawm','«وصلت الحافلاتُ ______». التوكيد المناسب:',['كلُّها','كلَّها','كلِّها','كلُّ'],'المؤكَّد فاعل مرفوع، ولا بد من ضمير يعود عليه.'],
+['nidan','«يا ______ السيارةِ، تمهّل».',['سائقَ','سائقُ','سائقٌ','سائقًا'],'منادى مضاف، فهو منصوب بلا تنوين.'],
+['nidab','تنادي معلمين أمامك: «يا معلمون، أبشروا». المنادى:',['مبني على الواو','مبني على الضم','مبني على الألف','منصوب بالياء'],'نكرة مقصودة تُبنى على ما تُرفع به، وجمع المذكر السالم يُرفع بالواو.'],
+['n310','«فاز الفريقُ في ______ مبارياتٍ».',['أربعِ','أربعةِ','أربعُ','أربعةُ'],'المفرد مباراة مؤنث، فالعدد بلا تاء، ومجرور بـ(في).'],
+['n1319','«في الرف ______ مجلةً».',['خمسَ عشرةَ','خمسةَ عشرَ','خمسةَ عشرةَ','خمسَ عشرَ'],'المعدود مؤنث: الأول يخالفه والثاني يطابقه.'],
+['n2399','«شارك ______ لاعبًا».',['أربعةٌ وعشرون','أربعٌ وعشرون','أربعةً وعشرين','أربعًا وعشرين'],'المعدود مذكر فالأول بالتاء، والعدد فاعل مرفوع.'],
+['mia','«قطع العدّاءُ مئةَ ______».',['مترٍ','مترًا','أمتارٍ','مترٌ'],'معدود المئة مفرد مجرور.'],
+['tm','«أكلتُ الفاكهةَ إلا ______».',['تفاحةً فقط','تفاحةٌ فقط','تفاحةٍ فقط','تفاحةً أو تفاحةٌ'],'تام مثبت، فالنصب واجب.'],
+['naq','«لا يفوز إلا ______».',['المجتهدُ فقط','المجتهدَ فقط','المجتهدِ فقط','المجتهدَ أو المجتهدُ'],'المستثنى منه محذوف: يفوز المجتهدُ، فهو فاعل.'],
+['ghayr','«ما قرأتُ ______ كتابٍ».',['غيرَ','غيرُ','غيرِ','غيرٌ'],'ناقص منفي: قرأتُ كتابًا، فتأخذ (غير) إعراب المفعول به.'],
+['mada','«وصل المسافرون ما خلا ______».',['مسافرًا فقط','مسافرٍ فقط','مسافرٌ فقط','مسافرًا أو مسافرٍ'],'(ما خلا) فعل دائمًا، فما بعدها منصوب.'],
+['alfa','الفعل المكتوب كتابة صحيحة:',['غزا','بكا','دعى','مضا'],'غزا: يغزو. والصواب في الباقي: بكى، دعا، مضى.'],
+['alfy','الكلمة المكتوبة كتابة صحيحة:',['مرمى','مقها','منتدا','ارتقا'],'أربعة أحرف فأكثر تُكتب (ى): مقهى، منتدى، ارتقى.'],
+['halif','الكلمة المكتوبة كتابة صحيحة:',['أولئك','ذالك','لاكن','هاذه'],'الصواب في الباقي: ذلك، لكن، هذه.'],
+['manq','«سلّمتُ على ______ ماهرٍ».',['محامٍ','محامي','محاميًا','المحامٍ'],'منقوص نكرة مجرور، فتُحذف ياؤه.'],
+['illa','«لم ______ الطفلُ الكرةَ».',['يرمِ','يرمي','يرمى','يرما'],'مضارع مجزوم يُحذف حرف علته وتبقى الكسرة.'],
+['fariqa','الجملة الصحيحة إملائيًا:',['الطلابُ كتبوا الدرسَ','حضر لاعبوا الفريقِ','العمالُ لم يتأخرو','أرجوا لك التوفيقَ'],'الألف الفارقة لواو الجماعة في الفعل. والصواب في الباقي: لاعبو، يتأخروا، أرجو.'],
+['maist','«______ يتكون النص؟» (مِن + ما الاستفهامية)',['ممَّ','ممّا','من ما','ممّن'],'سؤال عن شيء: توصل وتسقط ألف (ما).'],
+['maghayr','الجملة الصحيحة إملائيًا:',['إنما الأعمالُ بالنيات','عند ما حضر المعلمُ وقفنا','بين ما أنا أمشي رأيتُه','كيف ما تعاملْ تُعامَلْ'],'(ما) غير الاستفهامية توصل: عندما، بينما، كيفما.'],
+['lvl','كشف تحيّز الكاتب من مهارات:',['القراءة الناقدة','المعنى الحرفي','المعنى التحليلي','القراءة الإبداعية'],'الناقدة تحكم على النص: وراء السطور.'],
+['manhaj','«كل الطيور لها ريش، والصقر طائر، إذن للصقر ريش». المنهج:',['الاستنتاج','الاستقراء','المماثلة','الوصف'],'من الكل إلى الجزء.'],
+['asal','استدل الكاتب على رأيه بآية قرآنية. أسلوب البرهنة:',['الشرعي','المنطقي','التجربة العلمية','الإحصاءات والدراسات'],'الدليل من القرآن دليل شرعي.']],
+tf:[
+['sifa','تطابق الصفة موصوفها في الإعراب، والنوع، والعدد.',true,'هذه الأشياء الثلاثة التي تطابق فيها.'],
+['badb','«نفعني الكتابُ فصلُه الأولُ»: (فصلُه) بدل اشتمال.',false,'الفصل جزء من الكتاب، فهو بدل بعض من كل.'],
+['nidan','المنادى المضاف يُبنى على الضم.',false,'المنادى المضاف منصوب: يا طالبَ العلمِ.'],
+['taj','المتعجب منه بعد (ما أفعلَ) منصوب.',true,'مثل: ما أجملَ السماءَ!'],
+['n12','العددان (1، 2) يخالفان المعدود في التذكير والتأنيث.',false,'يطابقان المعدود دائمًا.'],
+['ark','يجوز حذف المستثنى منه من أسلوب الاستثناء.',true,'هو الركن الوحيد الذي يجوز حذفه.'],
+['ajam','تُكتب (موسى) و(عيسى) بالألف (ا) لأنهما أعجميتان.',false,'هما من المستثنيات، فتُكتبان بـ(ى).'],
+['tanwin','لا تُزاد ألف التنوين في كلمة (مساءً).',true,'آخرها همزة قبلها ألف.'],
+['man','عن + مَن تُكتب: عمّن.',true,'قُلبت النون ميمًا وأُدغمت.'],
+['ilmi','تُعرف الكتابة العلمية من موضوعها لا من أسلوبها.',false,'العكس: العبرة بالأسلوب.']],
+open:[
+['badm','عرّف البدل، واذكر أنواعه مع مثال لكل نوع.',['البدل: التابع المقصود بالحكم بلا واسطة.','مطابق: سافر أخي أحمدُ.','بعض من كل: تعطلت السيارةُ كوابحُها.','اشتمال: أعجبتُ بخالدٍ أخلاقِه.']],
+['tm','اذكر حالات إعراب المستثنى بعد (إلا) مع مثال لكل حالة.',['تام مثبت، نصب واجب: فهمتُ الدروسَ إلا درسًا.','تام منفي، نصب أو بدل: ما غاب أحدٌ إلا محمدًا أو محمدٌ.','ناقص منفي، حسب موقعه: ما غاب إلا محمدٌ.']],
+['fariqa','صحّح الأخطاء الإملائية الأربعة: «هاؤلاء لاعبوا الفريقِ، ولم ينسى مدربُهم أن يعطيَهم ماءًا».',['هاؤلاء: هؤلاء.','لاعبوا: لاعبو، لأنه اسم.','ينسى: ينسَ، مضارع مجزوم.','ماءًا: ماءً، همزة قبلها ألف.']],
+['lvl','اذكر مستويات القراءة الأربعة بالترتيب، مع تعريف مختصر لكل مستوى.',['الحرفي (في السطور): فهم المكتوب مباشرة.','التحليلي (بين السطور): استنتاج غير المصرح به.','الناقدة (وراء السطور): الحكم على النص ونقده.','الإبداعية: حل مشكلات جديدة أو اقتراح بدائل.']]]
+};
+</script>
 
 <script>
 {
@@ -394,7 +446,7 @@ const center=()=>{const c=app.querySelector('.strip [aria-current]');if(!c)retur
 const PIC=`<div class="say3" role="img" aria-label="إعراب جملة حضر الطالب نفسه">${[['حضرَ','فعل ماضٍ',''],['الطالبُ','فاعل','مرفوع'],['نفسُه','توكيد معنوي','مرفوع مثله']].map(([w,a,b])=>`<div><b>${w}</b><span>${a}</span><span>${b}</span></div>`).join('')}</div>`;
 /* لكل درس كلمة تمثله ولون بلاطة */
 const ART={w1:['نفسُه','#ffb59e','#10292b'],w2:['يا','#0b6b68','#fff'],w3:['إلّا','#bfe3f2','#10292b'],w4:['ـى','#5b2a4f','#fff'],w5:['هٰذا','#f2d6a0','#10292b'],w6:['ممَّ','#c4472f','#fff'],w7:['اقرأ','#a9dcc9','#10292b']};
-function home(){app.innerHTML=`<section class="hero"><div class="wrap">${PIC}<h1>اعرف القاعدة، ثم جرّب نفسك</h1><p>سبعة دروس، وكل سؤال معه قاعدته وسبب إجابته.</p><div class="cta"><a class="btn" href="#exam">ابدأ الاختبار الشامل</a><a class="btn alt" href="#summary">احفظ الملخص</a></div></div></section>
+function home(){app.innerHTML=`<section class="hero"><div class="wrap">${PIC}<h1>اعرف القاعدة، ثم جرّب نفسك</h1><p>سبعة دروس، وكل سؤال معه قاعدته وسبب إجابته.</p><div class="cta"><a class="btn" href="#exam">ابدأ الاختبار الشامل</a><a class="btn alt" href="#final">الاختبار النهائي المحاكي</a><a class="btn alt" href="#summary">احفظ الملخص</a></div></div></section>
 <div class="wrap sec"><h2>الدروس</h2><div class="sheets">${Object.entries(W).map(([k,w])=>`<a class="sheet" href="#${k}"><b style="background:${ART[k][1]};color:${ART[k][2]}" aria-hidden="true">${ART[k][0]}</b><div><h3>${w.t}</h3><small>${w.r.length} ${w.r.length>10?'قاعدة':'قواعد'}، ${w.all.length} سؤالًا<br>فهمت ${cnt(w)}</small></div><span class="ring" style="--p:${cnt(w)/w.all.length*100}%">${Math.round(cnt(w)/w.all.length*100)}%</span></a>`).join('')}</div></div>
 <div class="wrap sec"><h2>ملاحظات على ملف المادة</h2><ul>
 <li>الملف شرح للقواعد بدون أسئلة. الأسئلة هنا مكتوبة من قواعد الملف، وليست أسئلة المعلم أو أسئلة اختبار سابق.</li>
@@ -475,18 +527,50 @@ ${shown?`<div class="res" style="background:none;padding:0"><h2>${good(id)?'إج
   $('yes').onclick=close;$('no').onclick=()=>go(ex.ids.findIndex(i=>ex.ans[i]==null));$('ask').scrollIntoView({block:'center'})};
  center()}
 function examStart(){app.innerHTML=`<div class="wrap sec"><h1>الاختبار الشامل</h1><p>أسئلة الدروس السبعة مخلوطة مثل الاختبار النهائي، وترتيب الخيارات يتغير كل مرة. إجاباتك تُحفظ لو خرجت ورجعت.</p>
+<a class="fc" href="#final"><b>الاختبار النهائي المحاكي (40 سؤالًا)</b>ورقة وحدة مثل المدرسة: اختيار، وصح أو خطأ، ومقالي. أسئلته جديدة.</a>
 <form id="f"><fieldset class="pick"><legend>عدد الأسئلة</legend><label><input type="radio" id="n-all" name="n" value="all" checked><span>كل الأسئلة (${AUTO.length})<small>كل أسئلة الاختيار وصح أو خطأ</small></span></label><label><input type="radio" id="n-21" name="n" value="21"><span>اختبار سريع (21)<small>ثلاثة أسئلة من كل درس</small></span></label></fieldset>
 <fieldset class="pick"><legend>متى تشوف التصحيح؟</legend><label><input type="radio" id="m-end" name="m" value="end" checked><span>بعد التسليم<small>مثل الاختبار الحقيقي: الدرجة والشرح في النهاية</small></span></label><label><input type="radio" id="m-now" name="m" value="now"><span>بعد كل سؤال<small>تعرف غلطتك وحلها على طول</small></span></label></fieldset>
 <button class="btn" id="go">ابدأ الاختبار</button></form><p class="crumb">الأسئلة المقالية (${ESSAY.length}) لها <a href="#essay">قسم لحالها</a>.</p></div>`;
- $('f').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);dhikr((d.get('n')==='all'?AUTO:Object.keys(W).flatMap(k=>mix(AUTO.filter(q=>q.k===k)).slice(0,3))).map(q=>q.id),d.get('m'));scrollTo(0,0)}}
+ $('f').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);const go=[(d.get('n')==='all'?AUTO:Object.keys(W).flatMap(k=>mix(AUTO.filter(q=>q.k===k)).slice(0,3))).map(q=>q.id),d.get('m')];dhikr(()=>begin(...go));scrollTo(0,0)}}
+/* ---------- الاختبار النهائي المحاكي ---------- */
+const F=[];for(const kind of['mcq','tf','open'])window.FINAL[kind].forEach((x,i)=>{const id='f-'+kind+i,q={id,kind,rule:R[x[0]],q:x[1]};
+ if(kind==='mcq'){q.o=x[2];q.ord=fixed(4,id);q.right=0;q.why=x[3]}if(kind==='tf'){q.o=['صح','خطأ'];q.ord=[0,1];q.right=x[2]?0:1;q.why=x[3]}if(kind==='open')q.a=x[2];q.n=F.push(q)});
+let fx=load('kifayat-final',null),tick;const keepF=()=>store('kifayat-final',fx);
+const FT=[['mcq','السؤال الأول: اختر الإجابة الصحيحة'],['tf','السؤال الثاني: صح أو خطأ'],['open','السؤال الثالث: أجب عما يأتي']];
+const clock=t=>{t=Math.max(0,Math.floor(t/1000));return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')};
+function finalStart(){app.innerHTML=`<section class="hero"><div class="wrap"><h1>الاختبار النهائي المحاكي</h1><p>ورقة وحدة مثل المدرسة، وأسئلتها جديدة غير أسئلة الدروس. أجب بدون ما ترجع للملخص، والتصحيح بعد التسليم.</p>
+<div class="info">${FT.map(([k,t])=>`<div><b>${F.filter(q=>q.kind===k).length}</b>${{mcq:'اختيار',tf:'صح أو خطأ',open:'مقالي'}[k]}</div>`).join('')}</div>
+<p>لكل سؤال درجة، والمجموع 40. المقالي تصححه أنت بعد ما تشوف الجواب.</p><div class="cta"><button class="btn" type="button" id="fgo">ابدأ الاختبار</button></div></div></section>
+<div class="wrap sec"><p>هذي أسئلة مكتوبة من قواعد ملف المادة للتدريب، وليست أسئلة المدرسة. وعدد الأسئلة وتوزيع الدرجات عندكم ممكن يختلف.</p></div>`;
+ $('fgo').onclick=()=>dhikr(()=>{fx={a:{},t:{},m:{},s:Date.now(),e:0};keepF();final()})}
+function final(){clearInterval(tick);if(!fx||!fx.a)return finalStart();const end=fx.e,auto=F.filter(q=>q.kind!=='open'),op=F.filter(q=>q.kind==='open');
+ const item=q=>{const a=fx.a[q.id],ok=a===q.right;return`<section class="fq" id="${q.id}"><p><span class="n">${q.n}.</span> ${q.q}</p>${q.kind==='open'?`<textarea id="t-${q.id}" data-id="${q.id}" aria-label="إجابة السؤال ${q.n}" placeholder="اكتب إجابتك هنا أو على ورقة" ${end?'readonly':''}></textarea>
+${end?`<div class="say yes"><b>الإجابة النموذجية:</b>${ul(q.a)}</div><div class="mk">${[[1,'كاملة (1)'],[.5,'نصفها (½)'],[0,'خطأ (0)']].map(([v,t])=>`<button class="btn alt" type="button" data-m="${v}" data-id="${q.id}" aria-pressed="${fx.m[q.id]===v}">${t}</button>`).join('')}</div>`:''}`
+ :`<div class="opts ${Math.max(...q.o.map(o=>o.length))>18?'long':''}">${q.ord.map((o,i)=>`<button type="button" data-id="${q.id}" data-o="${o}" ${end?'disabled':''} aria-pressed="${a===o}" class="${end?(o===q.right?'yes':o===a?'no':''):a===o?'sel':''}">${q.kind==='tf'?'':`<b>${LET[i]}</b>`}<span>${q.o[o]}</span></button>`).join('')}</div>
+${end?`<div class="say ${ok?'yes':'no'}"><b>${ok?'إجابة صحيحة.':a==null?'ما جاوبت.':'إجابة خاطئة.'}</b> ${q.why}${ok?'':`<br><b>القاعدة:</b> ${q.rule.i}`}</div>`:''}`}</section>`};
+ app.innerHTML=`${end?`<section class="score"><div class="wrap"><h1>درجتك</h1><b id="fs"></b><p id="fd"></p><div class="cta"><button class="btn" type="button" id="fw">روح لأول غلطة</button><button class="btn alt" type="button" id="fn">أعد الاختبار</button></div></div></section>`
+ :`<div class="wrap tool" style="align-items:center;justify-content:space-between;font-weight:700;padding-inline:max(16px,4vw)"><span id="fc"></span><span>الوقت <span id="ft" dir="ltr"></span></span></div>`}
+<div class="wrap">${FT.map(([k,t])=>`<section class="sec" style="padding-top:22px"><h2>${t}</h2>${F.filter(q=>q.kind===k).map(item).join('')}</section>`).join('')}
+${end?'':'<div id="ask" aria-live="polite"></div><div class="act" style="margin-top:22px"><button class="btn" type="button" id="fe">سلّم الورقة</button></div>'}</div>`;
+ for(const t of app.querySelectorAll('textarea')){t.value=fx.t[t.dataset.id]||'';t.oninput=()=>{fx.t[t.dataset.id]=t.value;keepF();cntF()}}
+ const left=()=>auto.filter(q=>fx.a[q.id]==null).concat(op.filter(q=>!(fx.t[q.id]||'').trim())),cntF=()=>{if($('fc'))$('fc').textContent=`جاوبت على ${40-left().length} من 40`};
+ if(!end){cntF();const show=()=>{if(!$('ft'))return clearInterval(tick);$('ft').textContent=clock(Date.now()-fx.s)};show();tick=setInterval(show,1000);
+  for(const b of app.querySelectorAll('[data-o]'))b.onclick=()=>{fx.a[b.dataset.id]=+b.dataset.o;keepF();for(const x of b.parentElement.children){const on=x===b;x.className=on?'sel':'';x.setAttribute('aria-pressed',on)}cntF()};
+  const close=()=>{fx.e=Date.now();keepF();final();scrollTo(0,0)};
+  $('fe').onclick=()=>{const l=left();if(!l.length)return close();$('ask').innerHTML=`<div class="warn"><p><b>باقي ${l.length} بدون إجابة.</b> إذا حليت المقالي على ورقة فعادي، سلّم.</p><div class="act"><button class="btn" type="button" id="fy">سلّم الآن</button><button class="btn alt" type="button" id="fb">ارجع للناقص</button></div></div>`;
+   $('fy').onclick=close;$('fb').onclick=()=>$(l[0].id).scrollIntoView({block:'center'});$('ask').scrollIntoView({block:'center'})}}
+ else{const upd=()=>{const g=auto.filter(q=>fx.a[q.id]===q.right).length,e=op.reduce((n,q)=>n+(fx.m[q.id]||0),0),w=op.filter(q=>fx.m[q.id]==null).length;$('fs').textContent=`${g+e} / 40`;$('fs').dir='ltr';$('fs').style.textAlign='right';$('fd').textContent=`الاختيار وصح أو خطأ: ${g} من 36. المقالي: ${e} من 4${w?`، باقي ${w} تصححها بنفسك تحت`:''}. الوقت ${clock(fx.e-fx.s)}`;for(const b of app.querySelectorAll('[data-m]'))b.setAttribute('aria-pressed',fx.m[b.dataset.id]===+b.dataset.m)};upd();
+  for(const b of app.querySelectorAll('[data-m]'))b.onclick=()=>{fx.m[b.dataset.id]=+b.dataset.m;keepF();upd()};
+  const bad=auto.find(q=>fx.a[q.id]!==q.right);if(bad)$('fw').onclick=()=>$(bad.id).scrollIntoView({block:'center'});else $('fw').remove();
+  $('fn').onclick=()=>{fx=null;keepF();finalStart();scrollTo(0,0)}}}
 /* ---------- أذكار قبل الاختبار ---------- */
 const DHIKR=['سبحان الله','الحمد لله','لا إله إلا الله','الله أكبر','أستغفر الله'];
-function dhikr(ids,mode){app.innerHTML=`<section class="hero"><div class="wrap"><h1>قبل ما تبدأ، اذكر الله</h1><p>قل كل ذكر واضغط عليه.</p>
+function dhikr(start){app.innerHTML=`<section class="hero"><div class="wrap"><h1>قبل ما تبدأ، اذكر الله</h1><p>قل كل ذكر واضغط عليه.</p>
 <div class="dhikr">${DHIKR.map(t=>`<button type="button" aria-pressed="false"><span>${t}</span><i aria-hidden="true">✓</i></button>`).join('')}</div>
 <div class="dua"><h3>دعاء التيسير</h3><p>اللهم لا سهل إلا ما جعلته سهلًا، وأنت تجعل الحزن إذا شئت سهلًا.</p></div>
 <div class="act"><button class="btn" type="button" id="bism">بسم الله، ابدأ الاختبار</button></div></div></section>`;
  for(const b of app.querySelectorAll('.dhikr button'))b.onclick=()=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');
- $('bism').onclick=()=>{begin(ids,mode);scrollTo(0,0)}}
+ $('bism').onclick=()=>{start();scrollTo(0,0)}}
 function examEnd(){const n=ex.ids.length,bad=ex.ids.filter(id=>!good(id)),ok=n-bad.length;
  const by=Object.entries(W).map(([k,w])=>{const a=ex.ids.filter(id=>Q[id].k===k);return[w.t,a.filter(good).length,a.length]}).filter(x=>x[2]);
  app.innerHTML=`<section class="score"><div class="wrap"><h1>نتيجتك</h1><b>${Math.round(ok/n*100)}%</b><p>جاوبت صح على ${ok} من ${n}</p></div></section>
@@ -511,8 +595,8 @@ ${ESSAY.map((q,i)=>`<article class="res"><h3>السؤال ${i+1}: ${W[q.k].t}</h
  for(const b of app.querySelectorAll('[data-m]'))b.onclick=()=>{(es[b.dataset.id]??={}).m=+b.dataset.m;keepE();upd()};
  $('es-reset').onclick=e=>{const b=e.target;if(!b.dataset.sure){b.dataset.sure=1;b.textContent='اضغط مرة ثانية لمسح حلولك';return}es={};keepE();essay();scrollTo(0,0)};upd()}
 function route(){const h=location.hash.slice(1)||'home',m=h.match(/^(w[1-7])(?:-(\d+))?$/);
- if(m&&m[2]&&W[m[1]].all[m[2]-1])question(m[1],+m[2]);else if(m)paper(m[1]);else(({exam,essay,summary,rules:rulesPage,mistakes})[h]||home)();
- for(const a of document.querySelectorAll('nav a')){const t=a.hash.slice(1);if(t===h||(t==='summary'&&h==='rules')||(t==='home'&&(m||h==='home')))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
+ if(m&&m[2]&&W[m[1]].all[m[2]-1])question(m[1],+m[2]);else if(m)paper(m[1]);else(({exam,final,essay,summary,rules:rulesPage,mistakes})[h]||home)();
+ for(const a of document.querySelectorAll('nav a')){const t=a.hash.slice(1);if(t===h||(t==='summary'&&h==='rules')||(t==='exam'&&h==='final')||(t==='home'&&(m||h==='home')))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
  scrollTo(0,0)}
 addEventListener('hashchange',route);
 addEventListener('keydown',e=>{const m=location.hash.match(/^#(w[1-7])-(\d+)$/);if(!m||e.altKey||e.metaKey||e.ctrlKey||e.target.closest?.('.strip'))return;const n=+m[2]+(e.key==='ArrowLeft'?1:e.key==='ArrowRight'?-1:0);if(n!==+m[2]&&W[m[1]].all[n-1])location.hash=m[1]+'-'+n});
