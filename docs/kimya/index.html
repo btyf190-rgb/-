@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مذاكرة الكيمياء</title>
+<meta name="claude:search" content="Arabic right-to-left chemistry study site for a secondary-school final: seven short chapters with worked problems, an essay section with hidden solutions, a guided mode that teaches one short fact then quizzes it at once and repeats mistakes, a one-line cheat list, a football penalty-shootout quiz game where the goal corners are the answers, small interactive drawings inside the lessons, a formula-naming drill, flashcards and a marked mock exam. Copper-sulfate blue with cobalt pink on white. موقع مذاكرة كيمياء، شرح واختبار نهائي.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Readex+Pro:wght@500;700&display=swap">
+<style>
+/* الألوان من بلورات الدرس نفسه: أزرق كبريتات النحاس المائية وزهري كلوريد الكوبلت المائي */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#061a33);--ink:light-dark(#0b1a2e,#eef5ff);--soft:light-dark(#4d5b70,#a9bdd8);--line:light-dark(#cfd9e6,#234468);--blue:light-dark(#0a55b5,#8cc4ff);--fill:light-dark(#0a55b5,#0d4a95);--pink:light-dark(#c4185c,#ff8db6);--pinkf:#ffb0cc;--rose:light-dark(#ffe6ef,#43203a);--ok:light-dark(#0c6b48,#7ee0b2);--okbg:light-dark(#e0f5ea,#0f3a38);--no:light-dark(#b3261e,#ff9d94);--nobg:light-dark(#fde9e7,#46222b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.85 "IBM Plex Sans Arabic","Noto Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Readex Pro","IBM Plex Sans Arabic",Tahoma,sans-serif;font-weight:700;line-height:1.4;margin:0}
+h1{font-size:clamp(30px,6vw,50px);line-height:1.25}h2{font-size:clamp(23px,4vw,30px)}h3{font-size:19px}
+p,ul,ol{margin:0}a{color:var(--blue)}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}svg{display:block;width:100%;height:auto}
+.wrap{max-width:1080px;margin:auto;padding-inline:max(16px,4vw)}.f,.m{direction:ltr;unicode-bidi:isolate;display:inline-block;white-space:nowrap}.m{max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle;scrollbar-width:none;padding-block:1px}.m.r{direction:rtl;white-space:normal}
+sub,sup{font-size:.7em;line-height:0}.fr{display:inline-grid;vertical-align:middle;text-align:center;margin-inline:.25em;line-height:1.5}.fr>span:first-child{border-bottom:1.5px solid;padding-inline:.3em}.fr>span+span{padding-inline:.3em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px}
+header a{color:var(--ink);text-decoration:none;min-height:52px;display:inline-flex;align-items:center;font-weight:500;border-bottom:4px solid transparent}
+header .brand{font:700 19px "Readex Pro",Tahoma,sans-serif}nav{display:flex;gap:20px}nav a[aria-current]{border-color:var(--pink);color:var(--blue)}
+@media(max-width:600px){header .brand{display:none}nav{width:100%;justify-content:space-between;gap:2px}nav a{font-size:14.5px}}
+main{min-height:85vh}footer{background:var(--fill);color:#fff;padding:24px 0;font-size:15px}
+</style>
+<header><div class="wrap"><a class="brand" href="#home">مذاكرة الكيمياء</a><nav aria-label="الأقسام"><a href="#home">الفصول</a><a href="#easy">ذاكر معي</a><a href="#cup">الكأس</a><a href="#essay">المقالي</a><a href="#exam">الاختبار</a><a href="#review">المراجعة</a></nav></div></header>
+<style>
+.hero{background:var(--fill);color:#fff}.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:28px;align-items:center;padding-block:34px}
+.hero p{margin-top:14px;font-size:18px;max-width:32em}@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:24px;gap:14px}}
+.sec{padding-block:36px 6px}.sec>p,.lead{color:var(--soft);max-width:44em}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{min-height:48px;padding:8px 20px;border:2px solid var(--fill);background:var(--fill);color:#fff;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;border-radius:6px}
+.btn.alt{background:transparent;color:var(--blue);border-color:var(--blue)}.btn.pk,.hero .btn{background:var(--pinkf);border-color:var(--pinkf);color:#3b0a20}.hero .btn.alt{background:transparent;color:#fff;border-color:#fff}
+/* بلاطات الفصول على شكل مربعات الجدول الدوري */
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:18px}@media(max-width:900px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:620px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tile{background:var(--fill);color:#fff;text-decoration:none;padding:12px 14px;display:flex;flex-direction:column;min-height:176px;border-radius:4px}.tile:nth-child(3n+2){background:var(--pinkf);color:#3b0a20}
+.tile span{display:flex;justify-content:space-between;font-weight:700;font-size:15px}.tile .big{font-size:42px;line-height:1.5;direction:ltr;text-align:center}.tile b{line-height:1.45}.tile small{font-size:13.5px;margin-top:auto;padding-top:6px}
+.tile:hover{outline:3px solid var(--ink)}.tile.x{background:none!important;color:var(--ink)!important;border:2px solid var(--ink)}
+.days{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:18px;border-top:4px solid var(--fill)}.days div{padding:14px 0;padding-inline-end:20px}.days h3{color:var(--pink)}@media(max-width:700px){.days{grid-template-columns:minmax(0,1fr)}.days div{border-bottom:1px solid var(--line)}}
+.chh{background:var(--fill);color:#fff}.chh .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;padding-block:26px}.chh .big{font-size:clamp(76px,18vw,150px);line-height:1;color:var(--pinkf)}.chh p{margin-top:8px}.chh small{font-size:15px}
+.toc{list-style:none;padding:0;margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));column-gap:24px}.toc a{display:block;padding:9px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}.hot{color:var(--pink);font-weight:700;font-size:14px}
+.les{padding-block:34px;border-bottom:1px solid var(--line)}.les>h2 small{display:block;font:500 15px "IBM Plex Sans Arabic",sans-serif;color:var(--soft)}.les>*+*{margin-top:14px}.les>p,.les>ul,.les>ol{max-width:44em}
+ul.u,ol.o{padding-inline-start:24px}.u li,.o li{padding:3px 0}.o li::marker{font-weight:700;color:var(--blue)}
+dl{margin:0;padding:10px 0;border-block:1px solid var(--line)}dt{font-weight:700;color:var(--blue)}dd{margin:0}
+.law{background:var(--fill);color:#fff;padding:18px;text-align:center;border-radius:6px}.law h3{font-size:16px;color:var(--pinkf)}.law .eq{font-size:clamp(20px,5vw,28px);font-weight:700;padding:8px 0;line-height:1.9}.law p{font-size:16px}
+.note{background:var(--rose);padding:12px 16px;border-radius:6px}.warn{border:2px solid var(--pink);padding:10px 16px;border-radius:6px}.note>b,.warn>b{color:var(--pink)}
+.tb{overflow-x:auto}table{border-collapse:collapse;width:100%;max-width:760px}th{background:var(--fill);color:#fff;font-weight:500;text-align:start;padding:8px 10px;line-height:1.5}td{padding:8px 10px;border-bottom:1px solid var(--line);line-height:1.6}td:first-child{font-weight:500}@media(max-width:600px){table{font-size:15px}th,td{padding:7px 6px}}
+.ex{border:2px solid var(--blue);border-radius:6px;padding:16px}.ex h3{color:var(--blue)}.ex ol{margin-top:8px}.ans{background:var(--okbg);padding:10px 14px;border-radius:6px;margin-top:12px;font-weight:500}.ans>b{color:var(--ok)}
+.card{border-bottom:1px solid var(--line);padding:22px 0}.card>small{color:var(--soft)}.card h3+p,.card small+p{font-size:18px;margin-top:4px}.card textarea{display:block;width:100%;min-height:84px;margin-top:10px;padding:10px 12px;font-size:16px;background:var(--bg);border:1.5px solid var(--soft);border-radius:6px;resize:vertical}.sol{margin-top:12px}.sol .tool{margin-top:12px}
+/* الأدوات */
+.tool{background:var(--fill);color:#fff;padding:18px;border-radius:6px}.hero .tool{padding:0;background:none}.tool svg text{fill:#fff;font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif}.tool h3{font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.chips button{min-height:44px;min-width:46px;padding:4px 12px;background:transparent;border:1.5px solid #ffffff90;border-radius:6px;color:#fff;font-weight:500}.chips [aria-pressed=true]{background:var(--pinkf);color:#3b0a20;border-color:var(--pinkf)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:20px;align-items:center;margin-top:10px}.hero .split{gap:12px}@media(max-width:560px){.split{grid-template-columns:minmax(0,1fr)}.split svg{max-width:300px;margin:auto}.hero .split{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px;text-align:center}.facts div{background:#00000030;padding:6px;border-radius:6px;font-size:15px;line-height:1.5}.facts b{display:block;font-size:24px;color:var(--pinkf)}
+.conf{font-size:clamp(17px,4.6vw,24px);font-weight:700;line-height:1.7}.boxes{display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:8px;direction:ltr;font-size:13px}.boxes>span{text-align:center;line-height:1.5}.boxes i{display:inline-block;width:24px;height:26px;border:1.5px solid #fff;font-style:normal;line-height:24px;margin-inline:-.75px;font-size:15px}
+@keyframes sp{to{transform:rotate(360deg)}}.ring{transform-origin:150px 150px;animation:sp 26s linear infinite}.ring:nth-of-type(even){animation-direction:reverse;animation-duration:36s}
+input[type=range]{width:100%;height:44px;accent-color:var(--pinkf);direction:ltr}.tool input[type=number],.tool select{width:100%;min-height:46px;font-size:16px;background:#fff;color:#0b1a2e;border:0;border-radius:6px;padding:6px 10px}.tool label{display:block;font-size:15px}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}.out{margin-top:12px;font-size:18px}.out .huge{font-size:clamp(30px,8vw,46px);font-weight:700;color:var(--pinkf);line-height:1.5}
+.rad{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:3px;direction:ltr;margin-top:10px}.rad button{aspect-ratio:1;border:0;padding:0;background:#00000030;color:#fff;display:grid;place-items:center;border-radius:4px;position:relative;font-weight:700;font-size:14px}.rad i{position:absolute;border-radius:50%;background:#ffffff38}.rad span{position:relative}.rad [aria-pressed=true]{background:var(--pinkf);color:#3b0a20}
+.shs{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:10px}.shs div{background:#00000028;border-radius:6px;padding:10px;text-align:center;line-height:1.6;font-size:15px}.shs svg{max-width:120px;margin:auto}.shs b{font-size:19px;color:var(--pinkf)}
+.tool .o li::marker{color:var(--pinkf)}.tool input{color-scheme:light}.law .m{white-space:normal}.les dl+dl{border-top:0;margin-top:0}.hero .chips{gap:6px}.hero .chips button{padding:4px 6px;min-width:44px}@media(max-width:560px){.hero .facts{gap:4px}.hero .facts div{padding:6px 0;font-size:13px}}
+/* ذاكر معي */
+.ezr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;width:100%;padding:14px 0;background:none;border:0;border-bottom:1px solid var(--line);text-align:start}.ezr:hover b{color:var(--blue)}.ezr .bar{grid-column:1/-1;margin:0}.ezr>span:nth-child(2){color:var(--soft)}
+.bite{background:var(--fill);color:#fff;border-radius:8px;padding:26px 22px;margin-top:18px;text-align:center;font-size:18px}.bite h2{font-size:clamp(24px,6.5vw,34px)}.bite>p:not(.bh){opacity:.85;font-size:16px}.bite h2+p{margin-top:14px}.bv{font:700 clamp(23px,6.2vw,34px)/1.6 "Readex Pro",Tahoma,sans-serif;color:var(--pinkf)}.bite .m,.zb .m{white-space:normal}.bh{border-top:1px solid #ffffff50;margin-top:16px;padding-top:14px}
+.lk{background:none;border:0;padding:0 0 0 10px;min-height:44px;color:var(--blue);text-decoration:underline}
+.zb>div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}.zb small{display:block;color:var(--soft);font-size:15px}
+/* الكأس */
+.cupb{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:center;background:var(--fill);color:#fff;text-decoration:none;border-radius:8px;padding:18px}.cupb b{display:block;font:700 24px "Readex Pro",Tahoma,sans-serif}
+.gm{max-width:720px;padding-block:10px 40px}.gt{display:flex;justify-content:space-between;align-items:center;gap:8px}.gt .lk{padding:0;font-size:15px}.pens{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}.pens i{width:16px;height:16px;border-radius:50%;border:2px solid var(--soft)}.pens .in{background:var(--ok);border-color:var(--ok)}.pens .ms{background:var(--no);border-color:var(--no)}.pens .now{border-color:var(--pink);box-shadow:0 0 0 2px var(--pink)}
+.gm .qt{margin:4px 0 12px;font-size:20px;line-height:1.6}.pit{position:relative;height:420px;border-radius:8px;overflow:hidden}.pit .bg{position:absolute;inset:0;height:100%}
+.goal{position:absolute;inset-inline:5%;top:48px;height:232px;border:7px solid #fff;border-bottom:0;background:repeating-linear-gradient(45deg,#ffffff38 0 1px,transparent 1px 11px),repeating-linear-gradient(-45deg,#ffffff38 0 1px,transparent 1px 11px),#0b1f44b0}
+.tg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:70px;gap:9px;padding:9px}.tg button{background:#ffffffee;color:#0b1a2e;border:2px dashed #0a55b5;border-radius:6px;font-weight:700;font-size:15px;line-height:1.35;padding:4px 6px}.tg button:enabled:hover{background:#ffe6ef}.tg button:disabled{cursor:default}.tg .yes{background:#bff0d8;border:3px solid #0c6b48}.tg .no{background:#ffd2cd;border:3px solid #b3261e}.tg .m{white-space:normal}
+.kp{position:absolute;width:76px;left:calc(50% - 38px);top:200px;pointer-events:none}.bl{position:absolute;width:54px;left:calc(50% - 27px);top:345px;pointer-events:none}
+.shout{position:absolute;inset-inline:0;top:290px;text-align:center;font:700 clamp(36px,11vw,64px)/1.3 "Readex Pro",Tahoma,sans-serif;color:#fff;opacity:0;pointer-events:none;text-shadow:0 3px 0 #0b1a2e}.shout.s{font-size:32px}.shout.on{opacity:1;animation:pop .45s cubic-bezier(.2,1.6,.4,1)}@keyframes pop{from{transform:scale(.3);opacity:0}}
+.cf{position:absolute;top:0;width:9px;height:14px;pointer-events:none}.hint{text-align:center;color:var(--soft);margin-top:10px}
+/* الاختبار */
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}@media(max-width:560px){.opts{grid-template-columns:minmax(0,1fr)}.opts.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.opts button{min-height:54px;padding:8px 14px;background:var(--bg);border:2px solid var(--line);border-radius:6px;text-align:start}.opts .sel{border-color:var(--blue);background:var(--blue);color:var(--bg)}.opts .yes{border-color:var(--ok);background:var(--okbg)}.opts .no{border-color:var(--no);background:var(--nobg)}.opts button:disabled{cursor:default;color:var(--ink)}
+.qt{font-size:21px;font-weight:500;line-height:1.75;margin-top:12px}.bar{height:8px;background:var(--line);margin-top:12px}.bar i{display:block;height:100%;background:var(--pink)}
+.fb{margin-top:14px;padding:12px 16px;border-radius:6px}.fb.yes{background:var(--okbg)}.fb.no{background:var(--nobg)}
+.pick{border:0;padding:0;margin:20px 0 0}.pick legend{font-weight:700;padding:0}.pick label{display:flex;gap:12px;align-items:center;min-height:52px;border-bottom:1px solid var(--line)}.pick input{width:22px;height:22px;accent-color:var(--fill);flex:none}
+.flip{display:block;width:100%;min-height:230px;background:var(--fill);color:#fff;border:0;border-radius:8px;padding:24px;font-size:clamp(20px,5vw,28px);font-weight:700;line-height:1.7;margin-top:16px}.flip.b{background:var(--pinkf);color:#3b0a20}.flip small{display:block;font-size:15px;font-weight:400;margin-top:10px}
+.laws{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}@media(max-width:700px){.laws{grid-template-columns:minmax(0,1fr)}}
+.mis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 20px;padding:14px 0;border-bottom:1px solid var(--line)}.mis p:first-child{color:var(--no)}.mis p:last-child{color:var(--ok);font-weight:500}@media(max-width:600px){.mis{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main id="app"><section class="hero"><div class="wrap"><h1>جارٍ تجهيز الدروس…</h1></div></section></main>
+<footer><div class="wrap">الشرح مبني على صفحات كتاب الكيمياء المحددة بأرقامها المطبوعة. تقدمك محفوظ على هذا الجهاز فقط.</div></footer>
+<script>
+/* محتوى الدروس. الرموز: {H2O} صيغة، ~1s2~ توزيع، $..$ رياضيات، @..@ قانون بالعربي، *..* مهم */
+const D=(t,d)=>({k:'d',t,d}),L=(t,m,s)=>({k:'l',t,m,s}),U=(...a)=>({k:'u',a}),O=(...a)=>({k:'o',a}),T=(h,...r)=>({k:'t',h,r}),
+X=(t,q,s,a)=>({k:'x',t,q,s,a}),N=t=>({k:'n',t}),W=t=>({k:'w',t}),G=(g,v)=>({k:'g',g,v});
+window.CH=[
+{id:'c1',n:1,sy:'e⁻',t:'الإلكترونات في الذرات',pg:'17، 19، 28، 29، 30',idea:'الضوء والإلكترون كلاهما يتعامل مع الطاقة على دفعات محددة، والإلكترونات تسكن حول النواة في مستويات مرتبة.',
+ls:[
+{h:'الطاقة تجي على دفعات: مفهوم الكم',p:'17',b:[
+'سخّن قطعة حديد: رمادية، ثم حمراء، ثم برتقالية، ثم زرقاء. كل ما زادت حرارتها زادت طاقتها، فتبعث ضوءًا بتردد أعلى ولون مختلف. النموذج الموجي للضوء ما قدر يفسّر هذا.',
+'العالم *ماكس بلانك* (عام 1900) حلّها: المادة ما تكسب ولا تخسر الطاقة بشكل متصل، بل على دفعات صغيرة محددة.',
+D('الكم','أقل كمية من الطاقة يمكن أن تكتسبها الذرة أو تفقدها.'),
+N('تخيّل الدَّرَج والمنحدر. على المنحدر تقف في أي ارتفاع، أما على الدرج فتقف على درجة كاملة أو لا تقف. طاقة الذرة درج، وكل درجة هي كم.'),
+U('النموذج الموجي *فشل* في تفسير: لماذا تطلق الأجسام الساخنة ترددات محددة فقط، ولماذا تطلق بعض الفلزات إلكترونات عندما يسقط عليها ضوء له تردد معين.','*لماذا يتغير لون الجسم الساخن؟* لأن طاقته تزيد مع الحرارة، فيبعث ضوءًا بترددات وأطوال موجية مختلفة.')]},
+{h:'الفوتون وطاقته',p:'19',b:[
+'*أينشتاين* (1905) قال إن للضوء *طبيعة ثنائية*: له خواص موجية وخواص مادية. الضوء حزمة من جسيمات اسمها فوتونات.',
+D('الفوتون','جُسيم لا كتلة له يحمل كمًّا من الطاقة.'),
+L('طاقة الفوتون','E_{photon} = h f',['$E$ طاقة الفوتون، وحدتها الجول $J$','$h$ ثابت بلانك $= 6.626 × 10^{-34} J·s$','$f$ تردد الضوء، وحدته $s^{-1}$ أو $Hz$']),
+'كل ما زاد التردد زادت الطاقة، فالعلاقة *طردية*. ولكل فوتون حد معين من الطاقة لازم يوصله حتى يطلق إلكترونًا من سطح الفلز (التأثير الكهروضوئي).',
+X('مثال 2-1','ما طاقة فوتون الجزء البنفسجي من ضوء الشمس إذا كان تردده $7.230 × 10^{14} s^{-1}$؟',['المعطى: $f = 7.230 × 10^{14} s^{-1}$','القانون: $E = h f$','نعوّض: $E = (6.626 × 10^{-34})(7.230 × 10^{14})$','نضرب الأرقام: $6.626 × 7.230 = 47.91$','نجمع الأسس: $-34 + 14 = -20$، يعني $47.91 × 10^{-20}$'],'$E = 4.791 × 10^{-19} J$'),
+W('عند ضرب قوى العشرة *نجمع* الأسس، ما نضربها.')]},
+{h:'مستويات الطاقة الرئيسة',p:'28',b:[
+'ما نقدر نحدد مكان الإلكترون بالضبط، فنرسم المنطقة اللي احتمال وجوده فيها *90%*.',
+D('عدد الكم الرئيس (n)','يشير إلى الحجم النسبي وطاقة المستويات. كلما زادت n زاد حجم المستوى وابتعد الإلكترون عن النواة وزادت الطاقة.'),
+U('قيم n من *1 إلى 7*، ورموز المستويات بالترتيب: K, L, M, N, O, P, Q.','إذا كان إلكترون الهيدروجين في $n = 1$ فالذرة في *الحالة المستقرة*.')]},
+{h:'المستويات الثانوية: s و p و d و f',p:'28',hot:1,b:[
+'كل مستوى رئيس بداخله مستويات ثانوية، وعددها يساوي n (حتى الرابع).',
+N('فكّر في عمارة: المستوى الرئيس هو *الدور*، والمستوى الثانوي هو *الشقة*، والمستوى الفرعي هو *الغرفة*، وكل غرفة تتسع لإلكترونين فقط.'),
+T(['الثانوي','كم غرفة (فرعي)','كم إلكترون'],['s','1','2'],['p','3','6'],['d','5','10'],['f','7','14']),
+W('احفظها: 2، 6، 10، 14. كل مرة نزيد 4.')]},
+{h:'أشكال المستويات الفرعية',p:'29',b:[
+G('orbitals'),
+U('*s* شكله كروي، ويكبر حجمه كلما زادت n (2s أكبر من 1s).','*p* شكله فصّان، وله ثلاثة اتجاهات: $p_x$ و $p_y$ و $p_z$.','*d* خمسة: أربعة منها متشابهة الشكل، والخامس $d_{z²}$ شكله مختلف.','*f* سبعة، أشكالها معقدة ومتعددة الفصوص.','كل مستوى فرعي فيه إلكترونان *كحد أعلى*.')]},
+{h:'جدول المستويات الأربعة الأولى',p:'30',hot:1,b:[
+T(['n','الثانوية الموجودة','عدد الفرعية في كل منها','المجموع n²'],['1','s','1','1'],['2','s, p','1, 3','4'],['3','s, p, d','1, 3, 5','9'],['4','s, p, d, f','1, 3, 5, 7','16']),
+L('عدد المستويات الفرعية','n^2',['مثال: في المستوى الثالث $3^2 = 9$ مستويات فرعية.','وبما أن كل فرعي فيه إلكترونان، فأقصى عدد إلكترونات هو $2n^2$، ففي الثالث $18$.']),
+N('عدد المستويات الفرعية في كل ثانوي دائمًا عدد فردي: 1، 3، 5، 7.')]},
+{h:'التوزيع الإلكتروني: السؤال المضمون',p:'30، 32، 34',hot:1,b:[
+'التوزيع الإلكتروني هو ترتيب الإلكترونات في الذرة. نملأ دائمًا من الأقل طاقة للأعلى (مبدأ أوفباو).',
+{k:'l',t:'ترتيب التعبئة، احفظه مثل اسمك',m:'1s → 2s → 2p → 3s → 3p → 4s → 3d → 4p',s:['لاحظ أن 4s يمتلئ *قبل* 3d.']},
+O('خذ العدد الذري، فهو عدد الإلكترونات.','وزّعها بالترتيب: s تأخذ 2، و p تأخذ 6، و d تأخذ 10.','تأكد أن مجموع الأرقام العلوية يساوي العدد الذري.'),
+G('atom',12),
+O('*الدورة* = أكبر رقم مستوى رئيس (n) في التوزيع.','*الفئة* = الحرف الذي انتهى عنده التوزيع (s أو p أو d).','*المجموعة*: إذا انتهى بـ s فرقم المجموعة = عدد إلكترونات s. وإذا انتهى بـ p فالمجموعة = 10 + إلكترونات التكافؤ.')]}],
+pb:[
+['19','5. احسب طاقة الفوتون إذا كان التردد: (a) $6.32 × 10^{20}$، (b) $9.50 × 10^{13}$، (c) $1.05 × 10^{16}$ بوحدة $s^{-1}$.',['نستخدم $E = h f$ في كل مرة.','(a) $6.626 × 10^{-34} × 6.32 × 10^{20}$','(b) $6.626 × 10^{-34} × 9.50 × 10^{13}$','(c) $6.626 × 10^{-34} × 1.05 × 10^{16}$'],'(a) $4.19 × 10^{-13} J$ ، (b) $6.29 × 10^{-20} J$ ، (c) $6.96 × 10^{-18} J$'],
+['19','6. موجات ميكروويف طولها الموجي $0.125 m$. ما طاقة الفوتون؟',['المعطى طول موجي، فنحسب التردد أولًا: $f = [c|λ]$','$f = [3.00 × 10^8|0.125] = 2.40 × 10^9 s^{-1}$','$E = 6.626 × 10^{-34} × 2.40 × 10^9$'],'$E = 1.59 × 10^{-24} J$'],
+['19','7. تحفيز: ضوء أزرق طوله الموجي $4.50 × 10^2 nm$. ما طاقة الفوتون؟',['نحوّل إلى متر: $4.50 × 10^{-7} m$','$f = [3.00 × 10^8|4.50 × 10^{-7}] = 6.67 × 10^{14} s^{-1}$','$E = 6.626 × 10^{-34} × 6.67 × 10^{14}$'],'$E = 4.42 × 10^{-19} J$']]},
+
+{id:'c2',n:2,sy:'Mg',t:'الجدول الدوري',pg:'52، 56، 64',idea:'مكان العنصر في الجدول يخبرك عن خواصه: نوعه، وحجم ذرته، وسلوكه.',
+ls:[
+{h:'من رتّب العناصر؟',p:'52',hot:1,b:[
+T(['العالم','كيف رتّب','إنجازه'],['نيولاندز','الكتلة الذرية','قانون الثمانيات: الخواص تتكرر كل 8 عناصر'],['ماير','الكتلة الذرية','أثبت علاقة بين الكتلة الذرية والخواص'],['مندليف','الكتلة الذرية','تنبأ بعناصر غير مكتشفة وحدد خواصها'],['موزلي','*العدد الذري*','اكتشف أن لكل عنصر عددًا فريدًا من البروتونات']),
+N('ثلاثة رتبوا بالكتلة، وواحد فقط بالعدد الذري: *موزلي*. إذا شفت «العدد الذري» في السؤال فالجواب موزلي، وإذا شفت «تنبأ» فالجواب مندليف، وإذا شفت «ثمانيات» فالجواب نيولاندز.'),
+D('المجموعات','الأعمدة الرأسية في الجدول الدوري، وتسمى العائلات أيضًا.'),D('الدورات','الصفوف الأفقية في الجدول الدوري.'),
+'مربع العنصر فيه: الاسم، والرمز، والعدد الذري، والكتلة الذرية المتوسطة، وحالة المادة. والجدول الحديث مرتب تصاعديًّا حسب *العدد الذري*.']},
+{h:'الفلزات الانتقالية واللافلزات',p:'56',b:[
+U('*العناصر الانتقالية*: في المجموعات 3 إلى 12، وتنقسم إلى فلزات انتقالية وفلزات انتقالية داخلية.','*الفلزات الانتقالية الداخلية*: سلسلتا *اللانثانيدات* و*الأكتنيدات*، وتقعان أسفل الجدول.','*اللافلزات*: في الجزء العلوي الأيمن، غازات أو مواد صلبة هشة داكنة، ورديئة التوصيل للحرارة والكهرباء.'),
+T(['المجموعة','الاسم','الميزة'],['17','الهالوجينات','شديدة التفاعل'],['18','الغازات النبيلة','خاملة جدًّا']),
+U('*البروم Br* هو اللافلز الوحيد السائل عند درجة حرارة الغرفة.','*الأكسجين* أكثر العناصر وفرة في جسم الإنسان (65% من كتلته).','مركبات الفلور تضاف إلى معجون الأسنان وماء الشرب للحماية من التسوس.','الغازات النبيلة تستخدم في المصابيح ولوحات النيون.')]},
+{h:'نصف قطر الذرة',p:'64',hot:1,b:[
+G('radius'),
+U('*عبر الدورة* (من اليسار إلى اليمين): *يقل*. عدد البروتونات يزيد، والمستوى الرئيس ثابت، فالنواة تجذب الإلكترونات الخارجية أقوى.','*في المجموعة* (من أعلى إلى أسفل): *يزيد*. يزيد عدد مستويات الطاقة الرئيسة، فتبتعد الإلكترونات الخارجية، وتحجبها الإلكترونات الداخلية عن النواة.'),
+N('الدورة مثل فريق كل مرة يزيد فيه المدرب قوة سحب: يتقارب اللاعبون. والمجموعة مثل عمارة كل مرة نضيف لها دورًا: تكبر.'),
+W('أكبر الذرات في *أسفل يسار* الجدول، وأصغرها في *أعلى يمينه*. مثال: {Na} (186) أكبر من {Mg} (160) لأنهما في الدورة نفسها و {Na} على اليسار.')]}],
+pb:[
+['52','عرّف المجموعات والدورات.',['المجموعات: الأعمدة الرأسية (العائلات)، وعددها 18.','الدورات: الصفوف الأفقية، وعددها 7.'],'المجموعات أعمدة رأسية، والدورات صفوف أفقية.'],
+['64','كيف تفسّر نقصان نصف القطر عبر الدورة مع بقاء مستوى الطاقة الرئيس دون تغير؟',['يزيد عدد البروتونات واحدًا كلما انتقلنا يمينًا.','إلكترونات المستويات الداخلية ثابتة، فالحجب لا يزيد.','فتزيد قوة جذب النواة لإلكترونات المستوى الخارجي.'],'لأن شحنة النواة تزيد والحجب ثابت، فتنجذب الإلكترونات الخارجية أقرب إلى النواة.'],
+['56','توقع: هل الفرانسيوم صلب أم سائل أم غاز؟',['درجات انصهار الفلزات القلوية تقل كلما نزلنا: الليثيوم 180.5، الصوديوم 97.8، البوتاسيوم 63.3، الروبيديوم 39.31، السيزيوم 28.4.','الفرانسيوم تحت السيزيوم، فدرجة انصهاره متوقعة أقل من 28.4 بقليل، أي قريبة من حرارة الغرفة.'],'درجة انصهاره المتوقعة قريبة من حرارة الغرفة، فيُتوقع أن يكون سائلًا أو صلبًا على وشك الانصهار، وليس غازًا لأن درجة غليانه عالية.']]},
+
+{id:'c3',n:3,sy:'NaCl',t:'المركبات الأيونية والفلزات',pg:'84، 92، 93، 96، 100، 101',idea:'فلز يعطي إلكترونات، ولافلز يأخذها، فتتكون شحنات متعاكسة تتجاذب.',
+ls:[
+{h:'الرابطة الكيميائية وتكوّن الأيونات',p:'84',b:[
+D('الرابطة الكيميائية','قوة تجاذب تنشأ بين ذرتين أو أكثر من خلال فقد الذرة للإلكترونات أو اكتسابها أو المساهمة بها.'),
+'كل ذرة تبي تصير مثل الغاز النبيل: *ثمانية* إلكترونات تكافؤ. هذي القاعدة الثمانية.',
+D('الكاتيون','أيون *موجب* يتكون عندما *تفقد* الذرة إلكترون تكافؤ أو أكثر.'),D('الأنيون','أيون *سالب* يتكون عندما *تكتسب* الذرة إلكترونًا أو أكثر.'),
+T(['','التوزيع الإلكتروني'],['ذرة النيون {Ne}','~1s2 2s2 2p6~'],['ذرة الصوديوم {Na}','~1s2 2s2 2p6 3s1~'],['أيون الصوديوم {Na^+}','~1s2 2s2 2p6~']),
+'الصوديوم عنده إلكترون زائد في 3s. إذا فقده صار توزيعه مثل النيون واستقر، وصارت شحنته $+1$.',
+N('لاعب انتقل من فريقك: نقص عندك *سالب*، فصرت *موجبًا*. الإلكترون سالب، ففقده يعطيك شحنة موجبة.')]},
+{h:'الشبكة البلورية',p:'92',b:[
+D('الشبكة البلورية','ترتيب هندسي للجسيمات ثلاثي الأبعاد، يحاط فيه الأيون الموجب بأيونات سالبة، والسالب بأيونات موجبة.'),
+'تختلف أشكال البلورات بسبب *حجم الأيونات وأعدادها المترابطة*.',
+U('*سليكات*: تحتوي أيون {SiO3^2-}، ومثالها البيرل {Be3Al2Si6O18}.','*كربونات*: مثالها الأراجونيت {CaCO3}.','*كبريتات*: مثالها الباريت {BaSO4}.')]},
+{h:'خواص المركبات الأيونية',p:'92، 93',hot:1,b:[
+T(['الخاصية','السبب'],['الصلب *لا* يوصل الكهرباء','الأيونات مقيدة في أماكنها'],['المصهور أو المحلول *يوصل*','الأيونات تصير حرة الحركة'],['درجات انصهار وغليان عالية','الروابط الأيونية قوية وتحتاج طاقة كبيرة'],['قوية وصلبة وهشة','التجاذب يثبت الأيونات، وعند الطرق تتقابل الشحنات المتشابهة فتتنافر وتنكسر البلورة']),
+D('الإلكتروليت','المركب الأيوني الذي يوصل محلوله التيار الكهربائي.'),
+'أعلى درجة انصهار في جدول الكتاب لـ {MgO}: $2852$ درجة سيليزية. وألوان الأحجار الكريمة الزاهية سببها وجود فلزات انتقالية في الشبكة البلورية.']},
+{h:'كتابة صيغ المركبات الأيونية',p:'96، 100',hot:1,b:[
+D('وحدة الصيغة الكيميائية','أبسط نسبة للأيونات في المركب الأيوني، وشحنتها الكلية *صفر*.'),D('الأيون الأحادي الذرة','أيون يتكون من ذرة عنصر واحدة مشحونة، مثل {Mg^2+} و {Br^-}.'),
+T(['المجموعة','مثال','الشحنة'],['1','Na, K, Li','$+1$'],['2','Mg, Ca, Ba','$+2$'],['15','N, P','$-3$'],['16','O, S','$-2$'],['17','F, Cl, Br, I','$-1$']),
+O('اكتب رمز الموجب أولًا ثم السالب، ومع كل واحد شحنته.','بدّل: رقم شحنة كل أيون ينزل تحت الآخر.','اختصر الأرقام إذا قبلت، والرقم 1 لا يُكتب.','الأيون العديد الذرات إذا تكرر نضعه بين *قوسين*.'),
+G('cross'),
+X('مثال 3-3','اكتب صيغة المركب المكوّن من أيوني الكالسيوم والفوسفات.',['الكالسيوم من المجموعة 2: {Ca^2+}','الفوسفات: {PO4^3-}','نبدّل: 3 تحت الكالسيوم، و 2 تحت الفوسفات','نتأكد: $3(+2) + 2(-3) = 0$'],'{Ca3(PO4)2}')]},
+{h:'تسمية الأيونات الأكسجينية',p:'100، 101',hot:1,b:[
+D('الأيون الأكسجيني السالب','أيون عديد الذرات، يتكون غالبًا من لافلز مرتبط بذرة أكسجين أو أكثر.'),
+'الاسم يعتمد على *عدد ذرات الأكسجين*: الأكثر ينتهي بـ «ات»، والأقل ينتهي بـ «يت».',
+T(['الأيون','الاسم','الأيون','الاسم'],['{NO3^-}','نترات','{NO2^-}','نيتريت'],['{SO4^2-}','كبريتات','{SO3^2-}','كبريتيت']),
+'الكلور عنده أربعة:',
+T(['الأيون','ذرات O','القاعدة','الاسم'],['{ClO4^-}','4','بير...ات','بيركلورات'],['{ClO3^-}','3','...ات','كلورات'],['{ClO2^-}','2','...يت','كلوريت'],['{ClO^-}','1','هيبو...يت','هيبوكلوريت']),
+N('*ات* فيها أكسجين أكثر، و*يت* أقل. «بير» يعني الحد الأعلى، و«هيبو» يعني الحد الأدنى.')]},
+{h:'تسمية المركبات الأيونية',p:'101',hot:1,b:[
+O('نقول اسم *السالب أولًا* ثم الموجب. (في الصيغة العكس: الموجب يُكتب أولًا.)','السالب الأحادي نضيف له «يد»: كلور ← كلوريد، أكسجين ← أكسيد.','الموجب يبقى اسمه كما هو.','إذا كان للفلز أكثر من عدد تأكسد (انتقالي) نكتبه برقم روماني بين قوسين.','السالب العديد الذرات يبقى اسمه: هيدروكسيد، نترات، كبريتات.'),
+T(['الصيغة','الاسم'],['{CaO}','أكسيد الكالسيوم'],['{FeO}','أكسيد الحديد (II)'],['{Fe2O3}','أكسيد الحديد (III)'],['{NaOH}','هيدروكسيد الصوديوم'],['{(NH4)2S}','كبريتيد الأمونيوم']),
+W('أكاسيد الحديد: اضرب شحنة الأكسجين في عدده. {Fe2O3}: ثلاثة أكسجين = $-6$، نقسمها على 2 حديد = $+3$، فهو الحديد (III).')]}],
+pb:[
+['100','24. اكتب صيغة المركب من الصوديوم والنترات.',['{Na^+} و {NO3^-}','الشحنتان متساويتان، فالنسبة 1:1'],'{NaNO3}'],
+['100','25. اكتب صيغة المركب من الكالسيوم والكلورات.',['{Ca^2+} و {ClO3^-}','نحتاج 2 كلورات، ونضعها بين قوسين'],'{Ca(ClO3)2}'],
+['100','26. اكتب صيغة المركب من الألومنيوم والكربونات.',['{Al^3+} و {CO3^2-}','نبدّل الشحنات: 2 ألومنيوم و 3 كربونات','تأكد: $2(+3) + 3(-2) = 0$'],'{Al2(CO3)3}'],
+['100','27. تحفيز: صيغة مركب من عنصر في المجموعة 2 (رمزه X) مع أيون من الكربون والأكسجين فقط.',['المجموعة 2 شحنتها $+2$','الأيون هو الكربونات {CO3^2-}','الشحنتان متساويتان، فالنسبة 1:1'],'{XCO3}، مثل {CaCO3}'],
+['101','28 إلى 32. سمِّ: {NaBr} ، {CaCl2} ، {KOH} ، {Cu(NO3)2} ، {Ag2CrO4}',['السالب أولًا ثم الموجب.','النحاس له أكثر من عدد تأكسد: نترات واحدة $-1$، فاثنتان $-2$، فالنحاس $+2$.','{CrO4^2-} اسمه كرومات.'],'بروميد الصوديوم، كلوريد الكالسيوم، هيدروكسيد البوتاسيوم، نترات النحاس (II)، كرومات الفضة'],
+['101','33. تحفيز: ما اسم {NH4ClO4}؟',['{NH4^+} أمونيوم','{ClO4^-} بيركلورات'],'بيركلورات الأمونيوم'],
+['92','أي المعادن في الشكل 3-7 سليكات، وأيها كربونات؟',['السليكات فيها Si و O، والكربونات فيها {CO3}'],'البيرل سليكات، والأراجونيت كربونات (والباريت كبريتات).']]},
+
+{id:'c4',n:4,sy:'H₂O',t:'الروابط التساهمية',pg:'118 إلى 123، 126، 128، 129، 132، 133، 142، 145',idea:'لافلز مع لافلز: لا أحد يعطي ولا أحد يأخذ، بل يتشاركان الإلكترونات.',
+ls:[
+{h:'ما الرابطة التساهمية؟',p:'118، 119',b:[
+D('الرابطة التساهمية','رابطة كيميائية تنتج عن مشاركة الذرتين بزوج إلكتروني واحد أو أكثر.'),D('الجزيء','يتكون عندما ترتبط ذرتان أو أكثر برابطة تساهمية.'),
+N('كرة ما يكفي مبلغك لشرائها، فتشاركت مع صاحبك واشتريتوها معًا. الكرة لكم أنتم الاثنين، وكذلك زوج الإلكترونات.'),
+U('تتكون عادة بين *اللافلزات* المتجاورة في الجدول الدوري.','الجزيئات الثنائية الذرات سبعة: {H2} {N2} {O2} {F2} {Cl2} {Br2} {I2}'),
+'لما تقترب ذرتا فلور تظهر قوتان: *تجاذب* بين نواة ذرة وإلكترونات الأخرى، و*تنافر* بين النواتين وبين الإلكترونات. الرابطة تتكون عند المسافة التي تكون فيها محصلة التجاذب أكبر ما يمكن. ولو اقتربتا أكثر تغلّب التنافر.',
+'في {F2}: زوج واحد مشترك (رابط)، ولكل ذرة فلور *ثلاثة أزواج غير رابطة*.']},
+{h:'الروابط الأحادية: كم رابطة يكوّن كل عنصر؟',p:'120، 121',hot:1,b:[
+D('الرابطة التساهمية الأحادية','تنتج عندما يشترك زوج واحد من الإلكترونات.'),D('تركيب لويس','تمثيل نقطي يوضح ترتيب إلكترونات التكافؤ في الجزيء، كل خط أو زوج نقاط يمثل رابطة تساهمية واحدة.'),
+T(['المجموعة','إلكترونات التكافؤ','يحتاج','عدد الروابط','مثال'],['17','7','1','1','{F2}'],['16','6','2','2','{H2O}'],['15','5','3','3','{NH3}'],['14','4','4','4','{CH4}']),
+N('القاعدة: عدد الروابط = 8 − إلكترونات التكافؤ. والهيدروجين استثناء: يكتفي بإلكترونين مثل الهيليوم.')]},
+{h:'سيجما σ وباي π',p:'122، 123',hot:1,b:[
+G('sigma'),
+D('رابطة سيجما (σ)','رابطة تساهمية أحادية تتكون من تداخل المستويات تداخلًا رأسيًّا (رأسًا مقابل رأس).'),D('رابطة باي (π)','تتكون عندما تتداخل مستويات p المتوازية تداخلًا متوازيًا، وتقع أعلى وأسفل خط الرابطة.'),
+T(['الرابطة','أزواج مشتركة','تتكون من','مثال'],['أحادية','1','σ','{Cl2}'],['ثنائية','2','σ + π','{O2}'],['ثلاثية','3','σ + 2π','{N2}']),
+W('أي رابطة فيها *سيجما واحدة فقط*، والباقي باي.'),
+'سيجما تتكون من تداخل s مع s، أو s مع p، أو p مع p رأسيًّا. والعناصر التي تكوّن روابط متعددة عادة: C و N و O و S.']},
+{h:'تسمية الجزيئات الثنائية',p:'126',hot:1,b:[
+T(['العدد','البادئة','العدد','البادئة'],['1','أول (أحادي)','6','سادس (سداسي)'],['2','ثاني (ثنائي)','7','سابع (سباعي)'],['3','ثالث (ثلاثي)','8','ثامن (ثماني)'],['4','رابع (رباعي)','9','تاسع (تساعي)'],['5','خامس (خماسي)','10','عاشر (عشاري)']),
+O('ابدأ بالعنصر *الثاني* في الصيغة: جذره + «يد»، وقبله بادئة تدل على عدده.','ثم العنصر الأول باسمه الكامل.','إذا كان من العنصر الأول أكثر من ذرة، أضف له بادئة.'),
+T(['الصيغة','الاسم'],['{CO}','أول أكسيد الكربون'],['{CO2}','ثاني أكسيد الكربون'],['{SO3}','ثالث أكسيد الكبريت'],['{N2O}','أكسيد ثنائي النيتروجين'],['{P2O3}','ثلاثي أكسيد ثنائي الفوسفور'],['{S2F10}','عشاري فلوريد ثنائي الكبريت']),
+W('البادئات (أول، ثاني...) للمركبات *التساهمية* فقط: لافلز مع لافلز. {CaO} أيوني، فاسمه أكسيد الكالسيوم بدون بادئة.')]},
+{h:'تسمية الأحماض',p:'128، 129',hot:1,b:[
+'المركب حمض إذا أنتج أيونات الهيدروجين {H^+} في المحلول. أول الصيغة H.',
+D('الحمض الثنائي','يحتوي على الهيدروجين وعنصر آخر فقط. الاسم: حمض الهيدرو + جذر العنصر + يك.'),D('الحمض الأكسجيني','حمض يتألف من الهيدروجين وأيون أكسجيني. لا نذكر «هيدرو».'),
+{k:'l',t:'مفتاح الأحماض الأكسجينية',m:'ات ← يك        يت ← وز',r:1,s:['أيون ينتهي بـ «ات» يصير الحمض «يك»، وأيون ينتهي بـ «يت» يصير «وز».']},
+T(['الحمض','الأيون','الاسم'],['{HClO3}','كلورات','حمض الكلوريك'],['{HClO2}','كلوريت','حمض الكلوروز'],['{HNO3}','نترات','حمض النيتريك'],['{HNO2}','نيتريت','حمض النيتروز'],['{H2SO4}','كبريتات','حمض الكبريتيك'],['{HCl}','بدون أكسجين','حمض الهيدروكلوريك']),
+'والجدول الأخضر الثاني (4-5)، أسماء شائعة وأسماء علمية:',
+T(['الصيغة','الشائع','العلمي'],['{H2O}','ماء','أكسيد ثنائي الهيدروجين'],['{NH3}','أمونيا','ثالث هيدريد النيتروجين'],['{N2H4}','هيدرازين','رابع هيدريد ثنائي النيتروجين'],['{HCl}','حمض الكلور','حمض الهيدروكلوريك']),
+N('شفت أكسجين؟ ما فيه «هيدرو». ما شفت أكسجين؟ حط «هيدرو». و {HCN} بدون أكسجين فاسمه حمض الهيدروسيانيك.')]},
+{h:'رسم تراكيب لويس في 5 خطوات',p:'132، 133',hot:1,b:[
+O('*المركز*: الذرة الأقل جذبًا للإلكترونات، وغالبًا تكون لوحدها. الهيدروجين دائمًا *جانبي*.','*اجمع* إلكترونات التكافؤ لكل الذرات.','*اقسم على 2* فيطلع عدد الأزواج.','*ارسم* رابطة أحادية من المركز لكل ذرة جانبية.','*وزّع الباقي* على الذرات الجانبية (ما عدا الهيدروجين)، وأي زيادة على المركز. إذا ما اكتمل للمركز 8 نحوّل زوجًا إلى رابطة ثنائية أو ثلاثية.'),
+G('lewis','NH3')]},
+{h:'أشكال الجزيئات والتهجين',p:'142',hot:1,b:[
+D('التهجين','اختلاط المستويات الفرعية لتكوين مستويات مهجنة جديدة متماثلة.'),
+G('shapes'),
+O('عدّ الأزواج حول الذرة المركزية: *الرابطة + غير الرابطة*.','العدد 2 يعني $sp$، و 3 يعني $sp^2$، و 4 يعني $sp^3$، و 5 يعني $sp^3d$، و 6 يعني $sp^3d^2$.'),
+W('{CH4} و {PH3} و {H2O} كلها $sp^3$ لأن حول المركز 4 أزواج، لكن *الشكل يختلف* بسبب الأزواج غير الرابطة: رباعي الأوجه، ثم مثلثي هرمي، ثم منحنٍ. الأزواج غير الرابطة تأخذ حيزًا أكبر وتقلل الزاوية.')]},
+{h:'فرق الكهروسالبية ونوع الرابطة',p:'145',hot:1,b:[
+T(['فرق الكهروسالبية','نوع الرابطة'],['أكبر من 1.7','أيونية غالبًا'],['من 0.4 إلى 1.7','تساهمية قطبية'],['أقل من 0.4','تساهمية غالبًا'],['صفر','تساهمية غير قطبية (نقية)']),
+G('en'),
+U('*غير قطبية*: ذرتان متماثلتان، والإلكترونات موزعة بالتساوي، مثل {N2}.','*قطبية*: توزيع غير متساوٍ للإلكترونات، مثل {HCl}.','عند 1.7 بالضبط: 50% أيونية و 50% تساهمية.','رابطة تساهمية نقية: نسبة الصفة الأيونية *صفر*. وأكسيد الكالسيوم {CaO} حوالي 75%.'),
+N('شد الحبل: لو القوتان متساويتان يبقى الحبل في النص (غير قطبية)، ولو واحد أقوى يميل له (قطبية)، ولو الفرق كبير يسحبه كله (أيونية).')]}],
+pb:[
+['122','1 إلى 5. ارسم تركيب لويس لكل من: {PH3} ، {H2S} ، {HCl} ، {CCl4} ، {SiH4}',['اختر الجزيء من الأداة بالأسفل واتبع الخطوات واحدة واحدة.'],'',{g:'lewis',v:'PH3'}],
+['122','6. تحفيز: ارسم تركيب لويس العام لجزيء من عنصر في المجموعة 1 وآخر في المجموعة 16.',['عنصر المجموعة 16 يحتاج إلكترونين، فيكوّن رابطتين.','عنصر المجموعة 1 (مثل الهيدروجين) يعطي رابطة واحدة، فنحتاج ذرتين منه.'],'الصيغة {X2Y}، مثل الماء: ذرة المجموعة 16 في المركز، ولها رابطتان وزوجان غير رابطين.'],
+['129','19 إلى 23. سمِّ: {HI} ، {HClO3} ، {HClO2} ، {H2SO4} ، {H2S}',['{HI} و {H2S} بدون أكسجين: نستخدم هيدرو...يك','{HClO3} كلورات ← يك، و {HClO2} كلوريت ← وز، و {H2SO4} كبريتات ← يك'],'الهيدرويوديك، الكلوريك، الكلوروز، الكبريتيك، الهيدروكبريتيك (وقبل كل اسم كلمة حمض)'],
+['129','24. تحفيز: ما صيغة حمض البيريوديك؟',['بير...يك أصلها أيون بير...ات: البيرأيودات {IO4^-}','نضيف {H^+} واحدًا لأن الشحنة $-1$'],'{HIO4}'],
+['129','25 إلى 29. اكتب صيغ: كلوريد الفضة، أكسيد ثنائي الهيدروجين، ثلاثي فلوريد الكلور، ثلاثي أكسيد ثنائي الفوسفور، عشاري فلوريد ثنائي الكبريت.',['كلوريد الفضة أيوني: {Ag^+} و {Cl^-}','الباقي: البادئة هي الرقم السفلي'],'{AgCl} ، {H2O} ، {ClF3} ، {P2O3} ، {S2F10}'],
+['129','30. تحفيز: ما الصيغة الكيميائية لحمض الكربونيك؟',['«يك» أصلها «ات»: كربونات {CO3^2-}','نحتاج 2 من {H^+} لمعادلة الشحنة'],'{H2CO3}'],
+['133','37. ارسم تركيب لويس لجزيء {BH3}.',['البورون 3 + الهيدروجين 3 = 6 إلكترونات، أي 3 أزواج','ثلاث روابط ولا يبقى شيء','البورون حوله 6 فقط، وهو استثناء من القاعدة الثمانية'],'',{g:'lewis',v:'BH3'}],
+['133','38. تحفيز: ارسم تركيب لويس لثلاثي فلوريد النيتروجين {NF3}.',['5 + (3 × 7) = 26 إلكترونًا، أي 13 زوجًا','3 أزواج روابط، يبقى 10','لكل فلور 3 أزواج (9)، ويبقى زوج للنيتروجين'],'',{g:'lewis',v:'NF3'}]]},
+
+{id:'c5',n:5,sy:'mol',t:'الحسابات الكيميائية',pg:'165، 172 إلى 175، 182، 183، 187، 194، 195',idea:'المعادلة الموزونة وصفة طبخ: المولات هي المقادير، ومنها تحسب كم ينتج.',
+ls:[
+{h:'الصيغة الأولية',p:'165',b:[
+D('الصيغة الأولية','الصيغة التي تبين أصغر نسبة عددية صحيحة لمولات العناصر في المركب.'),
+'الصيغة الجزيئية تكون مثلها أو مضاعفًا لها. مثال: فوق أكسيد الهيدروجين صيغته الجزيئية {H2O2} والأولية {HO}.',
+O('افترض أن الكتلة 100 جرام، فالنسبة المئوية تصير جرامات.','اقسم كل كتلة على الكتلة المولية، فيطلع عدد المولات.','اقسم كل النواتج على *أصغر* عدد مولات.','إذا ما طلعت أعداد صحيحة، اضرب الكل في أصغر رقم يجعلها صحيحة.'),
+X('مثال الكتاب','مركب فيه 40.05% كبريت و 59.95% أكسجين. ما صيغته الأولية؟',['الكبريت: $[40.05|32.07] = 1.249 mol$','الأكسجين: $[59.95|16.00] = 3.747 mol$','نقسم على الأصغر 1.249: الكبريت $1$ والأكسجين $3$'],'{SO3}')]},
+{h:'الأملاح المائية: الاسم والصيغة',p:'172',hot:1,b:[
+D('الملح المائي','مركب يحتوي على عدد معين من جزيئات الماء المرتبطة بذراته.'),D('ماء التبلور','جزيئات الماء التي تصبح جزءًا من البلورة.'),
+'نكتب عدد جزيئات الماء بعد *نقطة*: {CoCl2·6H2O}. الاسم: اسم الملح + مقطع العدد + «الماء».',
+T(['العدد','المقطع','الصيغة','الاسم'],['1','أحادي','{(NH4)2C2O4·H2O}','إكسالات الأمونيوم أحادية الماء'],['2','ثنائي','{CaCl2·2H2O}','كلوريد الكالسيوم ثنائي الماء'],['3','ثلاثي','{NaC2H3O2·3H2O}','أسيتات الصوديوم ثلاثية الماء'],['4','رباعي','{FePO4·4H2O}','فوسفات الحديد (III) رباعية الماء'],['5','خماسي','{CuSO4·5H2O}','كبريتات النحاس (II) خماسية الماء'],['6','سداسي','{CoCl2·6H2O}','كلوريد الكوبلت (II) سداسي الماء'],['7','سباعي','{MgSO4·7H2O}','كبريتات الماغنسيوم سباعية الماء'],['8','ثماني','{Ba(OH)2·8H2O}','هيدروكسيد الباريوم ثماني الماء'],['10','عشاري','{Na2CO3·10H2O}','كربونات الصوديوم عشارية الماء'])]},
+{h:'كيف نحسب x في الملح المائي؟',p:'173، 174',hot:1,b:[
+'نسخّن الملح فيتبخر الماء ويبقى *الملح اللامائي*. كلوريد الكوبلت المائي *زهري*، واللامائي *أزرق*.',
+O('@كتلة الماء = كتلة الملح المائي − كتلة الملح اللامائي@','حوّل الكتلتين إلى مولات (اقسم على الكتلة المولية).','اقسم مولات الماء على مولات الملح: الناتج هو x.'),
+L('عدد جزيئات ماء التبلور','x = [mol H_2O|mol الملح اللامائي]',['الكتلة المولية للماء $18.02 g/mol$']),
+X('مثال 5-5','عينة {CuSO4·xH2O} كتلتها $2.50 g$، وبعد التسخين بقي $1.59 g$ من {CuSO4}. ما صيغة الملح المائي وما اسمه؟',['كتلة الماء: $2.50 - 1.59 = 0.91 g$','مولات الملح: $[1.59|159.6] = 0.00996 mol$','مولات الماء: $[0.91|18.02] = 0.050 mol$','$x = [0.050|0.00996] ≈ 5$'],'{CuSO4·5H2O}، كبريتات النحاس (II) الخماسية الماء'),
+X('مثال كلوريد الباريوم (ص 173)','عينة {BaCl2·xH2O} كتلتها $5.00 g$، وبعد التسخين $4.26 g$. ما قيمة x؟',['كتلة الماء: $5.00 - 4.26 = 0.74 g$','مولات الملح: $[4.26|208.23] = 0.0205 mol$','مولات الماء: $[0.74|18.02] = 0.041 mol$','$x = [0.041|0.0205] = 2$'],'{BaCl2·2H2O}، كلوريد الباريوم ثنائي الماء')]},
+{h:'استعمالات الأملاح المائية',p:'175',b:[
+U('*كلوريد الكالسيوم اللامائي* يوضع في المجففات ليمتص الرطوبة من الهواء.','*كبريتات الكالسيوم* تضاف إلى المذيبات العضوية (الإيثانول والإيثيل إيثر) لتبقى خالية من الماء.','أكياس المجففات تحمي الأجهزة الإلكترونية والبصرية من الرطوبة عند الشحن.','*كبريتات الصوديوم المائية* {Na2SO4·10H2O} تخزن الطاقة الشمسية.')]},
+{h:'حسابات المولات',p:'182، 183',hot:1,b:[
+L('من مول إلى مول','مولات المجهول = مولات المعلوم × [معامل المجهول|معامل المعلوم]',['المعامل هو الرقم المكتوب قبل المادة في المعادلة الموزونة.']),
+G('mole'),
+U('المعطى *جرام*؟ حوّله إلى مول أولًا: نقسم على الكتلة المولية.','المعطى *مول*؟ ادخل على النسبة المولية مباشرة.','المطلوب *مول*؟ قف بعد النسبة المولية.','المطلوب *جرام*؟ اضرب في الكتلة المولية للمجهول.'),
+W('ما فيه طريق مباشر من جرام إلى جرام. لازم تمر على المولات.'),
+X('مثال 7-5 (مهم)','ما عدد مولات {CO2} الناتجة عن احتراق $10 mol$ من البروبان {C3H8} في كمية وافرة من الأكسجين؟',['المعادلة الموزونة: {C3H8 + 5O2 → 3CO2 + 4H2O}','النسبة المولية: $[3 mol CO_2|1 mol C_3H_8]$','$10.0 × [3|1] = 30.0$'],'$30.0 mol$ من {CO2}')]},
+{h:'المادة المحددة والمادة الفائضة',p:'187',b:[
+D('المادة المحددة للتفاعل','المادة التي تستهلك كليًّا في التفاعل وتحدد كمية المادة الناتجة.'),D('المادة الفائضة','المادة المتبقية بعد توقف التفاعل بدون استهلاك.'),
+G('limit'),
+'يتوقف التفاعل عندما تنفد المادة المحددة، حتى لو بقي من غيرها.']},
+{h:'نسبة المردود المئوية',p:'194، 195',hot:1,b:[
+D('المردود النظري','أكبر كمية من الناتج يمكن الحصول عليها من كمية المادة المتفاعلة المعطاة (بالحساب).'),D('المردود الفعلي','كمية المادة الناتجة عند إجراء التفاعل عمليًّا (بالميزان).'),
+{k:'l',t:'نسبة المردود المئوية',m:'نسبة المردود المئوية = [المردود الفعلي|المردود النظري] × 100',r:1,s:['تقيس فاعلية التفاعل.']},
+N('سددت 100 كرة، وسجلت 85. النظري 100، والفعلي 85، ونسبتك 85%.'),
+U('*لماذا الفعلي أقل غالبًا؟* لأن بعض التفاعلات تتوقف قبل الاكتمال، وبعض المواد تلتصق بالوعاء أو تتبخر أو تبقى على ورقة الترشيح، وقد تحدث تفاعلات جانبية.'),
+X('مثال 11-5','المردود النظري لكرومات الفضة $0.488 g$، والفعلي $0.455 g$. احسب نسبة المردود المئوية.',['$[0.455|0.488] = 0.932$','$0.932 × 100$'],'$93.2 %$')]}],
+pb:[
+['175','21. ملح مائي فيه 48.8% من {MgSO4} و 51.2% ماء. ما صيغته وما اسمه؟',['نفترض 100 جرام: $48.8 g$ ملح و $51.2 g$ ماء','مولات الملح: $[48.8|120.4] = 0.405$','مولات الماء: $[51.2|18.02] = 2.84$','$x = [2.84|0.405] ≈ 7$'],'{MgSO4·7H2O}، كبريتات الماغنسيوم سباعية الماء'],
+['175','22. تحفيز: عينة كتلتها $11.75 g$ من ملح مائي لكلوريد الكوبلت (II)، بقي بعد التسخين $0.0712 mol$ من الملح اللامائي. ما صيغته؟',['كتلة {CoCl2}: $0.0712 × 129.83 = 9.24 g$','كتلة الماء: $11.75 - 9.24 = 2.51 g$','مولات الماء: $[2.51|18.02] = 0.139$','$x = [0.139|0.0712] ≈ 2$'],'{CoCl2·2H2O}، كلوريد الكوبلت (II) ثنائي الماء'],
+['175','24. سمِّ {SrCl2·6H2O}.',['6 تعني سداسي'],'كلوريد الإسترانشيوم سداسي الماء'],
+['175','26. ملح مائي يحتوي $0.050 mol$ ماء لكل $0.00998 mol$ من المركب الأيوني. اكتب صيغة عامة.',['$[0.050|0.00998] ≈ 5$'],'{XY·5H2O}'],
+['175','27. احسب كتلة ماء التبلور إذا فقد الملح $0.025 mol$ من الماء.',['الكتلة = المولات × الكتلة المولية','$0.025 × 18.02$'],'$0.45 g$'],
+['175','28. رتب تصاعديًّا حسب نسبة الماء: {MgSO4·7H2O} ، {Ba(OH)2·8H2O} ، {CoCl2·6H2O}',['{CoCl2·6H2O}: $[108.1|237.9] = 45.4 %$','{Ba(OH)2·8H2O}: $[144.2|315.5] = 45.7 %$','{MgSO4·7H2O}: $[126.1|246.5] = 51.2 %$'],'{CoCl2·6H2O} ثم {Ba(OH)2·8H2O} ثم {MgSO4·7H2O}'],
+['183','40. يتفاعل الميثان مع الكبريت: زن المعادلة {CH4 + S8 → CS2 + H2S}، ثم احسب مولات {CS2} و {H2S} الناتجة من $1.5 mol$ من {S8}.',['الموزونة: {2CH4 + S8 → 2CS2 + 4H2S}','{CS2}: $1.5 × [2|1] = 3.0$','{H2S}: $1.5 × [4|1] = 6.0$'],'$3.0 mol$ من {CS2} و $6.0 mol$ من {H2S}'],
+['183','41. تحفيز: {SO2} يتفاعل مع الأكسجين والماء فينتج حمض الكبريتيك. احسب مولات الحمض ومولات {O2} اللازمة لتفاعل $12.5 mol$ من {SO2}.',['الموزونة: {2SO2 + O2 + 2H2O → 2H2SO4}','{H2SO4}: $12.5 × [2|2] = 12.5$','{O2}: $12.5 × [1|2] = 6.25$'],'$12.5 mol$ من الحمض و $6.25 mol$ من {O2}']]},
+
+{id:'c6',n:6,sy:'atm',t:'حالات المادة',pg:'222، 223، 224، 225، 229، 234، 245',idea:'الجسيمات تتحرك وتتجاذب، ومن هنا يجي الضغط واللزوجة والغليان.',
+ls:[
+{h:'الضغط',p:'222',b:[
+D('الضغط','القوة الواقعة على وحدة المساحة.'),
+'العلاقة بين الضغط والمساحة *عكسية*. الكعب العالي مساحته صغيرة، فضغطه أكبر ويغوص في الأرض اللينة.',
+N('ليش جزمة الكورة فيها ستدات؟ مساحة صغيرة تعني ضغطًا أكبر، فتغرز في العشب وما تنزلق.'),
+'ضغط الغاز سببه *اصطدام جسيماته بجدران الوعاء*.',
+D('الضغط الجوي','الضغط الذي تبذله جسيمات الهواء في كل الاتجاهات.'),
+'يقل الضغط الجوي كلما ارتفعنا، لأن الجاذبية تقل وعدد جسيمات الهواء يقل. وعند سطح البحر يبلغ كيلوجرامًا لكل سنتمتر مربع تقريبًا.']},
+{h:'البارومتر والمانومتر',p:'223',hot:1,b:[
+T(['الجهاز','يقيس','ملاحظة'],['*البارومتر*','الضغط الجوي','صممه تورشلي، وارتفاع الزئبق فيه عند سطح البحر 760 mm'],['*المانومتر*','ضغط الغاز المحصور','دورق متصل بأنبوب على شكل U فيه زئبق']),
+N('*مانومتر* يعني *محصور*: الاثنان يبدآن بحرف الميم. والباقي للجو.'),
+'كثافة الزئبق أكبر من كثافة الماء 14 مرة تقريبًا، ولهذا عموده أقصر من عمود الماء.',
+D('باسكال (Pa)','وحدة قياس الضغط، وتساوي قوة مقدارها نيوتن واحد لكل متر مربع: $1 Pa = 1 N/m^2$')]},
+{h:'وحدات الضغط',p:'224',hot:1,b:[
+{k:'l',t:'كلها تساوي ضغطًا جويًّا واحدًا',m:'1 atm = 760 mmHg = 760 torr = 101.3 kPa',s:['وأيضًا $14.7 psi$ و $1.01 bar$']},
+X('تحويل سريع','حوّل $380 mmHg$ إلى atm.',['نقسم على 760: $[380|760]$'],'$0.5 atm$')]},
+{h:'قانون دالتون للضغوط الجزئية',p:'225',hot:1,b:[
+D('قانون دالتون','الضغط الكلي لخليط من الغازات يساوي مجموع الضغوط الجزئية للغازات المكونة له.'),
+L('قانون دالتون','P_{total} = P_1 + P_2 + P_3 + ... + P_n',['$P_{total}$ الضغط الكلي','$P_1$ و $P_2$ الضغوط الجزئية لكل غاز']),
+U('الضغط الجزئي يعتمد على: *عدد المولات*، و*حجم الوعاء*، و*درجة حرارة الخليط*.','*لا يعتمد* على نوع الغاز. لذا ضغط مول هيليوم يساوي ضغط مول نيتروجين في الوعاء نفسه.'),
+X('مثال','خليط فيه أكسجين ضغطه $0.20 atm$ ونيتروجين ضغطه $0.70 atm$ وهيليوم ضغطه $0.05 atm$. كم الضغط الكلي؟',['نجمع: $0.20 + 0.70 + 0.05$'],'$0.95 atm$')]},
+{h:'قوى التشتت (لندن)',p:'229',b:[
+D('قوى التشتت','قوى تجاذب ضعيفة تنشأ بين الجزيئات غير القطبية، بسبب إزاحة مؤقتة في كثافة الإلكترونات في السحب الإلكترونية.'),
+G('disp'),
+U('تسمى أيضًا *قوى لندن*.','تنشأ بين كل الجسيمات، وتكون ضعيفة في الجسيمات الصغيرة.','تزيد بزيادة عدد الإلكترونات وحجم الجسيم، لذا هي في اليود *أقوى* من البروم.')]},
+{h:'الميوعة واللزوجة',p:'234',hot:1,b:[
+D('الميوعة','القابلية للانسياب والانتشار. الغازات والسوائل موائع.'),D('اللزوجة','مقياس مقاومة السائل للتدفق والانسياب.'),
+U('السوائل أقل ميوعة من الغازات بسبب القوى بين جزيئاتها.','العسل لزوجته عالية، والماء لزوجته منخفضة.','اللزوجة تعتمد على: *نوع القوى بين الجزيئات*، و*حجم الجسيمات وشكلها*، و*درجة الحرارة*.','الغاز الطبيعي بلا رائحة، فتضيف له الشركات رائحة مميزة لتنبيه الناس عند التسرب.','عام 1937 اكتُشفت *الميوعة الفائقة* في سائل الهيليوم المبرد: فقد لزوجته.'),
+W('ميوعة أكثر = لزوجة أقل. عكس بعض.')]},
+{h:'التبخر وضغط البخار والغليان',p:'245',hot:1,b:[
+D('التبخر','العملية التي يتحول من خلالها السائل إلى غاز أو بخار.'),D('التبخر السطحي','التبخر الذي يحدث عند سطح السائل فقط.'),D('ضغط البخار','الضغط الذي يولده البخار المتجمع فوق سطح السائل (في وعاء مغلق).'),D('درجة الغليان','درجة الحرارة التي يتساوى عندها ضغط بخار السائل مع الضغط الخارجي أو الضغط الجوي.'),
+G('boil'),
+U('جسيمات السطح مرتبطة بعدد *أقل* من الروابط، فتفلت أسهل.','الوعاء المفتوح: يتبخر الماء كله. الوعاء المغلق: يتجمع البخار ويتكاثف جزء منه.','درجة غليان الماء عند سطح البحر $100°C$.')]}],
+pb:[
+['225','قارن بين الضغط الجزئي لمول واحد من النيتروجين ومول واحد من الهيليوم في وعاء مغلق.',['الضغط الجزئي لا يعتمد على نوع الغاز.','المولات والحجم والحرارة متساوية.'],'الضغطان الجزئيان متساويان.'],
+['229','ماذا تمثل الإشارتان δ+ و δ− على ثنائية القطب المؤقتة؟',['جهة تزيد فيها كثافة الإلكترونات مؤقتًا فتصير سالبة جزئيًّا.','والجهة الأخرى تصير موجبة جزئيًّا.'],'شحنة جزئية موجبة وشحنة جزئية سالبة مؤقتتان على طرفي الجزيء.'],
+['222','أين يكون الضغط أكبر ما يمكن بين الأرض والحذاء ذي الكعب العالي؟',['الضغط أكبر حيث المساحة أصغر.'],'تحت الكعب نفسه.']]},
+
+{id:'c7',n:7,sy:'PV',t:'الغازات',pg:'266، 268، 275، 276',idea:'أربع كميات تحكم أي غاز: الضغط والحجم والحرارة وعدد المولات. القانون يربط بينها.',
+ls:[
+{h:'الكلفن أولًا',p:'266',hot:1,b:[
+L('التحويل إلى كلفن','T_K = 273 + T_C',['مثال: $40.0°C$ تصير $313.0 K$']),
+W('درجة الحرارة في *كل* قوانين الغازات بالكلفن. لو جاك في صح وخطأ «تستخدم درجة الكلفن في قوانين الغازات» فالإجابة: *صح*.')]},
+{h:'قانون شارل',p:'266',hot:1,b:[
+D('قانون شارل','حجم كمية محددة من الغاز يتناسب طرديًّا مع درجة حرارته بالكلفن عند ثبوت الضغط.'),
+L('قانون شارل','[V_1|T_1] = [V_2|T_2]',['$V$ الحجم، و $T$ درجة الحرارة بالكلفن','الثابت: *الضغط*']),
+G('gas','charles'),
+X('مثال 7-2','بالون هيليوم حجمه $2.32 L$ عند $40.0°C$. ارتفعت الحرارة إلى $75.0°C$ والضغط ثابت. ما حجمه الجديد؟',['نحوّل: $T_1 = 313.0 K$ و $T_2 = 348.0 K$','$V_2 = V_1 × [T_2|T_1]$','$V_2 = 2.32 × [348.0|313.0]$'],'$V_2 = 2.58 L$')]},
+{h:'قانون جاي لوساك',p:'268',hot:1,b:[
+D('قانون جاي لوساك','ضغط مقدار محدد من الغاز يتناسب طرديًّا مع درجة حرارته بالكلفن عند ثبوت الحجم.'),
+L('قانون جاي لوساك','[P_1|T_1] = [P_2|T_2]',['$P$ الضغط، و $T$ درجة الحرارة بالكلفن','الثابت: *الحجم*']),
+G('gas','gay'),
+'قدر الضغط: غطاؤه محكم وحجمه ثابت، فإذا سخن زاد ضغطه، فينضج الأكل أسرع.',
+N('شارل يتكلم عن الحجم (*بالون* يكبر). جاي لوساك يتكلم عن الضغط (*قدر* ضغط مقفل).')]},
+{h:'قانون الغاز المثالي',p:'275، 276',hot:1,b:[
+D('قانون الغاز المثالي','يصف السلوك الفيزيائي للغاز المثالي من حيث الضغط والحجم ودرجة الحرارة وعدد مولات الغاز المتوافرة.'),
+D('الغاز المثالي','غاز تنطبق عليه افتراضات نظرية الحركة الجزيئية: حجوم جسيماته صغيرة جدًّا، وقوى التجاذب والتنافر بينها أقل ما يمكن.'),
+L('قانون الغاز المثالي','P V = n R T',['$P$ الضغط، و $V$ الحجم باللتر','$n$ عدد المولات، و $T$ الحرارة بالكلفن','$R$ ثابت الغاز المثالي']),
+T(['وحدة الضغط','قيمة R'],['atm','0.0821'],['kPa','8.314'],['mmHg','62.4']),
+W('اختر R حسب *وحدة الضغط* في السؤال.'),
+X('مثال 7-6 (مهم)','احسب عدد مولات غاز الأمونيا {NH3} في وعاء حجمه $3.0 L$ عند $3.00 × 10^2 K$ وضغط $1.50 atm$.',['الضغط بـ atm، إذن $R = 0.0821$','$n = [P V|R T]$','$n = [1.50 × 3.0|0.0821 × 300] = [4.5|24.63]$'],'$n = 0.18 mol$'),
+G('ideal'),
+'القانون العام للغازات (كمية الغاز ثابتة): $[P_1 V_1|T_1] = [P_2 V_2|T_2]$']}],
+pb:[
+['267','5. غاز حجمه $0.67 L$ عند $89°C$. عند أي درجة سيليزية يصير حجمه $1.12 L$؟',['$T_1 = 273 + 89 = 362 K$','$T_2 = 362 × [1.12|0.67] = 605 K$','$605 - 273$'],'$332°C$ تقريبًا'],
+['267','6. انخفضت الحرارة من $80.0°C$ إلى $30.0°C$، والحجم الأول $3.0 L$. ما الحجم الجديد؟',['$T_1 = 353 K$ و $T_2 = 303 K$','$V_2 = 3.0 × [303|353]$'],'$2.6 L$'],
+['276','26. ما درجة حرارة $2.49 mol$ من غاز بالسيليزي في إناء سعته $1.00 L$ وتحت ضغط $143 kPa$؟',['الضغط بـ kPa، إذن $R = 8.314$','$T = [P V|n R] = [143 × 1.00|2.49 × 8.314] = 6.91 K$','$6.91 - 273$'],'$-266°C$ تقريبًا'],
+['276','27. احسب حجم $0.323 mol$ من غاز عند $256 K$ وضغط $0.90 atm$.',['$V = [n R T|P]$','$V = [0.323 × 0.0821 × 256|0.90]$'],'$7.5 L$'],
+['276','28. ما ضغط $0.108 mol$ من الهيليوم عند $20.0°C$ إذا كان حجمه $0.050 L$؟',['$T = 293 K$','$P = [0.108 × 0.0821 × 293|0.050]$'],'$52 atm$'],
+['276','29. غاز حجمه $0.044 L$ وضغطه $3.81 atm$ عند $25.0°C$. كم عدد مولاته؟',['$T = 298 K$','$n = [3.81 × 0.044|0.0821 × 298]$'],'$6.9 × 10^{-3} mol$'],
+['276','30. تحفيز: غاز مثالي حجمه $3.0 L$، تضاعف عدد مولاته ودرجة حرارته والضغط ثابت. ما حجمه الجديد؟',['الحجم يتناسب طرديًّا مع n ومع T.','$3.0 × 2 × 2$'],'$12 L$']]}
+];
+</script>
+<script>
+/* الاختيار من متعدد: [الفصل، السؤال، الخيارات (الأول هو الصحيح)، السبب، الصفحة] */
+window.MCQ=[
+[1,'ما أقل كمية من الطاقة يمكن أن تكتسبها الذرة أو تفقدها؟',['الكم','الفوتون','التردد','المستوى'],'هذا تعريف الكم الذي قدمه بلانك. الفوتون جسيم يحمل كمًّا من الطاقة.','17'],
+[1,'العالم الذي استنتج أن المادة تكتسب الطاقة أو تفقدها على دفعات محددة هو:',['بلانك','أينشتاين','مندليف','موزلي'],'ماكس بلانك عام 1900 أثناء دراسة الضوء المنبعث من الأجسام الساخنة.','17'],
+[1,'جُسيم لا كتلة له يحمل كمًّا من الطاقة:',['الفوتون','البروتون','النيوترون','الإلكترون'],'الفوتون بلا كتلة، أما الثلاثة الأخرى فلها كتلة.','19'],
+[1,'إذا زاد تردد الضوء فإن طاقة الفوتون:',['تزداد','تقل','تبقى ثابتة','تنعدم'],'$E = h f$ علاقة طردية.','19'],
+[1,'ما طاقة فوتون تردده $1.0 × 10^{15} s^{-1}$؟ ($h = 6.626 × 10^{-34} J·s$)',['$6.626 × 10^{-19} J$','$6.626 × 10^{-49} J$','$6.626 × 10^{19} J$','$1.5 × 10^{48} J$'],'نضرب h في f، ونجمع الأسس: $-34 + 15 = -19$.','19'],
+[1,'وحدة قياس طاقة الفوتون هي:',['الجول','الهرتز','المتر','النيوتن'],'الهرتز وحدة التردد، والمتر وحدة الطول الموجي.','19'],
+[1,'كم مستوى ثانويًّا في مستوى الطاقة الرئيس الثالث؟',['3','2','4','9'],'عدد الثانوية يساوي n: وهي 3s و 3p و 3d. أما 9 فهو عدد المستويات الفرعية.','28'],
+[1,'كم إلكترونًا يستوعب المستوى الثانوي d؟',['10','6','14','2'],'d فيه 5 مستويات فرعية × 2 = 10.','28'],
+[1,'كم إلكترونًا يستوعب المستوى الثانوي f؟',['14','10','7','6'],'f فيه 7 مستويات فرعية × 2 = 14.','28'],
+[1,'شكل المستويات الفرعية s هو:',['كروي','فصّان','أربعة فصوص','معقد'],'s كروي، و p فصّان، و d أغلبها أربعة فصوص، و f معقدة.','29'],
+[1,'الحد الأعلى لعدد الإلكترونات في المستوى الفرعي الواحد:',['2','1','6','8'],'كل مستوى فرعي يتسع لإلكترونين فقط.','29'],
+[1,'أي العبارات صحيحة عند المقارنة بين 1s و 2s؟',['2s أكبر حجمًا والشكل نفسه','1s أكبر حجمًا والشكل نفسه','لهما الحجم نفسه والشكل مختلف','2s أصغر حجمًا وله فصّان'],'كلاهما كروي، ويزداد الحجم مع زيادة n.','29'],
+[1,'أقصى عدد للمستويات الفرعية في المستوى الرئيس n = 4 هو:',['16','8','4','32'],'$n^2 = 4^2 = 16$. و 32 هو عدد الإلكترونات.','30'],
+[1,'كم مستوى فرعيًّا في المستوى الثانوي p؟',['3','1','5','7'],'$p_x$ و $p_y$ و $p_z$.','30'],
+[1,'التوزيع الإلكتروني للمغنيسيوم {Mg} (عدده الذري 12) هو:',['~1s2 2s2 2p6 3s2~','~1s2 2s2 2p6 3s1~','~1s2 2s2 2p8~','~1s2 2s2 2p6 3p2~'],'المجموع 12، وبعد 2p نملأ 3s.','34'],
+[1,'التوزيع ~1s2 2s2 2p6 3s1~ يعود إلى عنصر:',['الصوديوم','المغنيسيوم','النيون','البوتاسيوم'],'المجموع 11، وهو العدد الذري للصوديوم.','84'],
+[2,'العالم الذي رتّب العناصر حسب العدد الذري هو:',['موزلي','مندليف','نيولاندز','ماير'],'الثلاثة الآخرون رتبوا حسب الكتلة الذرية.','52'],
+[2,'العالم الذي وضع قانون الثمانيات هو:',['نيولاندز','ماير','مندليف','موزلي'],'لاحظ نيولاندز تكرار الخواص لكل ثمانية عناصر.','52'],
+[2,'العالم الذي تنبأ بوجود عناصر غير مكتشفة وحدد خواصها:',['مندليف','نيولاندز','موزلي','بلانك'],'مندليف ترك فراغات في جدوله لعناصر لم تكتشف بعد.','52'],
+[2,'الصفوف الأفقية في الجدول الدوري تسمى:',['الدورات','المجموعات','العائلات','السلاسل'],'المجموعات والعائلات هي الأعمدة الرأسية.','52'],
+[2,'الجدول الدوري الحديث مرتب تصاعديًّا حسب:',['العدد الذري','الكتلة الذرية','نصف القطر','عدد النيوترونات'],'رتبت المربعات تصاعديًّا وفق العدد الذري.','52'],
+[2,'اللافلز الوحيد السائل عند درجة حرارة الغرفة:',['البروم','الأكسجين','اليود','الفلور'],'البروم {Br}. أما الزئبق فهو سائل لكنه فلز.','56'],
+[2,'عناصر المجموعة 17 تسمى:',['الهالوجينات','الغازات النبيلة','اللانثانيدات','الفلزات القلوية'],'الهالوجينات في 17، والغازات النبيلة في 18.','56'],
+[2,'تقع العناصر الانتقالية في المجموعات:',['3 إلى 12','1 إلى 2','13 إلى 18','15 إلى 17'],'المجموعات من 3 إلى 12.','56'],
+[2,'اللانثانيدات والأكتنيدات هي:',['فلزات انتقالية داخلية','غازات نبيلة','هالوجينات','أشباه فلزات'],'سلسلتان تقعان أسفل الجدول الدوري.','56'],
+[2,'أكثر العناصر وفرة في جسم الإنسان:',['الأكسجين','الكربون','الحديد','الكالسيوم'],'يشكل حوالي 65% من كتلة الجسم.','56'],
+[2,'عند الانتقال من يسار الدورة إلى يمينها فإن نصف القطر غالبًا:',['يقل','يزداد','لا يتغير','يتضاعف'],'تزداد شحنة النواة والحجب ثابت، فتنجذب الإلكترونات أكثر.','64'],
+[2,'أي هذه الذرات أكبر نصف قطر؟',['{K}','{Na}','{Li}','{H}'],'كلها في المجموعة 1، ونصف القطر يزداد إلى الأسفل، والبوتاسيوم أسفلها.','64'],
+[2,'أي هذه الذرات أصغر نصف قطر؟',['{Cl}','{Na}','{Mg}','{Al}'],'كلها في الدورة 3، ونصف القطر يقل إلى اليمين.','64'],
+[2,'ينتمي عنصر المغنيسيوم {Mg} إلى:',['المجموعة 2 والدورة 3','المجموعة 3 والدورة 2','المجموعة 1 والدورة 3','المجموعة 2 والدورة 2'],'توزيعه ينتهي بـ $3s^2$: الدورة 3، وإلكترونان في s فالمجموعة 2.','60'],
+[3,'عندما تفقد الذرة إلكترون تكافؤ يتكون:',['كاتيون','أنيون','جزيء','فوتون'],'تصير شحنتها موجبة، والأيون الموجب هو الكاتيون.','84'],
+[3,'التوزيع الإلكتروني لأيون الصوديوم {Na^+} يشابه توزيع:',['النيون','الأرجون','الهيليوم','المغنيسيوم'],'بعد فقد إلكترون 3s يبقى ~1s2 2s2 2p6~ مثل النيون.','84'],
+[3,'الترتيب الهندسي الثلاثي الأبعاد للأيونات يسمى:',['الشبكة البلورية','الجزيء','وحدة الصيغة','السحابة الإلكترونية'],'كل أيون محاط بأيونات مخالفة له في الشحنة.','92'],
+[3,'لا توصل المركبات الأيونية الصلبة الكهرباء لأن:',['أيوناتها مقيدة الحركة','ليس فيها أيونات','روابطها ضعيفة','شحنتها موجبة'],'التوصيل يحتاج جسيمات مشحونة *حرة الحركة*.','92'],
+[3,'المركب الأيوني الذي يوصل محلوله التيار الكهربائي:',['الإلكتروليت','السبيكة','الكاتيون','الهيدريد'],'هذا تعريف الإلكتروليت.','93'],
+[3,'تنكسر البلورة الأيونية عند طرقها بسبب:',['تنافر الشحنات المتشابهة','زيادة قوة التجاذب','انصهار الأيونات','فقد الإلكترونات'],'الطرق يحرك الأيونات فتتقابل المتشابهة وتتنافر.','93'],
+[3,'ما شحنة أيون عنصر من المجموعة 16؟',['$-2$','$-1$','$+2$','$-3$'],'له 6 إلكترونات تكافؤ ويكتسب 2.','96'],
+[3,'الصيغة الصحيحة لأكسيد الألومنيوم هي:',['{Al2O3}','{Al3O2}','{AlO}','{AlO3}'],'{Al^3+} و {O^2-}: نبدّل الشحنات.','96'],
+[3,'صيغة أكسيد الكالسيوم هي:',['{CaO}','{Ca2O}','{CaO2}','{Ca2O2}'],'$+2$ و $-2$ متساويتان، فنختصر إلى 1:1.','96'],
+[3,'صيغة فوسفات الكالسيوم هي:',['{Ca3(PO4)2}','{Ca2(PO4)3}','{CaPO4}','{Ca3PO4}'],'{Ca^2+} و {PO4^3-}، والأقواس ضرورية لأن الفوسفات تكررت.','100'],
+[3,'صيغة كلورات الكالسيوم هي:',['{Ca(ClO3)2}','{CaClO3}','{Ca2ClO3}','{CaCl2}'],'{ClO3^-} شحنته $-1$، فنحتاج اثنين لكل كالسيوم.','100'],
+[3,'اسم الأيون {SO3^2-} هو:',['كبريتيت','كبريتات','كبريتيد','بيركبريتات'],'الأقل أكسجينًا ينتهي بـ «يت». و {SO4^2-} هو الكبريتات.','100'],
+[3,'اسم الأيون {ClO4^-} هو:',['بيركلورات','كلورات','كلوريت','هيبوكلوريت'],'أكبر عدد أكسجين (4) يأخذ بير...ات.','101'],
+[3,'اسم الأيون {ClO^-} هو:',['هيبوكلوريت','كلوريت','كلورات','كلوريد'],'أقل عدد أكسجين (1). أما الكلوريد فهو {Cl^-} بدون أكسجين.','101'],
+[3,'اسم المركب {Fe2O3} هو:',['أكسيد الحديد (III)','أكسيد الحديد (II)','ثلاثي أكسيد الحديد','حديدات الأكسجين'],'3 أكسجين = $-6$، على 2 حديد = $+3$.','101'],
+[3,'اسم المركب {Cu(NO3)2} هو:',['نترات النحاس (II)','نيتريت النحاس (II)','نترات النحاس (I)','نيتريد النحاس (II)'],'{NO3^-} نترات، واثنتان تعنيان أن النحاس $+2$.','101'],
+[3,'صيغة هيدروكسيد البوتاسيوم هي:',['{KOH}','{K2OH}','{K(OH)2}','{KO}'],'{K^+} و {OH^-} بنسبة 1:1.','101'],
+[4,'الرابطة الناتجة عن مشاركة الذرتين بالإلكترونات هي:',['التساهمية','الأيونية','الفلزية','الهيدروجينية'],'المشاركة تعني تساهمية، والانتقال يعني أيونية.','118'],
+[4,'أي هذه العناصر يوجد على شكل جزيء ثنائي الذرة؟',['النيتروجين','الهيليوم','الصوديوم','الكربون'],'{N2}. والهيليوم غاز نبيل أحادي الذرة.','118'],
+[4,'عدد الأزواج غير الرابطة حول كل ذرة فلور في جزيء {F2}:',['3','1','2','6'],'7 إلكترونات: واحد للرابطة ويبقى 6، أي 3 أزواج.','119'],
+[4,'كم رابطة تساهمية أحادية تكوّن عناصر المجموعة 15؟',['3','2','4','1'],'عندها 5 إلكترونات تكافؤ وتحتاج 3.','121'],
+[4,'كم رابطة يكوّن الكربون عادة؟',['4','3','2','5'],'المجموعة 14، يحتاج 4 إلكترونات.','121'],
+[4,'تنتج رابطة سيجما عن تداخل المستويات:',['رأسًا مقابل رأس','بشكل متوازٍ','بدون تداخل','عموديًّا على بعضها'],'المتوازي هو رابطة باي.','122'],
+[4,'تتكون الرابطة الثلاثية من:',['سيجما واحدة و 2 باي','2 سيجما وباي واحدة','3 سيجما','3 باي'],'أي رابطة فيها سيجما واحدة فقط.','123'],
+[4,'نوع الرابطة بين ذرتي الأكسجين في {O2}:',['ثنائية','أحادية','ثلاثية','أيونية'],'كل ذرة تحتاج إلكترونين، فتشترك بزوجين.','123'],
+[4,'اسم المركب {CO} هو:',['أول أكسيد الكربون','ثاني أكسيد الكربون','كربيد الأكسجين','كربونات'],'ذرة أكسجين واحدة تعني «أول».','126'],
+[4,'صيغة ثلاثي أكسيد ثنائي الفوسفور هي:',['{P2O3}','{P3O2}','{PO3}','{P2O5}'],'ثلاثي أكسيد يعني {O3}، وثنائي الفوسفور يعني {P2}.','129'],
+[4,'صيغة ثاني أكسيد الكربون هي:',['{CO2}','{CO}','{C2O}','{C2O2}'],'«ثاني» تعني ذرتي أكسجين.','126'],
+[4,'اسم الحمض {HCl} هو:',['حمض الهيدروكلوريك','حمض الكلوريك','حمض الكلوروز','حمض البيركلوريك'],'بدون أكسجين، فنستخدم هيدرو...يك.','128'],
+[4,'اسم الحمض {HClO2} هو:',['حمض الكلوروز','حمض الكلوريك','حمض الهيدروكلوريك','حمض الهيبوكلوروز'],'الأيون كلوريت، و «يت» تصير «وز».','129'],
+[4,'اسم الحمض {H2SO4} هو:',['حمض الكبريتيك','حمض الكبريتوز','حمض الهيدروكبريتيك','حمض الكبريتيد'],'الأيون كبريتات، و «ات» تصير «يك».','129'],
+[4,'صيغة حمض النيتروز هي:',['{HNO2}','{HNO3}','{HN3}','{NH3}'],'«وز» أصلها «يت»: نيتريت {NO2^-}.','128'],
+[4,'عدد إلكترونات التكافؤ الكلي في جزيء {NH3}:',['8','5','6','10'],'النيتروجين 5 + ثلاثة هيدروجين 3 = 8.','133'],
+[4,'أي ذرة لا يمكن أن تكون مركزية في تركيب لويس؟',['الهيدروجين','الكربون','النيتروجين','الكبريت'],'الهيدروجين يكوّن رابطة واحدة فقط، فهو جانبي دائمًا.','132'],
+[4,'نوع التهجين في جزيء {CH4}:',['$sp^3$','$sp^2$','$sp$','$sp^3d$'],'4 أزواج رابطة حول الكربون.','142'],
+[4,'نوع التهجين في جزيء {PH3}:',['$sp^3$','$sp^2$','$sp^3d$','$sp$'],'3 أزواج رابطة + زوج غير رابط = 4.','142'],
+[4,'شكل جزيء {PH3} هو:',['مثلثي هرمي','مثلث مستوٍ','رباعي الأوجه منتظم','منحنٍ'],'الزوج غير الرابط يدفع الروابط الثلاث للأسفل.','142'],
+[4,'شكل جزيء {BeCl2} وزاوية الرابطة فيه:',['خطي، 180°','منحنٍ، 104.5°','مثلث مستوٍ، 120°','رباعي الأوجه، 109.5°'],'زوجان رابطان فقط، فيبتعدان لأقصى مسافة.','142'],
+[4,'إذا كان فرق الكهروسالبية 2.0 فالرابطة غالبًا:',['أيونية','تساهمية قطبية','تساهمية غير قطبية','تساهمية نقية'],'أكبر من 1.7.','145'],
+[4,'إذا كان فرق الكهروسالبية 0.9 فالرابطة:',['تساهمية قطبية','أيونية غالبًا','تساهمية نقية','فلزية'],'بين 0.4 و 1.7.','145'],
+[4,'فرق الكهروسالبية في الرابطة التساهمية غير القطبية النقية:',['صفر','0.4','1.7','أكبر من 1.7'],'الذرتان متماثلتان.','145'],
+[5,'الصيغة الأولية للمركب {H2O2} هي:',['{HO}','{H2O2}','{H2O}','{HO2}'],'أصغر نسبة 1:1.','165'],
+[5,'مركب فيه $1.249 mol$ كبريت و $3.747 mol$ أكسجين. صيغته الأولية:',['{SO3}','{SO2}','{S3O}','{S2O3}'],'نقسم على الأصغر: 1 إلى 3.','165'],
+[5,'اسم المركب {MgSO4·7H2O}:',['كبريتات الماغنسيوم سباعية الماء','كبريتيد الماغنسيوم سباعي الماء','كبريتات الماغنسيوم سداسية الماء','كبريتيت الماغنسيوم سباعي الماء'],'{SO4^2-} كبريتات، و 7 تعني سباعي.','172'],
+[5,'صيغة كلوريد الكوبلت (II) سداسي الماء:',['{CoCl2·6H2O}','{CoCl·6H2O}','{CoCl2·2H2O}','{CoCl6·2H2O}'],'سداسي تعني 6 جزيئات ماء.','172'],
+[5,'عينة ملح مائي كتلتها $5.00 g$ صارت بعد التسخين $4.26 g$. كتلة ماء التبلور:',['$0.74 g$','$9.26 g$','$4.26 g$','$1.17 g$'],'$5.00 - 4.26 = 0.74$','173'],
+[5,'$0.10 mol$ ماء مع $0.020 mol$ ملح لامائي. قيمة x في صيغة الملح المائي:',['5','2','10','0.2'],'$[0.10|0.020] = 5$','174'],
+[5,'المادة المستخدمة في المجففات لامتصاص الرطوبة:',['كلوريد الكالسيوم اللامائي','كلوريد الصوديوم','كبريتات النحاس المائية','أكسيد الحديد'],'يمتص الماء ويكوّن أملاحًا مائية.','175'],
+[5,'في التفاعل {C3H8 + 5O2 → 3CO2 + 4H2O}، كم مول {CO2} ينتج من $10 mol$ من {C3H8}؟',['30','10','40','50'],'$10 × [3|1] = 30$','183'],
+[5,'في التفاعل نفسه {C3H8 + 5O2 → 3CO2 + 4H2O}، كم مول {O2} يلزم لحرق $2 mol$ من {C3H8}؟',['10','5','2','6'],'$2 × [5|1] = 10$','183'],
+[5,'المادة التي تستهلك كليًّا وتحدد كمية الناتج:',['المحددة للتفاعل','الفائضة','الحفازة','اللامائية'],'المادة الفائضة يبقى منها جزء.','187'],
+[5,'أكبر كمية ناتج يمكن الحصول عليها حسابيًّا:',['المردود النظري','المردود الفعلي','نسبة المردود','النسبة المولية'],'الفعلي هو ما نحصل عليه عمليًّا.','194'],
+[5,'المردود الفعلي $45 g$ والنظري $50 g$. نسبة المردود المئوية:',['90%','111%','95%','5%'],'$[45|50] × 100 = 90 %$','195'],
+[6,'القوة الواقعة على وحدة المساحة هي:',['الضغط','الكثافة','اللزوجة','الميوعة'],'تعريف الضغط.','222'],
+[6,'كلما ارتفعنا عن سطح البحر فإن الضغط الجوي:',['يقل','يزداد','لا يتغير','يتضاعف'],'يقل عدد جسيمات الهواء.','222'],
+[6,'الجهاز المستخدم لقياس الضغط الجوي:',['البارومتر','المانومتر','الثرمومتر','المجفف'],'المانومتر للغاز المحصور.','223'],
+[6,'الجهاز المستخدم لقياس ضغط الغاز المحصور:',['المانومتر','البارومتر','الترمومتر','الميزان'],'مانومتر ومحصور كلاهما يبدأ بالميم.','223'],
+[6,'مصمم أول جهاز بارومتر:',['تورشلي','باسكال','دالتون','لندن'],'عالم الفيزياء الإيطالي تورشلي.','223'],
+[6,'$1 atm$ يساوي:',['$760 mmHg$','$101.3 mmHg$','$760 kPa$','$14.7 kPa$'],'ويساوي أيضًا $101.3 kPa$ و $14.7 psi$.','224'],
+[6,'خليط غازات ضغوطها الجزئية 0.3 و 0.5 و 0.4 بوحدة atm. الضغط الكلي:',['$1.2 atm$','$0.4 atm$','$0.06 atm$','$0.8 atm$'],'نجمعها حسب قانون دالتون.','225'],
+[6,'الضغط الكلي $1.0 atm$ لخليط من غازين، ضغط الأول $0.7 atm$. ضغط الثاني:',['$0.3 atm$','$1.7 atm$','$0.7 atm$','$1.0 atm$'],'$1.0 - 0.7 = 0.3$','225'],
+[6,'لا يعتمد الضغط الجزئي للغاز على:',['نوع الغاز','عدد المولات','حجم الوعاء','درجة الحرارة'],'مول من أي غاز يعطي الضغط نفسه في الظروف نفسها.','225'],
+[6,'قوى التجاذب الضعيفة بين الجزيئات غير القطبية:',['قوى التشتت','الرابطة الأيونية','الرابطة التساهمية','الرابطة الفلزية'],'وتسمى أيضًا قوى لندن.','229'],
+[6,'أي هذه الجزيئات قوى التشتت بينها أقوى؟',['{I2}','{Br2}','{Cl2}','{F2}'],'اليود أكبرها حجمًا وأكثرها إلكترونات.','229'],
+[6,'مقياس مقاومة السائل للتدفق والانسياب:',['اللزوجة','الميوعة','الضغط','التبخر'],'الميوعة عكسها.','234'],
+[6,'تصنف كموائع:',['الغازات والسوائل','المواد الصلبة فقط','السوائل والمواد الصلبة','الغازات والمواد الصلبة'],'لقابليتها للانسياب والانتشار.','234'],
+[6,'درجة الحرارة التي يتساوى عندها ضغط البخار مع الضغط الجوي:',['درجة الغليان','درجة الانصهار','درجة التجمد','درجة التكاثف الحرجة'],'تعريف درجة الغليان.','245'],
+[6,'التبخر الذي يحدث عند سطح السائل فقط:',['التبخر السطحي','الغليان','التسامي','التكاثف'],'الغليان تتكون فيه فقاعات تحت السطح.','245'],
+[7,'في قانون شارل يكون الثابت هو:',['الضغط','الحجم','درجة الحرارة','ثابت بلانك'],'شارل يربط الحجم بالحرارة، فالضغط ثابت.','266'],
+[7,'في قانون جاي لوساك يكون الثابت هو:',['الحجم','الضغط','درجة الحرارة','اللزوجة'],'يربط الضغط بالحرارة، فالحجم ثابت.','268'],
+[7,'$27°C$ بالكلفن تساوي:',['$300 K$','$246 K$','$273 K$','$327 K$'],'$273 + 27 = 300$','266'],
+[7,'غاز حجمه $2.0 L$ عند $300 K$. إذا سخن إلى $600 K$ والضغط ثابت يصير حجمه:',['$4.0 L$','$1.0 L$','$2.0 L$','$6.0 L$'],'تضاعفت الحرارة بالكلفن فتضاعف الحجم.','266'],
+[7,'غاز ضغطه $1.5 atm$ عند $150 K$. ما ضغطه عند $300 K$ والحجم ثابت؟',['$3.0 atm$','$0.75 atm$','$1.5 atm$','$4.5 atm$'],'$1.5 × [300|150] = 3.0$','268'],
+[7,'الصيغة الرياضية لقانون الغاز المثالي:',['$P V = n R T$','$P V = n R$','$[V_1|T_1] = [V_2|T_2]$','$E = h f$'],'الثالثة لشارل، والرابعة لطاقة الفوتون.','275'],
+[7,'إذا كان الضغط بوحدة atm فإن قيمة R هي:',['0.0821','8.314','62.4','273'],'8.314 مع kPa، و 62.4 مع mmHg.','275'],
+[7,'عدد مولات غاز حجمه $3.0 L$ عند $300 K$ وضغط $1.50 atm$:',['$0.18 mol$','$5.5 mol$','$1.8 mol$','$0.018 mol$'],'$n = [1.50 × 3.0|0.0821 × 300]$','276'],
+[7,'زيادة الضغط في قدر الضغط عند التسخين تفسَّر بقانون:',['جاي لوساك','شارل','دالتون','الثمانيات'],'الحجم ثابت، والضغط يزيد مع الحرارة.','268']];
+/* صح أو خطأ: [الفصل، العبارة، صح؟، السبب، الصفحة] */
+window.TF=[
+[1,'للضوء طبيعة ثنائية: موجية ومادية.',1,'هذا ما افترضه أينشتاين عام 1905.','19'],
+[1,'نجح النموذج الموجي في تفسير جميع صفات الضوء.',0,'فشل في تفسير انبعاث ترددات محددة من الأجسام الساخنة، والتأثير الكهروضوئي.','17'],
+[1,'يحتوي المستوى الرئيس الأول على مستوى ثانوي واحد فقط.',1,'وهو 1s.','28'],
+[1,'يستوعب المستوى الثانوي p عشرة إلكترونات.',0,'يستوعب 6. العشرة للمستوى d.','28'],
+[1,'كلما زادت قيمة n زاد حجم المستوى وطاقته.',1,'ويقضي الإلكترون وقتًا أطول بعيدًا عن النواة.','28'],
+[1,'المستويات الخمسة d جميعها لها الشكل نفسه.',0,'أربعة متشابهة، والخامس $d_{z²}$ مختلف.','30'],
+[2,'المجموعات هي الأعمدة الرأسية في الجدول الدوري.',1,'وتسمى العائلات أيضًا.','52'],
+[2,'رتب مندليف العناصر حسب العدد الذري.',0,'رتبها حسب الكتلة الذرية. العدد الذري لموزلي.','52'],
+[2,'الغازات النبيلة شديدة التفاعل.',0,'خاملة جدًّا. الشديدة التفاعل هي الهالوجينات.','56'],
+[2,'اللافلزات رديئة التوصيل للحرارة والكهرباء.',1,'وتوجد في الجزء العلوي الأيمن من الجدول.','56'],
+[2,'يزداد نصف قطر الذرة كلما اتجهنا إلى أسفل المجموعة.',1,'لزيادة عدد مستويات الطاقة الرئيسة.','64'],
+[2,'نصف قطر الصوديوم أصغر من نصف قطر المغنيسيوم.',0,'الصوديوم أكبر (186 مقابل 160) لأنه على يساره في الدورة نفسها.','64'],
+[3,'الأنيون أيون سالب الشحنة.',1,'والكاتيون موجب.','84'],
+[3,'توصل المركبات الأيونية الكهرباء وهي صلبة.',0,'توصل عندما تكون مصهورة أو محلولة.','92'],
+[3,'درجات انصهار المركبات الأيونية مرتفعة.',1,'لأن الروابط الأيونية قوية.','93'],
+[3,'عند كتابة صيغة المركب الأيوني يُكتب السالب أولًا.',0,'يُكتب الموجب أولًا. السالب يُذكر أولًا في الاسم.','96'],
+[3,'شحنة وحدة الصيغة الكيميائية تساوي صفرًا.',1,'المركب متعادل كهربائيًّا.','96'],
+[4,'تتكون الروابط التساهمية عادة بين اللافلزات.',1,'والأيونية بين فلز ولافلز.','118'],
+[4,'الرابطة الأحادية تتكون من رابطة باي.',0,'الأحادية سيجما فقط.','122'],
+[4,'تحتوي الرابطة الثنائية على سيجما واحدة وباي واحدة.',1,'والثلاثية سيجما واحدة و 2 باي.','123'],
+[4,'يُسمى {HNO3} حمض النيتريك.',1,'نترات تصير نيتريك.','128'],
+[4,'يحتوي اسم الحمض الأكسجيني على المقطع «هيدرو».',0,'«هيدرو» للأحماض التي ليس فيها أكسجين.','128'],
+[4,'التهجين في {H2O} هو $sp^3$.',1,'زوجان رابطان + زوجان غير رابطين = 4.','142'],
+[4,'نسبة الصفة الأيونية في الرابطة التساهمية النقية تساوي صفرًا.',1,'لأن فرق الكهروسالبية صفر.','145'],
+[5,'قد تكون الصيغة الأولية هي نفسها الصيغة الجزيئية.',1,'مثل {H2O}.','165'],
+[5,'كلوريد الكوبلت (II) اللامائي لونه زهري.',0,'المائي زهري، واللامائي أزرق.','173'],
+[5,'يمكن التحويل مباشرة من كتلة مادة إلى كتلة مادة أخرى دون المرور بالمولات.',0,'لا يوجد تحويل مباشر، والمعادلة تتكلم بالمولات.','182'],
+[5,'المادة الفائضة هي التي تنفد أولًا في التفاعل.',0,'التي تنفد أولًا هي المادة المحددة.','187'],
+[5,'المردود الفعلي غالبًا أقل من المردود النظري.',1,'بسبب الفقد والالتصاق والتفاعلات الجانبية.','194'],
+[6,'كلما قلت المساحة زاد الضغط عند ثبوت القوة.',1,'العلاقة عكسية.','222'],
+[6,'المانومتر يقيس الضغط الجوي.',0,'يقيس ضغط الغاز المحصور.','223'],
+[6,'الضغط الكلي لخليط الغازات يساوي مجموع ضغوطها الجزئية.',1,'قانون دالتون.','225'],
+[6,'قوى التشتت بين جزيئات البروم أقوى منها بين جزيئات اليود.',0,'اليود أقوى لأنه أكبر وأكثر إلكترونات.','229'],
+[6,'السوائل أكثر ميوعة من الغازات.',0,'أقل ميوعة، بسبب القوى بين جزيئاتها.','234'],
+[6,'يغلي السائل عندما يتساوى ضغط بخاره مع الضغط الجوي.',1,'تعريف درجة الغليان.','245'],
+[7,'تستخدم درجة الحرارة بالكلفن في قوانين الغازات.',1,'السؤال اللي أشار له التحديد. حوّل دائمًا: $273 + T_C$.','266'],
+[7,'العلاقة بين حجم الغاز ودرجة حرارته بالكلفن عند ثبوت الضغط عكسية.',0,'طردية: كل ما سخن الغاز كبر حجمه.','266'],
+[7,'ينص قانون جاي لوساك على تناسب الضغط طرديًّا مع درجة الحرارة عند ثبوت الحجم.',1,'$[P_1|T_1] = [P_2|T_2]$','268'],
+[7,'قيمة R ثابتة ولا تتغير بتغير وحدة الضغط.',0,'تختلف قيمتها الرقمية: 0.0821 أو 8.314 أو 62.4 حسب الوحدة.','275']];
+/* المقالي بنفس ترتيب التحديد: [العنوان، الصفحة، السؤال، الخطوات، الجواب، أداة] */
+window.ES=[
+['التوزيع الإلكتروني للمغنيسيوم','مهم جدًّا','اكتب التوزيع الإلكتروني لعنصر {Mg} (عدده الذري 12)، وحدد مجموعته ودورته وفئته.',['12 إلكترونًا نوزعها: 1s تأخذ 2، ثم 2s تأخذ 2، ثم 2p تأخذ 6، ويبقى 2 في 3s.','أكبر n هو 3، إذن الدورة 3.','انتهى بـ s، إذن الفئة s، وفيها إلكترونان، إذن المجموعة 2.'],'~1s2 2s2 2p6 3s2~ أو ~[Ne] 3s2~ ، المجموعة 2، الدورة 3، الفئة s',{g:'atom',v:12}],
+['التوزيع الإلكتروني للصوديوم','مهم جدًّا','اكتب التوزيع الإلكتروني لعنصر {Na} (عدده الذري 11)، وحدد مجموعته ودورته وفئته.',['11 إلكترونًا: 2 ثم 2 ثم 6، ويبقى 1 في 3s.','أكبر n هو 3، إذن الدورة 3.','انتهى بـ $s^1$، إذن الفئة s والمجموعة 1.'],'~1s2 2s2 2p6 3s1~ أو ~[Ne] 3s1~ ، المجموعة 1، الدورة 3، الفئة s',{g:'atom',v:11}],
+['نصف القطر','64','أيهما أكبر نصف قطر: {Na} أم {Mg}؟ ولماذا؟',['العنصران في الدورة 3.','نصف القطر يقل من اليسار إلى اليمين، و {Na} على اليسار.','السبب: شحنة نواة {Mg} أكبر والمستوى الرئيس نفسه، فتجذب الإلكترونات أقوى.'],'{Na} أكبر (186 مقابل 160 بيكومتر)، لأن نصف القطر يقل عبر الدورة بزيادة شحنة النواة وثبات مستوى الطاقة الرئيس.'],
+['نصف القطر','64','علل: يزداد نصف القطر كلما اتجهنا إلى أسفل المجموعة.',['يزيد عدد مستويات الطاقة الرئيسة n.','تبتعد الإلكترونات الخارجية عن النواة.','الإلكترونات الداخلية تحجب جذب النواة.'],'لزيادة عدد مستويات الطاقة الرئيسة، فتبتعد إلكترونات المستوى الخارجي عن النواة، وتحجبها الإلكترونات الداخلية.'],
+['كتابة الصيغ من الأسماء','96، 126','اكتب الصيغة الكيميائية: أول أكسيد الكربون، ثاني أكسيد الكربون، أكسيد الكالسيوم.',['أول = ذرة أكسجين واحدة.','ثاني = ذرتا أكسجين.','أكسيد الكالسيوم أيوني: {Ca^2+} و {O^2-} والشحنتان متعادلتان.'],'{CO} ، {CO2} ، {CaO}'],
+['تسمية الصيغ','96','سمِّ المركبات: {MgCl2} ، {Al2O3} ، {K2O}',['كلها فلز مع لافلز، أي أيونية: لا نستخدم بادئات.','السالب أولًا مع «يد»، ثم الموجب.'],'كلوريد الماغنسيوم، أكسيد الألومنيوم، أكسيد البوتاسيوم'],
+['كتابة صيغ الجزيئات','126','اكتب الصيغة: ثالث أكسيد الكبريت، أكسيد ثنائي النيتروجين، خامس كلوريد الفوسفور.',['البادئة هي الرقم السفلي لما بعدها.','العنصر المذكور ثانيًا في الاسم يُكتب أولًا في الصيغة.'],'{SO3} ، {N2O} ، {PCl5}'],
+['تسمية الجزيئات','126','سمِّ المركبات: {CCl4} ، {NF3} ، {P2O5}',['عدّ ذرات العنصر الثاني واختر البادئة.','في {P2O5} الفوسفور ذرتان، فنقول ثنائي.'],'رابع كلوريد الكربون، ثالث فلوريد النيتروجين (ثلاثي فلوريد)، خامس أكسيد ثنائي الفوسفور (خماسي أكسيد)'],
+['تسمية الأحماض: الجدول الأخضر','128','سمِّ الأحماض: {HClO3} ، {HClO2} ، {HNO3} ، {HNO2}',['ات ← يك ، و يت ← وز','كلورات، كلوريت، نترات، نيتريت'],'حمض الكلوريك، حمض الكلوروز، حمض النيتريك، حمض النيتروز'],
+['الأحماض الأكسجينية: السؤالان 21 و 22','129','سمِّ الحمضين: {HClO2} ، {H2SO4}',['{ClO2^-} كلوريت، ينتهي بـ «يت» فيصير «وز».','{SO4^2-} كبريتات، ينتهي بـ «ات» فيصير «يك».'],'21. حمض الكلوروز ، 22. حمض الكبريتيك'],
+['الأحماض الثنائية','128، 129','سمِّ: {HCl} ، {HI} ، {H2S} ، {HF}',['ما فيها أكسجين، إذن: حمض الهيدرو + الجذر + يك.'],'حمض الهيدروكلوريك، الهيدرويوديك، الهيدروكبريتيك، الهيدروفلوريك'],
+['الجدول الأخضر: المركبات الشائعة','129','اكتب الاسم العلمي لكل من: الماء، الأمونيا، الهيدرازين، مع الصيغ.',['احفظ الجدول 4-5.'],'{H2O} أكسيد ثنائي الهيدروجين، {NH3} ثالث هيدريد النيتروجين، {N2H4} رابع هيدريد ثنائي النيتروجين'],
+['تركيب لويس للأمونيا','133','ارسم تركيب لويس لجزيء {NH3}.',['5 + 3 = 8 إلكترونات، أي 4 أزواج.','3 أزواج للروابط، ويبقى زوج واحد يوضع على النيتروجين.'],'',{g:'lewis',v:'NH3'}],
+['تركيب لويس','133','ارسم تركيب لويس لجزيئي {BH3} و {NF3}.',['{BH3}: 6 إلكترونات، 3 أزواج، كلها روابط.','{NF3}: 26 إلكترونًا، 13 زوجًا: 3 روابط، و 9 على ذرات الفلور، و 1 على النيتروجين.'],'',{g:'lewis',v:'BH3'}],
+['خطوات رسم لويس','132','اذكر خطوات رسم تركيب لويس بالترتيب.',['توقع الذرة المركزية.','احسب إلكترونات التكافؤ الكلية.','اقسمها على 2 لتحصل على أزواج الربط.','ضع زوجًا بين المركزية وكل ذرة جانبية.','وزع الأزواج المتبقية على الجانبية ثم المركزية.','تأكد أن المركزية تحقق القاعدة الثمانية، وإلا حوّل زوجًا إلى رابطة ثنائية أو ثلاثية.'],'المركز، ثم الجمع، ثم القسمة على 2، ثم الروابط، ثم توزيع الباقي، ثم التحقق من الثمانية.'],
+['التهجين','142','ما نوع التهجين (المستويات المهجنة) في {CH4} و {PH3}؟ وما شكل كل منهما؟',['{CH4}: 4 أزواج رابطة + 0 غير رابطة = 4، إذن $sp^3$.','{PH3}: 3 رابطة + 1 غير رابط = 4، إذن $sp^3$.'],'كلاهما $sp^3$. شكل {CH4} رباعي الأوجه منتظم (109.5°)، وشكل {PH3} مثلثي هرمي (107.3°).'],
+['نوع الرابطة','145','حدد نوع الرابطة إذا كان فرق الكهروسالبية: 0 ، 0.3 ، 1.2 ، 2.1',['قارن بالحدين 0.4 و 1.7.'],'تساهمية غير قطبية، تساهمية غالبًا، تساهمية قطبية، أيونية غالبًا'],
+['حسابات المولات: مثال 7-5','183','ما عدد مولات {CO2} الناتجة عن احتراق $10 mol$ من {C3H8}؟ المعادلة: {C3H8 + 5O2 → 3CO2 + 4H2O}',['النسبة المولية: $[3 mol CO_2|1 mol C_3H_8]$','$10.0 × 3 = 30.0$'],'$30.0 mol$ من {CO2}'],
+['استراتيجية الحسابات','182','اذكر خطوات التحويل من كتلة مادة معلومة إلى كتلة مادة مجهولة.',['اكتب المعادلة الموزونة.','حوّل الجرامات إلى مولات (قسمة على الكتلة المولية).','استخدم النسبة المولية من المعادلة.','حوّل المولات إلى جرامات (ضرب في الكتلة المولية).'],'موازنة، ثم جرام إلى مول، ثم مول إلى مول، ثم مول إلى جرام.'],
+['نسبة المردود المئوية','195','المردود النظري لتفاعل $0.488 g$ والفعلي $0.455 g$. اكتب القانون واحسب نسبة المردود.',['@نسبة المردود = [المردود الفعلي|المردود النظري] × 100@','$[0.455|0.488] × 100$'],'$93.2 %$'],
+['قانون شارل','266','عرّف قانون شارل واكتب صيغته الرياضية.',['ثلاث كلمات لازم تكون في التعريف: طرديًّا، بالكلفن، عند ثبوت الضغط.'],'حجم كمية محددة من الغاز يتناسب طرديًّا مع درجة حرارته بالكلفن عند ثبوت الضغط. $[V_1|T_1] = [V_2|T_2]$'],
+['قانون جاي لوساك','268','عرّف قانون جاي لوساك.',['مثل شارل، لكن نبدّل الحجم بالضغط، والثابت هو الحجم.'],'ضغط مقدار محدد من الغاز يتناسب طرديًّا مع درجة حرارته بالكلفن عند ثبوت الحجم. $[P_1|T_1] = [P_2|T_2]$'],
+['الغاز المثالي','275','اكتب قانون الغاز المثالي وعرّفه، واذكر معنى كل رمز.',['P الضغط، V الحجم، n عدد المولات، R ثابت الغاز المثالي، T الحرارة بالكلفن.'],'$P V = n R T$ ، ويصف السلوك الفيزيائي للغاز المثالي من حيث الضغط والحجم ودرجة الحرارة وعدد المولات المتوافرة.'],
+['الغاز المثالي: مثال 7-6','276','احسب عدد مولات {NH3} في وعاء حجمه $3.0 L$ عند $300 K$ وضغط $1.50 atm$.',['$n = [P V|R T]$','$n = [1.50 × 3.0|0.0821 × 300]$'],'$n = 0.18 mol$']];
+/* تدريب الأسماء والصيغ: [الصيغة، الاسم، النوع، المفتاح] */
+window.NM=[
+['CO','أول أكسيد الكربون','جزيئي','ذرة أكسجين واحدة = أول'],['CO2','ثاني أكسيد الكربون','جزيئي','ذرتا أكسجين = ثاني'],['SO2','ثاني أكسيد الكبريت','جزيئي','ذرتا أكسجين = ثاني'],['SO3','ثالث أكسيد الكبريت','جزيئي','ثلاث ذرات = ثالث'],['N2O','أكسيد ثنائي النيتروجين','جزيئي','النيتروجين ذرتان'],['P2O3','ثلاثي أكسيد ثنائي الفوسفور','جزيئي','3 أكسجين و 2 فوسفور'],['ClF3','ثلاثي فلوريد الكلور','جزيئي','3 فلور'],['S2F10','عشاري فلوريد ثنائي الكبريت','جزيئي','10 فلور و 2 كبريت'],['CCl4','رابع كلوريد الكربون','جزيئي','4 كلور'],['NF3','ثلاثي فلوريد النيتروجين','جزيئي','3 فلور'],['NH3','ثالث هيدريد النيتروجين (أمونيا)','جزيئي','من الجدول الأخضر'],['H2O','أكسيد ثنائي الهيدروجين (ماء)','جزيئي','من الجدول الأخضر'],['N2H4','رابع هيدريد ثنائي النيتروجين (هيدرازين)','جزيئي','من الجدول الأخضر'],
+['HCl','حمض الهيدروكلوريك','حمض','بدون أكسجين = هيدرو'],['HI','حمض الهيدرويوديك','حمض','بدون أكسجين = هيدرو'],['H2S','حمض الهيدروكبريتيك','حمض','بدون أكسجين = هيدرو'],['HCN','حمض الهيدروسيانيك','حمض','بدون أكسجين = هيدرو'],['HClO3','حمض الكلوريك','حمض','كلورات ← يك'],['HClO2','حمض الكلوروز','حمض','كلوريت ← وز'],['HNO3','حمض النيتريك','حمض','نترات ← يك'],['HNO2','حمض النيتروز','حمض','نيتريت ← وز'],['H2SO4','حمض الكبريتيك','حمض','كبريتات ← يك'],['H2SO3','حمض الكبريتوز','حمض','كبريتيت ← وز'],['H2CO3','حمض الكربونيك','حمض','كربونات ← يك'],['HIO4','حمض البيريوديك','حمض','بيرأيودات ← بير...يك'],
+['CaO','أكسيد الكالسيوم','أيوني','أيوني: بدون بادئات'],['NaBr','بروميد الصوديوم','أيوني','السالب أولًا'],['CaCl2','كلوريد الكالسيوم','أيوني','أيوني: لا نقول ثاني'],['MgCl2','كلوريد الماغنسيوم','أيوني','أيوني: لا نقول ثاني'],['KOH','هيدروكسيد البوتاسيوم','أيوني','{OH^-} هيدروكسيد'],['NaOH','هيدروكسيد الصوديوم','أيوني','{OH^-} هيدروكسيد'],['Cu(NO3)2','نترات النحاس (II)','أيوني','النحاس انتقالي: رقم روماني'],['Ag2CrO4','كرومات الفضة','أيوني','{CrO4^2-} كرومات'],['AgCl','كلوريد الفضة','أيوني','السالب أولًا'],['NH4ClO4','بيركلورات الأمونيوم','أيوني','{ClO4^-} بيركلورات'],['(NH4)2S','كبريتيد الأمونيوم','أيوني','كبريت بدون أكسجين = كبريتيد'],['FeO','أكسيد الحديد (II)','أيوني','الحديد $+2$'],['Fe2O3','أكسيد الحديد (III)','أيوني','الحديد $+3$'],['Al2O3','أكسيد الألومنيوم','أيوني','أيوني: بدون بادئات'],['K2O','أكسيد البوتاسيوم','أيوني','أيوني: بدون بادئات'],['Ca3(PO4)2','فوسفات الكالسيوم','أيوني','{PO4^3-} فوسفات'],['NaNO3','نترات الصوديوم','أيوني','{NO3^-} نترات'],['Ca(ClO3)2','كلورات الكالسيوم','أيوني','{ClO3^-} كلورات'],
+['CuSO4·5H2O','كبريتات النحاس (II) خماسية الماء','ملح مائي','5 = خماسي'],['CoCl2·6H2O','كلوريد الكوبلت (II) سداسي الماء','ملح مائي','6 = سداسي'],['MgSO4·7H2O','كبريتات الماغنسيوم سباعية الماء','ملح مائي','7 = سباعي'],['CaCl2·2H2O','كلوريد الكالسيوم ثنائي الماء','ملح مائي','2 = ثنائي'],['BaCl2·2H2O','كلوريد الباريوم ثنائي الماء','ملح مائي','2 = ثنائي'],['Na2CO3·10H2O','كربونات الصوديوم عشارية الماء','ملح مائي','10 = عشاري']];
+</script>
+<script>
+/* ذاكر معي: [الفصل، إذا شفت، فالجواب، الحيلة، بداية نص السؤال المرتبط من بنك الأسئلة] */
+window.BT=[
+[1,'أقل كمية طاقة','الكم (بلانك)','بلانك = دفعات، مثل درجات السلّم.','ما أقل كمية من الطاقة'],
+[1,'جسيم بلا كتلة يحمل طاقة','الفوتون (أينشتاين)','فوتون من «فوتو»: ضوء.','جُسيم لا كتلة له'],
+[1,'زاد التردد','زادت طاقة الفوتون','$E = h f$ ضرب، فالعلاقة طردية.','إذا زاد تردد الضوء'],
+[1,'s، p، d، f','2، 6، 10، 14 إلكترونًا','ابدأ من 2 وزد 4 كل مرة.','كم إلكترونًا يستوعب المستوى الثانوي d'],
+[1,'عدد المستويات الثانوية','نفس رقم n','الثالث فيه 3: s و p و d.','كم مستوى ثانويًّا'],
+[1,'عدد المستويات الفرعية','$n^2$','الرابع: 4 × 4 = 16.','أقصى عدد للمستويات الفرعية'],
+[1,'شكل s وشكل p','s كرة، p فصّان','s من sphere يعني كرة.','شكل المستويات الفرعية s'],
+[1,'توزيع {Mg} (12)','~1s2 2s2 2p6 3s2~','عبّي 2، 2، 6، والباقي في 3s. و {Na} مثله لكن ~3s1~.','التوزيع الإلكتروني للمغنيسيوم'],
+[2,'العدد الذري','موزلي','الوحيد اللي رتّب بالعدد. الباقي كلهم بالكتلة.','العالم الذي رتّب'],
+[2,'تنبأ بعناصر غير مكتشفة','مندليف','مندليف ترك أماكن فاضية.','العالم الذي تنبأ'],
+[2,'قانون الثمانيات','نيولاندز','كل 8 عناصر تتكرر الخواص.','العالم الذي وضع قانون'],
+[2,'صف أفقي أم عمود رأسي','الأفقي دورة، الرأسي مجموعة','الدورة تدور عبر الملعب من طرف لطرف.','الصفوف الأفقية'],
+[2,'المجموعة 17 والمجموعة 18','17 هالوجينات، 18 غازات نبيلة','17 شديدة التفاعل، و 18 خاملة.','عناصر المجموعة 17'],
+[2,'لافلز سائل','البروم','{Br} فقط، والأكسجين أكثر عنصر في جسمك.','اللافلز الوحيد'],
+[2,'نصف القطر','يقل يمينًا، ويزيد نزولًا','الأكبر دائمًا أسفل يسار.','عند الانتقال من يسار الدورة'],
+[2,'مجموعة ودورة {Mg}','المجموعة 2، الدورة 3، الفئة s','من ~3s2~: الرقم الكبير دورة، والصغير فوق مجموعة.','ينتمي عنصر المغنيسيوم'],
+[3,'فقد إلكترون','كاتيون موجب','خسر سالبًا فصار موجبًا. والأنيون كسب فصار سالبًا.','عندما تفقد الذرة'],
+[3,'أيوني صلب والكهرباء','لا يوصل','الأيونات محبوسة. إذا انصهر أو ذاب تحررت ووصّل.','لا توصل المركبات الأيونية'],
+[3,'محلول أيوني يوصل الكهرباء','إلكتروليت','إلكترو = كهرباء.','المركب الأيوني الذي يوصل'],
+[3,'شحنات المجموعات 1، 2، 15، 16، 17','$+1$، $+2$، $-3$، $-2$، $-1$','من اليمين: احسب كم ينقصه ويوصل 8.','ما شحنة أيون عنصر'],
+[3,'اكتب الصيغة الأيونية','بدّل أرقام الشحنات','{Ca^2+} مع {PO4^3-} يصير {Ca3(PO4)2}. ولا تنسَ الأقواس.','صيغة فوسفات الكالسيوم'],
+[3,'شحنتان متساويتان','1:1 بدون أرقام','{CaO} وليس {Ca2O2}.','صيغة أكسيد الكالسيوم'],
+[3,'«ات» و «يت»','ات أكسجين أكثر، يت أقل','{SO4^2-} كبريتات، و {SO3^2-} كبريتيت.','اسم الأيون {SO3'],
+[3,'{ClO4^-} و {ClO^-}','بيركلورات، هيبوكلوريت','بير = القمة (4)، هيبو = القاع (1).','اسم الأيون {ClO4'],
+[3,'حديد أو نحاس في الاسم','نحتاج رقمًا رومانيًّا','{Fe2O3} حديد (III)، و {FeO} حديد (II).','اسم المركب {Fe2O3}'],
+[4,'مشاركة إلكترونات','رابطة تساهمية','مشاركة = تساهمية. انتقال = أيونية.','الرابطة الناتجة عن مشاركة'],
+[4,'كم رابطة يكوّن العنصر؟','18 − رقم المجموعة','المجموعة 14 أربع، و 15 ثلاث، و 16 اثنتان، و 17 واحدة.','كم رابطة يكوّن الكربون'],
+[4,'سيجما وباي','أي رابطة فيها سيجما واحدة، والباقي باي','الثلاثية: سيجما + 2 باي. وسيجما رأس مقابل رأس.','تتكون الرابطة الثلاثية'],
+[4,'أول، ثاني، ثالث','عدد ذرات العنصر الثاني','{CO} أول أكسيد، {CO2} ثاني أكسيد. للجزيئات فقط.','اسم المركب {CO}'],
+[4,'حمض بدون أكسجين','حمض الهيدرو...يك','{HCl} هيدروكلوريك، {HI} هيدرويوديك.','اسم الحمض {HCl}'],
+[4,'حمض فيه أكسجين','ات ← يك، يت ← وز','{H2SO4} الكبريتيك، و {HClO2} الكلوروز.','اسم الحمض {HClO2}'],
+[4,'لويس: أول خطوة حسابية','اجمع إلكترونات التكافؤ، ثم اقسم على 2','{NH3}: 5 + 3 = 8 إلكترونات، يعني 4 أزواج.','عدد إلكترونات التكافؤ الكلي'],
+[4,'تهجين {CH4} و {PH3}','كلاهما $sp^3$','عدّ الأزواج حول المركز: 4 يعني $sp^3$.','نوع التهجين في جزيء {PH3}'],
+[4,'فرق الكهروسالبية','فوق 1.7 أيونية، بينهما قطبية، صفر نقية','احفظ حدين فقط: 0.4 و 1.7.','إذا كان فرق الكهروسالبية 0.9'],
+[5,'صيغة أولية','اختصر الأرقام لأصغر نسبة','{H2O2} تصير {HO}.','الصيغة الأولية للمركب'],
+[5,'نقطة ثم ماء','ملح مائي، والرقم يصير مقطعًا','{·5H2O} خماسي، و {·6H2O} سداسي، و {·7H2O} سباعي.','اسم المركب {MgSO4'],
+[5,'كتلة ماء التبلور','قبل التسخين − بعد التسخين','اللي طار هو الماء.','عينة ملح مائي كتلتها'],
+[5,'قيمة x','مولات الماء ÷ مولات الملح','الماء فوق دائمًا.','$0.10 mol$ ماء'],
+[5,'مول إلى مول','اضرب في: معامل المطلوب ÷ معامل المعطى','الأرقام اللي قدام المواد في المعادلة. 10 × 3 = 30.','في التفاعل {C3H8 + 5O2 → 3CO2 + 4H2O}، كم مول {CO2}'],
+[5,'تنتهي أولًا','المادة المحددة','واللي يبقى منها هي الفائضة.','المادة التي تستهلك كليًّا'],
+[5,'نسبة المردود','الفعلي ÷ النظري × 100','الفعلي فوق لأنه الأصغر عادة.','المردود الفعلي $45 g$'],
+[6,'القوة على المساحة','الضغط','مساحة أصغر = ضغط أكبر.','القوة الواقعة'],
+[6,'بارومتر ومانومتر','بارومتر للجو، مانومتر للمحصور','مانومتر ومحصور يبدآن بالميم.','الجهاز المستخدم لقياس ضغط الغاز المحصور'],
+[6,'$1 atm$','$760 mmHg$ = $101.3 kPa$','احفظ هذين، يكفونك.','$1 atm$ يساوي'],
+[6,'خليط غازات','اجمع الضغوط','دالتون = جمع. ونوع الغاز ما يفرق.','خليط غازات ضغوطها'],
+[6,'قوى التشتت','ضعيفة، بين غير القطبية، والأكبر حجمًا أقوى','{I2} أقوى من {Br2}. واسمها الثاني لندن.','أي هذه الجزيئات قوى التشتت'],
+[6,'مقاومة السائل للانسياب','اللزوجة','العسل لزج. وعكسها الميوعة.','مقياس مقاومة السائل'],
+[6,'ضغط البخار = الضغط الجوي','درجة الغليان','تساوي الضغطين = غليان.','درجة الحرارة التي يتساوى'],
+[7,'درجة حرارة في قانون غازات','حوّل إلى كلفن: أضف 273','$27°C$ تصير $300 K$.','$27°C$ بالكلفن'],
+[7,'شارل','الحجم مع الحرارة، والضغط ثابت','شارل = بالون يكبر.','في قانون شارل يكون'],
+[7,'جاي لوساك','الضغط مع الحرارة، والحجم ثابت','جاي لوساك = قدر ضغط مقفل.','في قانون جاي لوساك يكون'],
+[7,'تضاعفت الحرارة بالكلفن','تضاعف الحجم (أو الضغط)','طردية: الاثنان يطلعان مع بعض.','غاز حجمه $2.0 L$'],
+[7,'الغاز المثالي','$P V = n R T$','تطلب n؟ $n = [P V|R T]$','الصيغة الرياضية لقانون الغاز'],
+[7,'قيمة R','atm: 0.0821، kPa: 8.314، mmHg: 62.4','شوف وحدة الضغط أولًا.','إذا كان الضغط بوحدة atm']];
+</script>
+<script>
+/* تنسيق النص والأدوات التفاعلية. كل أداة دالة ترسم داخل عنصر. */
+const chem=s=>s.replace(/\^(\d*[+-])/g,(_,a)=>`<sup>${a.replace('-','−')}</sup>`).replace(/\^(\d+)/g,'<sup>$1</sup>').replace(/([A-Za-z)])(\d+)/g,'$1<sub>$2</sub>');
+const conf=s=>s.replace(/(\d[spdf])(\d+)/g,'$1<sup>$2</sup>');
+const math=s=>s.replace(/-/g,'−').replace(/\^\{(.+?)\}/g,'<sup>$1</sup>').replace(/_\{(.+?)\}/g,'<sub>$1</sub>').replace(/\^(\S)/g,'<sup>$1</sup>').replace(/_(\w)/g,'<sub>$1</sub>').replace(/\[([^\]|]+)\|([^\]]+)\]/g,'<span class="fr"><span>$1</span><span>$2</span></span>').replace(/([PVT]<sub>\w<\/sub>)/g,'$1');
+/* الأرقام والعمليات الحسابية تُقرأ من اليسار حتى وسط الجملة العربية */
+const N1='[(]?\\d[\\d.]*[)]?',ltr=s=>s.replace(new RegExp(`${N1}(?: ?[+×÷−] ?${N1})+(?: = ${N1})?|\\d[\\d.]*(?:°C?|%)|\\d[\\d.]* (?:kPa|atm|mm|nm)`,'g'),m=>`<bdi class="f">${m}</bdi>`);
+const TOK=/\$(.+?)\$|@(.+?)@|~(.+?)~|\{(.+?)\}|\*(.+?)\*/g;
+const fmt=s=>{let o='',i=0;for(const t of s.matchAll(TOK)){o+=ltr(s.slice(i,t.index));i=t.index+t[0].length;const[,m,r,c,h,b]=t;o+=m?`<span class="m">${math(m)}</span>`:r?`<span class="m r">${math(r)}</span>`:c?`<bdi class="f">${conf(c)}</bdi>`:h?`<bdi class="f">${chem(h)}</bdi>`:`<b>${fmt(b)}</b>`}return o+ltr(s.slice(i))};
+const NAMES='هيدروجين,هيليوم,ليثيوم,بيريليوم,بورون,كربون,نيتروجين,أكسجين,فلور,نيون,صوديوم,مغنيسيوم,ألومنيوم,سيليكون,فوسفور,كبريت,كلور,أرجون,بوتاسيوم,كالسيوم,سكانديوم,تيتانيوم,فاناديوم,كروم,منجنيز,حديد,كوبلت,نيكل,نحاس,خارصين,جاليوم,جرمانيوم,زرنيخ,سيلينيوم,بروم,كريبتون'.split(','),
+SYM='H,He,Li,Be,B,C,N,O,F,Ne,Na,Mg,Al,Si,P,S,Cl,Ar,K,Ca,Sc,Ti,V,Cr,Mn,Fe,Co,Ni,Cu,Zn,Ga,Ge,As,Se,Br,Kr'.split(','),CAP={s:2,p:6,d:10};
+function config(z){let r=z,a=[];for(const o of['1s','2s','2p','3s','3p','4s','3d','4p']){if(!r)break;const n=Math.min(r,CAP[o[1]]);a.push([o,n]);r-=n}
+ if(z===24)a=a.map(x=>x[0]==='4s'?['4s',1]:x[0]==='3d'?['3d',5]:x);if(z===29)a=a.map(x=>x[0]==='4s'?['4s',1]:x[0]==='3d'?['3d',10]:x);
+ const per=Math.max(...a.map(x=>+x[0][0])),last=a[a.length-1],b=last[0][1],val=a.filter(x=>+x[0][0]===per).reduce((t,x)=>t+x[1],0);
+ const s4=(a.find(x=>x[0]==='4s')||[0,0])[1],g=z===2?18:b==='s'?last[1]:b==='p'?10+val:s4+last[1];
+ const core=[36,18,10,2].find(c=>c<z);return{a,per,b,g,val:b==='d'?null:val,core}}
+const press=(el,v)=>{for(const b of el.querySelectorAll('button'))b.setAttribute('aria-pressed',b.dataset.v===String(v))};
+const TOOL={
+atom(el,z0=12){let z=+z0;const hero=el.closest('.hero');
+ el.innerHTML=`<div class="split"><div class="a"></div><div class="i" aria-live="polite"></div></div><div class="chips"><button data-s="-1" aria-label="العنصر السابق">−</button><button data-v="11">Na</button><button data-v="12">Mg</button><button data-v="8">O</button><button data-v="17">Cl</button><button data-v="20">Ca</button><button data-s="1" aria-label="العنصر التالي">+</button></div>`;
+ const draw=()=>{const c=config(z),sh=[0,0,0,0];c.a.forEach(([o,n])=>sh[o[0]-1]+=n);const R=[56,82,108,136];
+  el.querySelector('.a').innerHTML=`<svg viewBox="0 0 300 300" role="img" aria-label="ذرة ${NAMES[z-1]} وإلكتروناتها حول النواة">${sh.map((n,i)=>n?`<g class="ring"><circle cx="150" cy="150" r="${R[i]}" fill="none" stroke="#ffffff70" stroke-width="1.5"/>${Array.from({length:n},(_,k)=>{const t=2*Math.PI*k/n+i;return`<circle cx="${150+R[i]*Math.cos(t)}" cy="${150+R[i]*Math.sin(t)}" r="${i===c.per-1?7.5:5.5}" fill="${i===c.per-1?'#ffb0cc':'#fff'}"/>`}).join('')}</g>`:'').join('')}<circle cx="150" cy="150" r="36" fill="#fff"/><text x="150" y="149" text-anchor="middle" font-size="27" font-weight="700" style="fill:#0a55b5">${SYM[z-1]}</text><text x="150" y="170" text-anchor="middle" font-size="15" style="fill:#0a55b5">${z}</text></svg>`;
+  const cs=a=>a.map(x=>x[0]+x[1]).join(' '),short=c.core?c.a.slice(config(c.core).a.length):null;
+  el.querySelector('.i').innerHTML=`<h3>${NAMES[z-1]}</h3><p class="conf"><bdi class="f" style="white-space:normal">${conf(cs(c.a))}</bdi></p>${short&&!hero?`<p>باختصار الغاز النبيل: <bdi class="f">[${SYM[c.core-1]}] ${conf(cs(short))}</bdi></p>`:''}<div class="facts"><div>المجموعة<b>${c.g}</b></div><div>الدورة<b>${c.per}</b></div><div>الفئة<b>${z===2?'s':c.b}</b></div></div>
+  ${hero?'':`<div class="boxes">${c.a.map(([o,n])=>{const k=CAP[o[1]]/2;return`<span>${Array.from({length:k},(_,i)=>`<i>${n>i?'↑':''}${n>k+i?'↓':''}</i>`).join('')}<br>${o}</span>`}).join('')}</div>`}${c.val!=null&&!hero?`<p style="margin-top:8px">إلكترونات التكافؤ: ${c.val} (بالزهري في الرسم)</p>`:''}${!hero&&(z===24||z===29)?'<p>حالة خاصة: إلكترون من 4s انتقل إلى 3d ليزيد الاستقرار.</p>':''}${!hero&&z===2?'<p>حالة خاصة: الهيليوم في المجموعة 18 لأن مستواه ممتلئ.</p>':''}`;press(el,z)};
+ el.onclick=e=>{const b=e.target.closest('button');if(!b)return;z=b.dataset.v?+b.dataset.v:Math.min(36,Math.max(1,z+ +b.dataset.s));draw()};draw()},
+
+orbitals(el){const ax='<path d="M10 50H110M60 5V95" stroke="#ffffff60"/>',lobe=a=>`<ellipse cx="60" cy="27" rx="12" ry="21" fill="#ffb0cc" transform="rotate(${a} 60 50)"/>`;
+ el.innerHTML=`<h3>كيف تعرف المستوى من شكله؟</h3><div class="shs">${[['1s','<circle cx="60" cy="50" r="19" fill="#ffb0cc"/>','كروي صغير'],['2s','<circle cx="60" cy="50" r="36" fill="#ffb0cc"/>','كروي أكبر'],['p',lobe(0)+lobe(180),'فصّان، 3 اتجاهات'],['d',[45,135,225,315].map(lobe).join(''),'4 فصوص (أربعة منها)']].map(x=>`<div><svg viewBox="0 0 120 100">${ax}${x[1]}</svg><b class="f">${x[0]}</b><br>${x[2]}</div>`).join('')}</div>`},
+
+radius(el){const G=['H 37,,,,,,,He 31','Li 152,Be 112,B 85,C 77,N 75,O 73,F 72,Ne 71','Na 186,Mg 160,Al 143,Si 118,P 110,S 103,Cl 100,Ar 98','K 227,Ca 197,Ga 135,Ge 122,As 120,Se 119,Br 114,Kr 112'].map(r=>r.split(','));let sel=['Na','Mg'];const V={};G.forEach((r,y)=>r.forEach((c,x)=>{const[s,v]=c.split(' ');if(s)V[s]={s,v:+v,x,y}}));
+ el.innerHTML=`<h3>اضغط أي عنصرين وقارن بينهما</h3><p>الأرقام بالبيكومتر من الشكل 11-2 في الكتاب.</p><div class="rad">${G.map(r=>r.map(c=>{const s=c.split(' ')[0];return s?`<button data-v="${s}" aria-label="${s} ${V[s].v}"><i style="width:${V[s].v/2.4}%;height:${V[s].v/2.4}%"></i><span>${s}</span></button>`:'<span></span>'}).join('')).join('')}</div><div class="out" aria-live="polite"></div>`;
+ const draw=()=>{for(const b of el.querySelectorAll('button'))b.setAttribute('aria-pressed',sel.includes(b.dataset.v));const[a,b]=sel.map(s=>V[s]);if(!b){el.querySelector('.out').textContent='اختر العنصر الثاني.';return}const[B,S]=a.v>=b.v?[a,b]:[b,a];
+  el.querySelector('.out').innerHTML=`<b class="f">${B.s} (${B.v}) &gt; ${S.s} (${S.v})</b><p>${B.y===S.y?`في الدورة نفسها، و ${B.s} على اليسار، ونصف القطر يقل كلما اتجهنا يمينًا.`:B.x===S.x?`في المجموعة نفسها، و ${B.s} أسفل، ونصف القطر يزداد كلما نزلنا.`:B.y>S.y&&B.x<S.x?`${B.s} أسفل وإلى اليسار، والاتجاهان يكبّران نصف القطر.`:'اختلفت الدورة والمجموعة والاتجاهان متعاكسان، فنعتمد على القيم من الجدول.'}</p>`};
+ el.onclick=e=>{const b=e.target.closest('button');if(!b)return;const v=b.dataset.v;sel=sel.length===2?[v]:sel[0]===v?sel:[...sel,v];draw()};draw()},
+
+cross(el){const C=[['Na',1,'الصوديوم'],['K',1,'البوتاسيوم'],['Ag',1,'الفضة'],['NH4',1,'الأمونيوم'],['Mg',2,'الماغنسيوم'],['Ca',2,'الكالسيوم'],['Fe',2,'الحديد (II)'],['Cu',2,'النحاس (II)'],['Al',3,'الألومنيوم'],['Fe',3,'الحديد (III)']],A=[['Cl',1,'كلوريد'],['Br',1,'بروميد'],['OH',1,'هيدروكسيد'],['NO3',1,'نترات'],['ClO3',1,'كلورات'],['O',2,'أكسيد'],['S',2,'كبريتيد'],['SO4',2,'كبريتات'],['CO3',2,'كربونات'],['N',3,'نيتريد'],['PO4',3,'فوسفات']],id='x'+Math.random().toString(36).slice(2,7);
+ el.innerHTML=`<h3>ركّب أي مركب أيوني</h3><div class="fields"><label for="${id}a">الأيون الموجب<select id="${id}a">${C.map((c,i)=>`<option value="${i}" ${i===5?'selected':''}>${c[2]} +${c[1]}</option>`).join('')}</select></label><label for="${id}b">الأيون السالب<select id="${id}b">${A.map((c,i)=>`<option value="${i}" ${i===10?'selected':''}>${c[2]} −${c[1]}</option>`).join('')}</select></label></div><div class="out" aria-live="polite"></div>`;
+ const g=(a,b)=>b?g(b,a%b):a,put=(s,n)=>n===1?s:(/\d|[A-Z].*[A-Z]/.test(s)?`(${s})`:s)+n;
+ const draw=()=>{const c=C[el.querySelector('select').value],a=A[el.querySelectorAll('select')[1].value],k=g(c[1],a[1]),n=a[1]/k,m=c[1]/k,q=v=>v===1?'':v;
+  el.querySelector('.out').innerHTML=`<p>الأيونات: <bdi class="f">${chem(c[0])}<sup>${q(c[1])}+</sup></bdi> و <bdi class="f">${chem(a[0])}<sup>${q(a[1])}−</sup></bdi></p><p>${k>1&&c[1]===a[1]?'الشحنتان متساويتان، فتُختصر النسبة إلى 1:1.':c[1]===a[1]?'الشحنتان متساويتان، فالنسبة 1:1.':`نبدّل الشحنات: ${n} من الموجب و ${m} من السالب.`}</p><p class="huge"><bdi class="f">${chem(put(c[0],n)+put(a[0],m))}</bdi></p><p><b>${a[2]} ${c[2]}</b></p><p>التأكد: <bdi class="f">${n}(+${c[1]}) + ${m}(−${a[1]}) = 0</bdi></p>`};
+ el.onchange=draw;draw()},
+
+sigma(el){let k=1;el.innerHTML='<h3>قارن بين الروابط</h3><div class="chips"><button data-v="1">أحادية</button><button data-v="2">ثنائية</button><button data-v="3">ثلاثية</button></div><div class="a"></div><p class="o" aria-live="polite"></p>';
+ const draw=()=>{const sg='<ellipse cx="160" cy="80" rx="62" ry="13" fill="#ffb0cc"/><text x="160" y="85" text-anchor="middle" font-size="15" style="fill:#3b0a20">σ</text>',pi=(d,c)=>[-1,1].map(s=>`<path d="M88 ${80+s*(24+d)}Q160 ${80+s*(52+d*1.5)} 232 ${80+s*(24+d)}Q160 ${80+s*(28+d)} 88 ${80+s*(24+d)}Z" fill="${c}"/><text x="160" y="${s<0?80-46-d*1.4:80+58+d*1.4}" text-anchor="middle" font-size="15">π</text>`).join(''),s=['Cl','O','N'][k-1];
+  el.querySelector('.a').innerHTML=`<svg viewBox="0 0 320 160" style="max-width:420px;margin:auto" role="img" aria-label="تداخل المستويات في الرابطة">${sg}${k>1?pi(0,'#ffffffa0'):''}${k>2?pi(16,'#ffffff60'):''}${[80,240].map(x=>`<circle cx="${x}" cy="80" r="22" fill="#fff"/><text x="${x}" y="87" text-anchor="middle" font-size="19" font-weight="700" style="fill:#0a55b5">${s}</text>`).join('')}</svg>`;
+  el.querySelector('.o').innerHTML=['سيجما واحدة: تداخل رأس مقابل رأس على خط الرابطة.','سيجما واحدة على الخط، وباي واحدة أعلاه وأسفله.','سيجما واحدة على الخط، ورابطتا باي حوله.'][k-1];press(el,k)};
+ el.onclick=e=>{const b=e.target.closest('button');if(b){k=+b.dataset.v;draw()}};draw()},
+
+lewis(el,m0='NH3'){const V={H:1,B:3,C:4,Si:4,N:5,P:5,O:6,S:6,F:7,Cl:7},M={NH3:['N','lrd H'],PH3:['P','lrd H'],NF3:['N','lrd F'],BH3:['B','lrd H'],H2O:['O','ld H'],H2S:['S','ld H'],CH4:['C','lrud H'],SiH4:['Si','lrud H'],CCl4:['C','lrud Cl'],HCl:['Cl','l H'],HF:['F','l H'],F2:['F','l F'],O2:['O','l O',2],N2:['N','l N',3],CO2:['C','lr O',2]},P={l:[-1,0],r:[1,0],u:[0,-1],d:[0,1]};let m=m0,st=5;
+ el.innerHTML=`<h3>ارسم لويس خطوة خطوة</h3><div class="chips mm">${Object.keys(M).map(k=>`<button data-v="${k}">${chem(k)}</button>`).join('')}</div><div class="split"><div class="a"></div><div><ol class="o" style="color:#fff"></ol></div></div><div class="chips"><button data-s="0">من البداية</button><button data-s="1">الخطوة التالية</button></div>`;
+ const draw=()=>{const[c,d,ord=1]=M[m],[ds,L]=d.split(' '),n=ds.length,tot=V[c]+n*V[L],pr=tot/2,H=L==='H',rest=pr-n,side=H?0:4-ord,cen=pr-n*ord-n*side,S=92,X=170,Y=ds.includes('u')?160:ds.includes('d')?110:80,h=ds.includes('u')?320:ds.includes('d')?260:160;
+  const dots=(x,y,k)=>{const[a,b]=P[k];return[-7,7].map(t=>`<circle cx="${x+a*27+(b?t:0)}" cy="${y+b*27+(a?t:0)}" r="3.6" fill="#ffb0cc"/>`).join('')};
+  let g='';[...ds].forEach(k=>{const[a,b]=P[k],x=X+a*S,y=Y+b*S,o=st>=5?ord:1;if(st>=4)for(let i=0;i<o;i++){const t=(i-(o-1)/2)*9;g+=`<path d="M${X+a*22+(b?t:0)} ${Y+b*22+(a?t:0)}L${x-a*22+(b?t:0)} ${y-b*22+(a?t:0)}" stroke="#fff" stroke-width="3.5"/>`}
+   g+=`<text x="${x}" y="${y+10}" text-anchor="middle" font-size="29" font-weight="700">${L}</text>`;if(st>=5&&side){const back={l:'r',r:'l',u:'d',d:'u'}[k],fr=['u','d','l','r'].filter(q=>q!==back),pick=side===3?fr:side===2?fr.filter(q=>P[q][0]!==a||P[q][1]!==b).slice(0,2):[k];g+=pick.map(q=>dots(x,y,q)).join('')}});
+  g+=`<text x="${X}" y="${Y+10}" text-anchor="middle" font-size="29" font-weight="700" fill="#fff">${c}</text>`;if(st>=5&&cen)g+=['u','r','d','l'].filter(k=>!ds.includes(k)).slice(0,cen).map(k=>dots(X,Y,k)).join('');
+  el.querySelector('.a').innerHTML=`<svg viewBox="0 0 340 ${h}" role="img" aria-label="تركيب لويس ${m}">${g}</svg>`;
+  const T=[`المركز: <b>${c}</b>${n===1?' (ذرتان فقط، فلا فرق)':H?'، لأن الهيدروجين جانبي دائمًا':'، والباقي حوله'}.`,`إلكترونات التكافؤ: <bdi class="f">${V[c]} + ${n>1?`(${n} × ${V[L]})`:V[L]} = <b>${tot}</b></bdi>.`,`الأزواج: <bdi class="f">${tot} ÷ 2 = <b>${pr}</b></bdi>.`,`الروابط الأحادية: ${n}، ويبقى <bdi class="f">${pr} − ${n} = <b>${rest}</b></bdi>.`,rest===0?(c==='B'?'لا يبقى شيء. حول البورون 6 إلكترونات فقط، وهو استثناء.':'لا يبقى شيء، والمركز اكتمل بـ 8.'):ord>1?`لو بقيت الرابطة أحادية ما يكتمل للكل 8، فنحوّل أزواجًا إلى رابطة ${ord===2?'ثنائية':'ثلاثية'}.`:`نوزع الباقي: ${side?`${side} لكل ${L}`:''}${side&&cen&&c!==L?' و ':''}${cen&&c!==L?`${cen} على ${c}`:''}.`];
+  el.querySelector('ol').innerHTML=T.slice(0,st).map(t=>`<li>${t}</li>`).join('');press(el.querySelector('.mm'),m)};
+ el.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.v){m=b.dataset.v;st=5}else st=b.dataset.s==='0'?1:Math.min(5,st+1);draw()};draw()},
+
+shapes(el){const D=[['BeCl2','sp','خطي','180°',2,0,[[-1,0],[1,0]]],['AlCl3','sp^2','مثلث مستوٍ','120°',3,0,[[0,-1],[-.87,.5],[.87,.5]]],['CH4','sp^3','رباعي الأوجه منتظم','109.5°',4,0,[[0,-1],[-.95,.35],[.95,.35],[.2,.85]]],['PH3','sp^3','مثلثي هرمي','107.3°',3,1,[[-.85,.55],[.85,.55],[.1,.95]]],['H2O','sp^3','منحنٍ','104.5°',2,2,[[-.8,.65],[.8,.65]]],['NbBr5','sp^3d','ثنائي الهرم مثلثي','90° و 120°',5,0,[[0,-1],[0,1],[1,.05],[-.75,-.35],[-.7,.5]]],['SF6','sp^3d^2','ثماني الأوجه منتظم','90°',6,0,[[0,-1],[0,1],[-.95,-.3],[.95,.3],[-.8,.45],[.8,-.45]]]];
+ el.innerHTML=`<h3>الجدول 4-6 مرسومًا</h3><p>الفصوص الزهرية هي الأزواج غير الرابطة على الذرة المركزية.</p><div class="shs">${D.map(d=>{const lp=d[5]===1?[0]:d[5]===2?[-38,38]:[];return`<div><svg viewBox="0 0 120 116" aria-hidden="true">${lp.map(a=>`<ellipse cx="60" cy="33" rx="11" ry="22" fill="#ffb0cc" transform="rotate(${a} 60 60)"/>`).join('')}${d[6].map(([x,y])=>`<path d="M60 60L${60+x*43} ${60+y*43}" stroke="#ffffffb0" stroke-width="4"/>`).join('')}${d[6].map(([x,y])=>`<circle cx="${60+x*43}" cy="${60+y*43}" r="10" fill="#9fd0ff"/>`).join('')}<circle cx="60" cy="60" r="14" fill="#fff"/></svg><b class="f">${chem(d[0])}</b><br>${fmt('$'+d[1]+'$')}<br>${d[2]}<br>${ltr(d[3])}<br>رابطة ${d[4]}، غير رابطة ${d[5]}</div>`}).join('')}</div>`},
+
+en(el){const id='e'+Math.random().toString(36).slice(2,7);el.innerHTML=`<h3>حرّك الفرق وشوف نوع الرابطة</h3><label for="${id}">فرق الكهروسالبية</label><input type="range" id="${id}" min="0" max="3.3" step="0.1" value="0.9"><div class="out" aria-live="polite"></div>`;
+ const i=el.querySelector('input'),draw=()=>{const v=+i.value,t=v===0?['تساهمية غير قطبية (نقية)','الإلكترونات موزعة بالتساوي، مثل {N2}.']:v<.4?['تساهمية غالبًا','الفرق صغير جدًّا.']:v<1.7?['تساهمية قطبية','الإلكترونات أقرب إلى الذرة الأعلى كهروسالبية.']:v===1.7?['الحد الفاصل','50% أيونية و 50% تساهمية.']:['أيونية غالبًا','الإلكترون ينتقل من ذرة إلى أخرى.'];el.querySelector('.out').innerHTML=`<span class="huge">${v.toFixed(1)}</span><br><b>${t[0]}</b><br>${fmt(t[1])}`};i.oninput=draw;draw()},
+
+mole(el){el.innerHTML=`<h3>خريطة الحل</h3><svg viewBox="0 0 330 200" style="max-width:520px;margin:12px auto 0" role="img" aria-label="من جرام المعلوم إلى مول المعلوم إلى مول المجهول إلى جرام المجهول">${[[232,8,'جرام المعلوم'],[232,142,'مول المعلوم'],[8,142,'مول المجهول'],[8,8,'جرام المجهول']].map((b,i)=>`<rect x="${b[0]}" y="${b[1]}" width="90" height="50" rx="5" fill="${i%3?'#ffb0cc':'#fff'}"/><text x="${b[0]+45}" y="${b[1]+30}" text-anchor="middle" font-size="13.5" font-weight="700" style="fill:#0b1a2e">${b[2]}</text>`).join('')}<g stroke="#fff" stroke-width="3" fill="none"><path d="M277 62V134M271 126l6 8 6-8M228 167H104M112 161l-8 6 8 6M53 138V66M47 74l6-8 6 8"/><path d="M228 33H104" stroke-dasharray="5 6" opacity=".6"/></g><g font-size="13"><text x="268" y="96" text-anchor="start" direction="rtl">÷ الكتلة</text><text x="268" y="113" text-anchor="start" direction="rtl">المولية</text><text x="166" y="157" text-anchor="middle">× النسبة المولية</text><text x="110" y="96" text-anchor="start" direction="rtl">× الكتلة</text><text x="110" y="113" text-anchor="start" direction="rtl">المولية</text><text x="166" y="25" text-anchor="middle">لا طريق مباشر</text></g></svg>`},
+
+limit(el){el.innerHTML=`<h3>كم طقم أدوات تقدر تركّب؟</h3><p>الطقم = مطرقة + كماشة + مفكّان (مثال الكتاب ص 187).</p><div class="fields" style="grid-template-columns:repeat(3,minmax(0,1fr))">${[['مطارق',4],['كماشات',5],['مفكات',10]].map((x,i)=>`<label>${x[0]}<input type="number" inputmode="numeric" min="0" max="99" value="${x[1]}" id="lim${i}"></label>`).join('')}</div><div class="out" aria-live="polite"></div>`;
+ const draw=()=>{const v=[...el.querySelectorAll('input')].map(i=>Math.max(0,Math.floor(+i.value||0))),n=['المطارق','الكماشات','المفكات'],r=[1,1,2],k=v.map((x,i)=>Math.floor(x/r[i])),m=Math.min(...k);const lim=n.filter((_,i)=>k[i]===m).join(' و '),ex=n.map((x,i)=>[x,v[i]-m*r[i]]).filter(x=>x[1]>0);
+  el.querySelector('.out').innerHTML=`<span class="huge">${m}</span> أطقم<br><b>المحدِّد: ${lim}</b><br>${ex.length?'الفائض: '+ex.map(x=>`${x[0]} ${x[1]}`).join('، '):'لا يوجد فائض.'}`};el.oninput=draw;draw()},
+
+disp(el){const mol=(x,s)=>`<ellipse cx="${x}" cy="60" rx="52" ry="30" fill="#ffffff30" stroke="#fff"/><circle cx="${x-s*26}" cy="60" r="16" fill="#ffb0cc"/><text x="${x-s*26}" y="65" text-anchor="middle" font-size="15" font-weight="700" style="fill:#3b0a20">δ−</text><text x="${x+s*28}" y="65" text-anchor="middle" font-size="15" font-weight="700">δ+</text>`;el.innerHTML=`<svg viewBox="0 0 320 120" style="max-width:460px;margin:auto" role="img" aria-label="ثنائيتا قطب مؤقتتان تتجاذبان">${mol(70,1)}${mol(250,1)}<path d="M124 60H196" stroke="#fff" stroke-width="3" stroke-dasharray="3 8"/><text x="160" y="46" text-anchor="middle" font-size="14">تجاذب</text></svg><p>الإلكترونات تتجمع لحظة في جهة، فيصير للجزيء طرف سالب وطرف موجب مؤقتًا، وينجذب للجزيء المجاور.</p>`},
+
+boil(el){const id='b'+Math.random().toString(36).slice(2,7);el.innerHTML=`<h3>متى يغلي الماء؟</h3><label for="${id}">درجة حرارة الماء عند سطح البحر</label><input type="range" id="${id}" min="20" max="100" step="5" value="70"><div class="split"><div class="a"></div><div class="out" aria-live="polite"></div></div>`;
+ const i=el.querySelector('input'),draw=()=>{const c=+i.value,p=101.325*Math.pow(10,8.07131-1730.63/(233.426+c))/760.0,b=c===100,h=Math.max(6,64*Math.min(1,p/101.3));
+  el.querySelector('.a').innerHTML=`<svg viewBox="0 0 240 190" role="img" aria-label="كأس ماء والضغطان فوقه"><rect x="50" y="85" width="140" height="90" fill="#9fd0ff" opacity=".75"/><path d="M48 55V177H192V55" fill="none" stroke="#fff" stroke-width="4"/>${b?[70,95,120,145,170].map((x,k)=>`<circle cx="${x}" cy="${105+k*29%60}" r="${5+k%3*2}" fill="#fff"/>`).join(''):''}${[75,105].map(x=>`<path d="M${x} 82V${82-h}" stroke="#fff" stroke-width="5"/><path d="M${x-7} ${84-h}L${x} ${74-h}L${x+7} ${84-h}Z" fill="#fff"/>`).join('')}${[140,170].map(x=>`<path d="M${x} 8V70" stroke="#ffb0cc" stroke-width="5"/><path d="M${x-7} 68L${x} 80L${x+7} 68Z" fill="#ffb0cc"/>`).join('')}</svg>`;
+  el.querySelector('.out').innerHTML=`<span class="huge"><bdi class="f">${c}°C</bdi></span><p>ضغط البخار (الأبيض): حوالي <bdi class="f">${b?101.3:Math.round(p)} kPa</bdi></p><p>الضغط الجوي (الزهري): <bdi class="f">101.3 kPa</bdi></p><b>${b?'تساويا، فالماء يغلي وتتكون الفقاعات.':'ضغط البخار أقل، فيحدث تبخر سطحي فقط.'}</b>`};i.oninput=draw;draw()},
+
+gas(el,k='charles'){const id='g'+Math.random().toString(36).slice(2,7),ch=k==='charles',v0=ch?2.32:1.5,t0=ch?313:150,u=ch?'L':'atm',q=ch?'V':'P';el.innerHTML=`<h3>${ch?'سخّن البالون':'سخّن الأسطوانة المغلقة'}</h3><label for="${id}">درجة الحرارة</label><input type="range" id="${id}" min="100" max="600" step="${ch?1:50}" value="${ch?348:300}"><div class="split"><div class="a"></div><div class="out" aria-live="polite"></div></div>`;
+ const i=el.querySelector('input'),draw=()=>{const t=+i.value,v=v0*t/t0,r=62*Math.cbrt(v/4.45);
+  el.querySelector('.a').innerHTML=ch?`<svg viewBox="0 0 220 190" role="img" aria-label="بالون يتغير حجمه"><path d="M110 ${88+r}Q95 160 112 188" stroke="#fff" fill="none" stroke-width="2"/><ellipse cx="110" cy="88" rx="${r}" ry="${r*1.12}" fill="#ffb0cc"/><ellipse cx="${110-r*.35}" cy="${88-r*.45}" rx="${r*.14}" ry="${r*.26}" fill="#fff" opacity=".7"/></svg>`:`<svg viewBox="0 0 220 190" role="img" aria-label="أسطوانة ومقياس ضغط"><rect x="25" y="45" width="80" height="125" rx="6" fill="#ffffff28" stroke="#fff" stroke-width="3"/><rect x="20" y="34" width="90" height="14" rx="4" fill="#fff"/>${Array.from({length:9},(_,n)=>{const x=42+n%3*23,y=68+Math.floor(n/3)*34,a=n*2.4,l=t/28;return`<path d="M${x} ${y}l${-l*Math.cos(a)} ${-l*Math.sin(a)}" stroke="#ffb0cc" stroke-width="2" opacity=".7"/><circle cx="${x}" cy="${y}" r="4.5" fill="#ffb0cc"/>`}).join('')}<circle cx="165" cy="80" r="40" fill="#fff"/><path d="M165 80L${165+30*Math.cos(Math.PI*(1.25*v/6.2+.87))} ${80+30*Math.sin(Math.PI*(1.25*v/6.2+.87))}" stroke="#c4185c" stroke-width="4"/><circle cx="165" cy="80" r="4" fill="#0b1a2e"/><text x="165" y="142" text-anchor="middle" font-size="15">مقياس الضغط</text></svg>`;
+  el.querySelector('.out').innerHTML=`<span class="huge"><bdi class="f">${v.toFixed(2)} ${u}</bdi></span><p>عند <bdi class="f">${t} K</bdi> (<bdi class="f">${String(t-273).replace('-','−')}°C</bdi>)</p><p><bdi class="f">${q} ÷ T = ${(v/t).toFixed(5)}</bdi> وتبقى ثابتة</p><b>${ch?'الضغط ثابت، والحجم يتبع الحرارة.':'الحجم ثابت، والضغط يتبع الحرارة.'}</b>`};i.oninput=draw;draw()},
+
+ideal(el){let k='n';el.innerHTML=`<h3>حلّال الغاز المثالي</h3><p>اختر المجهول واكتب الباقي (الضغط بـ atm).</p><div class="chips">${[['P','الضغط'],['V','الحجم'],['n','المولات'],['T','الحرارة']].map(x=>`<button data-v="${x[0]}">${x[1]} ${x[0]}</button>`).join('')}</div><div class="fields">${[['P','الضغط atm',1.5],['V','الحجم L',3],['n','المولات mol',.18],['T','الحرارة K',300]].map(x=>`<label data-k="${x[0]}">${x[1]}<input type="number" inputmode="decimal" step="any" id="id${x[0]}" value="${x[2]}"></label>`).join('')}</div><div class="out" aria-live="polite"></div>`;
+ const R=.0821,W={P:['[n R T|V]',(v)=>v.n*R*v.T/v.V,'atm',v=>`[${v.n} × 0.0821 × ${v.T}|${v.V}]`],V:['[n R T|P]',v=>v.n*R*v.T/v.P,'L',v=>`[${v.n} × 0.0821 × ${v.T}|${v.P}]`],n:['[P V|R T]',v=>v.P*v.V/R/v.T,'mol',v=>`[${v.P} × ${v.V}|0.0821 × ${v.T}]`],T:['[P V|n R]',v=>v.P*v.V/v.n/R,'K',v=>`[${v.P} × ${v.V}|${v.n} × 0.0821]`]};
+ const draw=()=>{const v={};for(const l of el.querySelectorAll('label')){l.hidden=l.dataset.k===k;v[l.dataset.k]=+l.querySelector('input').value}press(el.querySelector('.chips'),k);const w=W[k],a=w[1](v),bad=Object.keys(v).some(x=>x!==k&&!(v[x]>0));
+  el.querySelector('.out').innerHTML=bad?'اكتب أرقامًا أكبر من صفر.':fmt(`$${k} = ${w[0]} = ${w[3](v)}$`)+`<br><span class="huge"><bdi class="f">${+a.toPrecision(3)} ${w[2]}</bdi></span>`};
+ el.onclick=e=>{const b=e.target.closest('button');if(b){k=b.dataset.v;draw()}};el.oninput=draw;draw()}
+};
+</script>
+<script>
+{
+const app=document.getElementById('app'),$=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const get=(k,d)=>{try{return JSON.parse(localStorage.getItem('chem-'+k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem('chem-'+k,JSON.stringify(v))}catch{}};
+let done=get('done',{}),es=get('essay',{}),wrong=get('wrong',{}),best=get('best',null),ex=get('exam',null);
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const mount=r=>{for(const e of $$('[data-tool]',r)){if(e.dataset.on)continue;e.dataset.on=1;TOOL[e.dataset.tool](e,e.dataset.arg||undefined)}};
+const tool=(g,v)=>`<div class="tool" data-tool="${g}" ${v?`data-arg="${v}"`:''}></div>`;
+const latin=s=>/[A-Za-z]/.test(s);
+const lawB=b=>`<div class="law"><h3>${b.t}</h3><div class="eq"><span class="m ${b.r||!latin(b.m)?'r':''}">${math(b.m)}</span></div>${b.s.map(x=>`<p>${fmt(x)}</p>`).join('')}</div>`;
+const ol=a=>`<ol class="o">${a.map(x=>`<li>${fmt(x)}</li>`).join('')}</ol>`;
+const B=b=>typeof b==='string'?`<p>${fmt(b)}</p>`:b.k==='d'?`<dl><dt>${b.t}</dt><dd>${fmt(b.d)}</dd></dl>`:b.k==='l'?lawB(b):b.k==='u'?`<ul class="u">${b.a.map(x=>`<li>${fmt(x)}</li>`).join('')}</ul>`:b.k==='o'?ol(b.a):b.k==='t'?`<div class="tb"><table><thead><tr>${b.h.map(x=>`<th>${fmt(x)}</th>`).join('')}</tr></thead><tbody>${b.r.map(r=>`<tr>${r.map(x=>`<td>${fmt(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`:b.k==='x'?`<div class="ex"><h3>${b.t}</h3><p>${fmt(b.q)}</p>${ol(b.s)}<div class="ans"><b>الجواب:</b> ${fmt(b.a)}</div></div>`:b.k==='n'?`<div class="note"><b>عشان تثبت:</b> ${fmt(b.t)}</div>`:b.k==='w'?`<div class="warn"><b>انتبه:</b> ${fmt(b.t)}</div>`:tool(b.g,b.v);
+const bindShow=()=>{for(const b of $$('[data-show]'))b.onclick=()=>{const s=document.getElementById(b.dataset.show),h=s.hidden=!s.hidden;b.textContent=h?'أظهر الحل':'أخفِ الحل';b.setAttribute('aria-expanded',!h);if(!h)mount(s)}};
+const sol=(id,st,an,g)=>`<div class="act"><button class="btn alt" type="button" data-show="${id}" aria-expanded="false" aria-controls="${id}">أظهر الحل</button></div><div class="sol" id="${id}" hidden>${ol(st)}${an?`<div class="ans"><b>الجواب:</b> ${fmt(an)}</div>`:''}${g?tool(g.g,g.v):''}</div>`;
+
+function home(){const n=CH.filter(c=>done[c.id]).length,e=Object.values(es).filter(x=>x.ok).length;
+ app.innerHTML=`<section class="hero"><div class="wrap"><div><h1>الكيمياء، صفحة صفحة حسب تحديدك</h1><p>سبعة فصول قصيرة، وكل الأسئلة المقالية محلولة، و«ذاكر معي» يعطيك معلومة ثم سؤالها. هذه ذرة المغنيسيوم، وهي أهم سؤال مقالي عندك.</p><div class="act"><a class="btn" href="#easy">ذاكر معي</a><a class="btn alt" href="#essay">المقالي</a><a class="btn alt" href="#exam">اختبر نفسك</a></div></div>${tool('atom','12')}</div></section>
+<section class="wrap sec"><h2>الفصول</h2><p>أنهيت ${n} من 7 فصول، وأتقنت ${e} من ${ES.length} سؤالًا مقاليًّا${best!=null?`، وأعلى درجة لك في الاختبار الكامل ${best}%`:''}.</p><div class="tiles">${CH.map(c=>`<a class="tile" href="#${c.id}"><span><bdi>${c.n}</bdi><bdi>${done[c.id]?'✓ أنهيته':''}</bdi></span><span class="big" style="display:block">${c.sy}</span><b>${c.t}</b><small>ص ${c.pg}</small></a>`).join('')}<a class="tile x" href="#names"><span>تدريب</span><span class="big" style="display:block">Aa</span><b>الأسماء والصيغ</b><small>${NM.length} مركبًا</small></a></div></section>
+<section class="wrap" style="margin-top:36px"><a class="cupb" href="#cup"><span>${CUPS}</span><span><b>كأس الكيمياء</b>سدّد على الجواب الصحيح، واهزم الحارس، وارفع الكأس قبل الاختبار.</span></a></section>
+<section class="wrap sec"><h2>خطة إلى يوم الأحد</h2><div class="days"><div><h3>الخميس</h3><p>«ذاكر معي» للفصول 1 و 2 و 3، ثم أسئلة Mg و Na ونصف القطر.</p></div><div><h3>الجمعة</h3><p>الفصل 4 على مهل لأنه الأكبر، ثم تدريب الأسماء ورسم لويس.</p></div><div><h3>السبت</h3><p>الفصول 5 و 6 و 7، ثم نهائي الكأس، ثم الاختبار الكامل.</p></div></div></section>
+<section class="wrap sec" style="padding-bottom:40px"><h2>ملاحظات على التحديد</h2><ul class="u"><li>نسبة المردود المئوية مذكورة في ورقتك بدون رقم صفحة، وهي في الكتاب ص 194 و 195، فأضفتها.</li><li>التوزيع الإلكتروني شرحه موسع في ص 32 و 34، فأخذت منهما ما يحتاجه سؤال Mg و Na.</li><li>مثال 7-2 لقانون شارل يبدأ ص 266 ويكتمل حله ص 267.</li></ul></section>`}
+
+function chapter(id){const c=CH.find(x=>x.id===id);
+ app.innerHTML=`<section class="chh"><div class="wrap"><div class="big">${c.n}</div><div><h1>${c.t}</h1><p>${c.idea}</p><small>صفحات الكتاب: ${c.pg}</small></div></div></section>
+<div class="wrap"><ol class="toc">${c.ls.map((l,i)=>`<li><a href="#${id}" data-to="l${i}">${l.h} ${l.hot?'<span class="hot">مهم</span>':''}</a></li>`).join('')}</ol>
+${c.ls.map((l,i)=>`<section class="les" id="l${i}"><h2><small>ص ${l.p}${l.hot?' <span class="hot">مهم للاختبار</span>':''}</small>${l.h}</h2>${l.b.map(B).join('')}</section>`).join('')}
+<section class="sec"><h2>أسئلة الكتاب محلولة</h2><p>حاول أول، بعدين أظهر الحل.</p>${c.pb.map((p,i)=>`<article class="card"><small>ص ${p[0]}</small><p>${fmt(p[1])}</p>${sol('p'+i,p[2],p[3],p[4])}</article>`).join('')}</section>
+<div class="act" style="padding-block:20px 44px"><button class="btn pk" type="button" id="qz">اختبر نفسك في الفصل</button><button class="btn alt" type="button" id="dn"></button>${c.n<7?`<a class="btn" href="#c${c.n+1}">الفصل التالي</a>`:'<a class="btn" href="#exam">الاختبار الكامل</a>'}</div></div>`;
+ for(const a of $$('[data-to]'))a.onclick=e=>{e.preventDefault();document.getElementById(a.dataset.to).scrollIntoView()};
+ const d=$('#dn'),lab=()=>d.textContent=done[id]?'✓ أنهيته (إلغاء)':'علّمه كمنتهي';lab();d.onclick=()=>{done[id]?delete done[id]:done[id]=1;put('done',done);lab()};
+ $('#qz').onclick=()=>{begin(pool().filter(q=>q.c===c.n),'now',0);location.hash='exam'};bindShow()}
+
+function essay(){const cnt=()=>Object.values(es).filter(x=>x.ok).length;
+ app.innerHTML=`<div class="wrap sec"><h1>الأسئلة المقالية</h1><p>كل بند في ورقة التحديد له سؤال هنا وبنفس الأهمية. حلّه بنفسك، ثم أظهر الحل وصحح لنفسك.</p><p id="ec"></p><div class="bar"><i id="eb"></i></div>
+${ES.map((q,i)=>`<article class="card"><small>${q[1]==='مهم جدًّا'?'<span class="hot">مهم جدًّا</span>':'ص '+q[1]}</small><h3>${i+1}. ${q[0]}</h3><p>${fmt(q[2])}</p><textarea id="t${i}" aria-label="حلك للسؤال ${i+1}" placeholder="اكتب حلك هنا، أو حلّه على ورقة"></textarea>${sol('e'+i,q[3],q[4],q[5])}<div class="act" style="margin-top:10px"><button class="btn" type="button" data-ok="${i}"></button></div></article>`).join('')}<div style="height:36px"></div></div>`;
+ const upd=()=>{$('#ec').textContent=`أتقنت ${cnt()} من ${ES.length}`;$('#eb').style.width=cnt()/ES.length*100+'%';for(const b of $$('[data-ok]')){const o=es[b.dataset.ok]?.ok;b.textContent=o?'✓ أتقنته':'أتقنته';b.className='btn'+(o?'':' alt');b.setAttribute('aria-pressed',!!o)}};
+ ES.forEach((_,i)=>{const t=$('#t'+i);t.value=es[i]?.t||'';t.oninput=()=>{es[i]={...es[i],t:t.value};put('essay',es)}});for(const b of $$('[data-ok]'))b.onclick=()=>{const i=b.dataset.ok;es[i]={...es[i],ok:!es[i]?.ok};put('essay',es);upd()};upd();bindShow()}
+
+/* ذاكر معي: معلومة قصيرة ثم سؤالها، والخطأ يرجع في آخر الدور */
+let ez=get('easy',{});
+const bitesOf=n=>BT.map((b,i)=>({i,c:b[0],k:b[1],v:b[2],h:b[3],q:MCQ.find(m=>m[0]===b[0]&&m[1].startsWith(b[4]))})).filter(b=>b.c===n);
+const zub=n=>`<div class="zb">${bitesOf(n).map(b=>`<div><p>${fmt(b.k)}</p><p><b>${fmt(b.v)}</b><small>${fmt(b.h)}</small></p></div>`).join('')}</div>`;
+function easy(){const row=c=>{const a=bitesOf(c.n),d=a.filter(b=>ez[b.i]).length;return`<button type="button" class="ezr" data-c="${c.n}"><b>${c.n}. ${c.t}</b><span>${d===a.length?'✓ ثبّتها كلها':`${d} من ${a.length}`}</span><span class="bar"><i style="width:${d/a.length*100}%"></i></span></button>`};
+ app.innerHTML=`<div class="wrap sec"><h1>ذاكر معي</h1><p>معلومة وحدة قصيرة، ثم سؤال عليها على طول. إذا غلطت ترجع لك المعلومة لين تثبت. كل فصل ياخذ دقائق.</p><div style="margin-top:16px">${CH.map(row).join('')}</div></div>
+<div class="wrap sec" style="padding-bottom:44px"><h2>الزبدة: إذا شفت كذا، فالجواب كذا</h2><p>أهم ما في الصفحات المحددة في ${BT.length} سطرًا. اقرأها قبل ما تدخل الاختبار.</p>${CH.map(c=>`<h3 style="margin-top:24px;color:var(--pink)">${c.n}. ${c.t}</h3>${zub(c.n)}`).join('')}</div>`;
+ for(const b of $$('[data-c]'))b.onclick=()=>walk(+b.dataset.c)}
+function walk(n){const all=bitesOf(n),c=CH[n-1];let q=all.filter(b=>!ez[b.i]),tot;if(!q.length)q=all.slice();tot=q.length;let ok=0;
+ const top=()=>`<p><button type="button" class="lk" id="bk">رجوع للفصول</button> ${c.t}</p><div class="bar" style="margin-top:4px"><i style="width:${ok/tot*100}%"></i></div>`,
+ page=h=>{app.innerHTML=`<div class="wrap sec" style="padding:20px max(16px,4vw) 44px;max-width:720px">${h}</div>`;const k=$('#bk');if(k)k.onclick=()=>{easy();scrollTo(0,0)};scrollTo(0,0)},
+ learn=()=>{if(!q.length)return end();const b=q[0];page(`${top()}<div class="bite"><p>إذا شفت</p><h2>${fmt(b.k)}</h2><p>فالجواب</p><div class="bv">${fmt(b.v)}</div><p class="bh">${fmt(b.h)}</p></div><div class="act"><button class="btn pk" type="button" id="go">فهمت، اسألني</button></div>`);$('#go').onclick=()=>ask(b)},
+ ask=b=>{const o=mix([0,1,2,3]);page(`${top()}<p class="qt" style="color:var(--ink)">${fmt(b.q[1])}</p><div class="opts">${o.map(x=>`<button type="button" data-o="${x}">${fmt(b.q[2][x])}</button>`).join('')}</div><div id="r" aria-live="polite"></div>`);
+  for(const e of $$('[data-o]'))e.onclick=()=>{const y=+e.dataset.o===0;for(const x of $$('[data-o]')){x.disabled=true;if(x.dataset.o==='0')x.className='yes'}if(!y)e.className='no';q.shift();if(y){ok++;ez[b.i]=1}else{delete ez[b.i];q.push(b)}put('easy',ez);
+   $('#r').innerHTML=`<div class="fb ${y?'yes':'no'}"><b>${y?'صح عليك.':'بسيطة، بترجع لك بعد شوي.'}</b> ${fmt(b.q[3])}</div><div class="act"><button class="btn" type="button" id="nx">${q.length?'المعلومة التالية':'خلصت الفصل'}</button></div>`;$('#nx').onclick=learn;$('#nx').scrollIntoView({block:'nearest'})}},
+ end=()=>{page(`<h1>ثبّت الفصل ${n}، ما شاء الله</h1><p style="margin-top:8px">هذي زبدته، اقرأها مرة أخيرة.</p>${zub(n)}<div class="act">${n<7?`<button class="btn pk" type="button" id="nc">الفصل ${n+1}: ${CH[n].t}</button>`:'<a class="btn pk" href="#exam">الاختبار الكامل</a>'}<button class="btn alt" type="button" id="rp">أعد الفصل</button><button class="btn alt" type="button" id="bk">كل الفصول</button></div>`);if($('#nc'))$('#nc').onclick=()=>walk(n+1);$('#rp').onclick=()=>{for(const b of all)delete ez[b.i];put('easy',ez);walk(n)}};
+ learn()}
+
+/* كأس الكيمياء: زوايا المرمى هي الخيارات، والفوز بـ 4 من 5 (والنهائي 8 من 10) */
+let cp=get('cup',{}),snd=get('snd',1),seen=get('seen',{}),AC;
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function noise(goal){if(!snd)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();const d=goal?1.6:.5,b=AC.createBuffer(1,AC.sampleRate*d,AC.sampleRate),a=b.getChannelData(0);for(let i=0;i<a.length;i++)a[i]=(Math.random()*2-1)*Math.sin(Math.PI*Math.min(1,i/a.length*1.4)**.6);const n=AC.createBufferSource(),f=AC.createBiquadFilter(),g=AC.createGain();n.buffer=b;f.type='bandpass';f.frequency.value=goal?1100:260;f.Q.value=.7;g.gain.value=goal?.35:.5;n.connect(f).connect(g).connect(AC.destination);n.start()}catch{}}
+const BALL='<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="28" fill="#fff" stroke="#0b1a2e" stroke-width="2"/><path d="M30 18l11 8-4 13H23l-4-13zM30 18V3M41 26l15-5M37 39l9 13M23 39l-9 13M19 26L4 21" fill="#0b1a2e" stroke="#0b1a2e" stroke-width="2.5"/></svg>',
+KEEP='<svg viewBox="0 0 90 100"><path d="M34 62L28 94M56 62L62 94" stroke="#0b1a2e" stroke-width="11" stroke-linecap="round"/><path d="M30 36L9 14M60 36L81 14" stroke="#ffb0cc" stroke-width="11" stroke-linecap="round"/><rect x="28" y="30" width="34" height="37" rx="9" fill="#ffb0cc"/><circle cx="8" cy="12" r="8" fill="#fff"/><circle cx="82" cy="12" r="8" fill="#fff"/><circle cx="45" cy="17" r="12" fill="#c98d64"/><path d="M33 15a12 12 0 0124 0q-12-6-24 0z" fill="#1d120c"/><text x="45" y="56" text-anchor="middle" font-size="18" font-weight="700" fill="#3b0a20">1</text></svg>',
+CUPS='<svg viewBox="0 0 200 210" role="img" aria-label="كأس البطولة"><path d="M52 40H20q0 52 46 58M148 40h32q0 52-46 58" fill="none" stroke="#ffb0cc" stroke-width="12"/><path d="M48 22H152Q152 118 100 126 48 118 48 22Z" fill="#ffb0cc"/><path d="M112 22H152Q152 118 100 126 126 90 112 22Z" fill="#f58ab0"/><path d="M92 124h16v34H92z" fill="#f58ab0"/><rect x="62" y="156" width="76" height="16" rx="3" fill="#ffb0cc"/><rect x="50" y="172" width="100" height="26" rx="4" fill="#fff"/><text x="100" y="80" text-anchor="middle" font-size="34" font-weight="700" fill="#3b0a20">Cu</text></svg>';
+function cup(){const w=CH.filter(c=>(cp[c.n]||0)>=4).length,fin=(cp[8]||0)>=8;
+ app.innerHTML=`<section class="hero"><div class="wrap"><div><h1>كأس الكيمياء</h1><p>السؤال فوق، وزوايا المرمى هي الخيارات. سدّد على الجواب الصحيح. تفوز بالمباراة إذا سجلت 4 من 5، وبالنهائي إذا سجلت 8 من 10.</p><div class="act"><button class="btn" type="button" data-r="${(CH.find(c=>(cp[c.n]||0)<4)||{n:8}).n}">${w||fin?'كمّل البطولة':'صافرة البداية'}</button></div></div><div style="max-width:230px;margin:auto;width:60%">${CUPS}</div></div></section>
+<div class="wrap sec" style="padding-bottom:44px"><h2>مشوارك إلى الكأس</h2><p>${fin?'أنت البطل. تقدر تعيد أي مباراة.':`فزت في ${w} من 7 مباريات.`}</p><div style="margin-top:12px">${CH.map(c=>[c.n,`المباراة ${c.n}: ${c.t}`,5,4]).concat([[8,'النهائي: كل الفصول',10,8]]).map(r=>{const g=cp[r[0]];return`<button type="button" class="ezr" data-r="${r[0]}"><b>${r[1]}</b><span>${g==null?'لم تُلعب':g>=r[3]?`✓ فوز ${g}/${r[2]}`:`${g}/${r[2]}، أعدها`}</span></button>`}).join('')}</div></div>`;
+ for(const b of $$('[data-r]'))b.onclick=()=>match(+b.dataset.r)}
+function match(r){const T=r===8?10:5,need=r===8?8:4,P=MCQ.map((q,i)=>({q,i})).filter(x=>Math.max(...x.q[2].map(o=>o.length))<46),pick=a=>mix(a).sort((a,b)=>(seen['m'+a.i]||0)-(wrong['m'+a.i]?1:0)-(seen['m'+b.i]||0)+(wrong['m'+b.i]?1:0));
+ const Q=r===8?mix([...CH.map(c=>pick(P.filter(x=>x.q[0]===c.n))[0]),...mix(CH).slice(0,3).map(c=>pick(P.filter(x=>x.q[0]===c.n))[1])]):pick(P.filter(x=>x.q[0]===r)).slice(0,5);const res=[];
+ const kick=()=>{const k=res.length,{q,i}=Q[k],o=mix([0,1,2,3]);let live=1;
+  app.innerHTML=`<div class="wrap gm"><div class="gt"><button type="button" class="lk" id="bk">خروج</button><div class="pens" role="img" aria-label="سجلت ${res.filter(x=>x).length} من ${k} ركلات">${Array.from({length:T},(_,x)=>`<i class="${x<k?(res[x]?'in':'ms'):x===k?'now':''}"></i>`).join('')}</div><button type="button" class="lk" id="sn"></button></div>
+<p class="qt" style="color:var(--ink)">${fmt(q[1])}</p>
+<div class="pit" id="pit"><svg class="bg" viewBox="0 0 400 420" preserveAspectRatio="none" aria-hidden="true"><rect width="400" height="420" fill="#0a2a5e"/><g fill="#174a92">${Array.from({length:96},(_,x)=>`<circle cx="${x%24*17.4+(Math.floor(x/24)%2?8:0)}" cy="${12+Math.floor(x/24)*16}" r="7"/>`).join('')}</g><rect y="250" width="400" height="170" fill="#2f8f46"/><path d="M0 285H400V325H0zM0 370H400V420H0z" fill="#277d3b"/><path d="M40 420L78 284H322L360 420" fill="none" stroke="#ffffffb0" stroke-width="3"/></svg>
+<div class="goal"><div class="tg">${o.map(x=>`<button type="button" data-o="${x}">${fmt(q[2][x])}</button>`).join('')}</div></div><div class="kp">${KEEP}</div><div class="bl">${BALL}</div><div class="shout" aria-hidden="true"></div></div><div id="r" aria-live="polite"><p class="hint">اضغط الزاوية اللي فيها الجواب</p></div></div>`;
+  const sn=$('#sn'),lab=()=>sn.textContent=snd?'الصوت: مفتوح':'الصوت: مغلق';lab();sn.onclick=()=>{snd=snd?0:1;put('snd',snd);lab()};$('#bk').onclick=()=>{cup();scrollTo(0,0)};scrollTo(0,0);
+  for(const b of $$('.tg button'))b.onclick=async()=>{if(!live)return;live=0;const y=b.dataset.o==='0',pit=$('#pit').getBoundingClientRect(),c=e=>{const t=e.getBoundingClientRect();return[t.left+t.width/2,t.top+t.height/2]},bl=$('.bl'),kp=$('.kp'),[tx,ty]=c(b),[bx,by]=c(bl),[kx,ky]=c(kp),B=$$('.tg button'),far=y?B[3-B.indexOf(b)]:b,[fx,fy]=c(far),t=calm?1:480;
+   res.push(y);seen['m'+i]=(seen['m'+i]||0)+1;put('seen',seen);y?delete wrong['m'+i]:wrong['m'+i]=1;put('wrong',wrong);
+   const E={duration:t,fill:'forwards',easing:'cubic-bezier(.2,.7,.3,1)'},side=Math.sign(fx-kx)||1;
+   const a=bl.animate([{transform:'none'},{transform:`translate(${tx-bx}px,${ty-by}px) scale(.55) rotate(720deg)`}],E);
+   kp.animate([{transform:'none'},{transform:`translate(${(fx-kx)*(y?.8:.86)}px,${(fy-ky)*(y?.8:.9)}px) rotate(${side*62}deg)`}],{...E,delay:calm?0:70});
+   const z=()=>{if(!$('#pit')||!document.contains(b))return;for(const x of B){x.disabled=true;if(x.dataset.o==='0')x.className='yes'}if(!y)b.className='no';noise(y);const s=$('.shout');s.textContent=y?'قوووول!':'صدّها الحارس';s.className='shout on'+(y?'':' s');
+    if(y&&!calm){for(let n=0;n<34;n++){const f=document.createElement('i');f.className='cf';f.style.cssText=`left:${Math.random()*100}%;background:${['#ffb0cc','#fff','#8cc4ff'][n%3]}`;$('#pit').append(f);f.animate([{transform:'translateY(-20px) rotate(0)'},{transform:`translate(${Math.random()*60-30}px,${pit.height+20}px) rotate(${Math.random()*900}deg)`}],{duration:1100+Math.random()*1100,fill:'forwards',easing:'ease-in'})}}
+    if(!y&&!calm)bl.animate([{transform:`translate(${tx-bx}px,${ty-by}px) scale(.55)`},{transform:`translate(${(tx-bx)*1.1}px,${-10}px) scale(.85) rotate(-300deg)`}],{duration:520,fill:'forwards',easing:'ease-in'});
+    $('.pens').children[k].className=y?'in':'ms';
+    $('#r').innerHTML=`<div class="fb ${y?'yes':'no'}"><b>${y?'هدف.':`الجواب: ${fmt(q[2][0])}.`}</b> ${fmt(q[3])} (ص ${q[4]})</div><div class="act"><button class="btn pk" type="button" id="nx">${res.length<T?'الركلة التالية':'صافرة النهاية'}</button></div>`;$('#nx').onclick=()=>res.length<T?kick():over();$('#nx').scrollIntoView({block:'nearest',behavior:calm?'auto':'smooth'})};
+   a.onfinish=z}},
+ over=()=>{const g=res.filter(x=>x).length,w=g>=need;if(cp[r]==null||g>cp[r]){cp[r]=g;put('cup',cp)}const champ=r===8&&w,bad=Q.filter((_,x)=>!res[x]);
+  app.innerHTML=`<section class="hero"><div class="wrap" style="display:block;text-align:center">${champ?`<div style="max-width:220px;margin:auto">${CUPS}</div>`:`<div class="big" style="font-size:clamp(72px,22vw,140px);line-height:1.2;color:var(--pinkf)"><bdi>${g}/${T}</bdi></div>`}<h1>${champ?'بطل كأس الكيمياء':w?'فزت بالمباراة':'قريبة، أعدها وتفوز'}</h1><p style="margin-inline:auto">${champ?`سجلت ${g} من 10 في النهائي. ادخل اختبار الأحد وأنت واثق.`:w?(r<7?'تأهلت للمباراة التالية.':r===7?'خلصت المباريات، باقي النهائي.':''):`تحتاج ${need} أهداف للفوز، وسجلت ${g}.`}</p><div class="act" style="justify-content:center">${w?(r<8?`<button class="btn" type="button" id="nm">${r<7?`المباراة ${r+1}: ${CH[r].t}`:'النهائي'}</button>`:'<a class="btn" href="#exam">الاختبار الكامل</a>'):'<button class="btn" type="button" id="re">أعد المباراة</button>'}<button class="btn alt" type="button" id="bk">البطولة</button></div></div></section>${bad.length?`<div class="wrap sec" style="padding-bottom:44px"><h2>ركلات ضاعت، راجعها</h2>${bad.map(x=>`<article class="card"><p>${fmt(x.q[1])}</p><div class="fb yes"><b>${fmt(x.q[2][0])}</b><br>${fmt(x.q[3])}</div></article>`).join('')}</div>`:''}`;scrollTo(0,0);if(w)noise(1);
+  if($('#nm'))$('#nm').onclick=()=>match(r+1);if($('#re'))$('#re').onclick=()=>match(r);$('#bk').onclick=()=>{cup();scrollTo(0,0)}};kick()}
+
+function names(){const F=['الكل','جزيئي','حمض','أيوني','ملح مائي'];let f='الكل',dir=0,q=[],cur,sh,ok=0,no=0;
+ app.innerHTML=`<div class="wrap sec" style="padding-bottom:44px"><h1>الأسماء والصيغ</h1><p>يعطيك الصيغة وتقول الاسم، أو العكس. اللي ما عرفته يرجع لك.</p><div class="act" id="nf">${F.map(x=>`<button class="btn alt" type="button" data-f="${x}">${x}</button>`).join('')}</div><div class="act"><button class="btn alt" type="button" id="nd"></button></div><button class="flip" type="button" id="fc" aria-live="polite"></button><div class="act"><button class="btn" type="button" id="y">عرفته</button><button class="btn alt" type="button" id="n">ما عرفته</button></div><p id="ns" style="margin-top:12px"></p></div>`;
+ const fill=()=>{q=mix(NM.filter(x=>f==='الكل'||x[2]===f));ok=no=0;next()},next=()=>{if(!q.length){cur=null;$('#fc').innerHTML='خلصت المجموعة<small>اضغط للبدء من جديد</small>';$('#fc').className='flip';stat();return}cur=q[0];sh=0;face()},
+ face=()=>{const a=chem(cur[0]);$('#fc').className='flip'+(sh?' b':'');$('#fc').innerHTML=(sh!==dir?cur[1]:`<bdi class="f">${a}</bdi>`)+`<small>${sh?`${cur[2]}: ${fmt(cur[3])}`:'فكّر، ثم اضغط لتشوف الجواب'}</small>`;stat()},
+ stat=()=>{$('#ns').textContent=`باقي ${q.length}، عرفت ${ok}، وما عرفت ${no}`;for(const b of $$('[data-f]'))b.className='btn'+(b.dataset.f===f?'':' alt');$('#nd').textContent=dir?'الاتجاه: من الاسم إلى الصيغة':'الاتجاه: من الصيغة إلى الاسم'};
+ $('#fc').onclick=()=>{if(!cur)return fill();sh=1-sh;face()};$('#y').onclick=()=>{if(!cur)return;q.shift();ok++;next()};$('#n').onclick=()=>{if(!cur)return;if(!sh){sh=1;face();return}const c=q.shift();q.splice(Math.min(4,q.length),0,c);no++;next()};$('#nd').onclick=()=>{dir=1-dir;if(cur){sh=0;face()}else stat()};$('#nf').onclick=e=>{const b=e.target.closest('button');if(b){f=b.dataset.f;fill()}};fill()}
+
+const MIS=[['التعويض بالسيليزي في قوانين الغازات','نحوّل دائمًا إلى كلفن: نضيف 273'],['{CaCl2} اسمه ثاني كلوريد الكالسيوم','كلوريد الكالسيوم، لأن الأيوني بلا بادئات'],['{HClO3} حمض الهيدروكلوريك','حمض الكلوريك، لأن فيه أكسجين'],['نترات و نيتريت شيء واحد','{NO3^-} نترات (أكثر أكسجين)، و {NO2^-} نيتريت'],['مندليف رتب بالعدد الذري','مندليف بالكتلة الذرية، وموزلي بالعدد الذري'],['نصف القطر يزيد يمينًا','يقل يمينًا ويزيد نزولًا'],['تهجين {PH3} هو $sp^2$ لأن الروابط 3','$sp^3$، لأننا نعد الزوج غير الرابط أيضًا'],['البارومتر للغاز المحصور','المانومتر للمحصور، والبارومتر للجو'],['شارل: الثابت هو الحجم','شارل: الضغط ثابت. جاي لوساك: الحجم ثابت'],['الرابطة الثلاثية 3 سيجما','سيجما واحدة و 2 باي'],['{Ca3PO42} بدون أقواس','{Ca3(PO4)2} بأقواس حول الفوسفات'],['المستوى d يستوعب 5 إلكترونات','5 مستويات فرعية، كل واحد فيه 2، فالمجموع 10']];
+function review(){const L=CH.flatMap(c=>c.ls.flatMap(l=>l.b.filter(b=>b.k==='l').map(b=>({...b,c})))),D=CH.flatMap(c=>c.ls.flatMap(l=>l.b.filter(b=>b.k==='d').map(b=>({...b,p:l.p,c:c.n}))));let i=0,s=0,q=mix(D);
+ app.innerHTML=`<div class="wrap sec"><h1>مراجعة ليلة الاختبار</h1><p>القوانين، ثم الأخطاء اللي تضيّع الدرجات، ثم التعاريف.</p></div><div class="wrap sec" style="padding-top:10px"><h2>كل القوانين</h2><div class="laws">${L.map(lawB).join('')}</div></div>
+<div class="wrap sec"><h2>أخطاء لا تقع فيها</h2>${MIS.map(m=>`<div class="mis"><p>✗ ${fmt(m[0])}</p><p>✓ ${fmt(m[1])}</p></div>`).join('')}</div>
+<div class="wrap sec"><h2>بطاقات التعاريف (${D.length})</h2><button class="flip" type="button" id="df" aria-live="polite"></button><div class="act"><button class="btn" type="button" id="dx">التالي</button><button class="btn alt" type="button" id="db">السابق</button></div></div>
+<div class="wrap sec" style="padding-bottom:44px"><h2>كل التعاريف</h2>${CH.map(c=>`<h3 style="margin-top:22px;color:var(--pink)">${c.t}</h3>${D.filter(d=>d.c===c.n).map(B).join('')}`).join('')}</div>`;
+ const f=()=>{const d=q[i];$('#df').className='flip'+(s?' b':'');$('#df').innerHTML=(s?`<span style="font-size:.8em">${fmt(d.d)}</span>`:d.t)+`<small>${s?'ص '+d.p:`بطاقة ${i+1} من ${q.length}، اضغط للتعريف`}</small>`};$('#df').onclick=()=>{s=1-s;f()};$('#dx').onclick=()=>{i=(i+1)%q.length;s=0;f()};$('#db').onclick=()=>{i=(i-1+q.length)%q.length;s=0;f()};f()}
+
+/* ---------- الاختبار ---------- */
+const pool=()=>[...MCQ.map((q,i)=>({id:'m'+i,c:q[0],t:q[1],o:q[2],r:0,w:q[3],p:q[4]})),...TF.map((q,i)=>({id:'t'+i,c:q[0],t:q[1],o:['صح','خطأ'],r:q[2]?0:1,w:q[3],p:q[4],tf:1}))],BY=Object.fromEntries(pool().map(q=>[q.id,q]));
+if(ex&&!(Array.isArray(ex.ids)&&ex.ids.length&&ex.ids.every(i=>BY[i]&&ex.ord?.[i])))ex=null;
+const keep=()=>put('exam',ex),good=i=>ex.ans[i]===BY[i].r;
+function begin(qs,mode,full){qs=[...mix(qs.filter(q=>!q.tf)),...mix(qs.filter(q=>q.tf))];ex={ids:qs.map(q=>q.id),ord:Object.fromEntries(qs.map(q=>[q.id,q.tf?[0,1]:mix([0,1,2,3])])),ans:{},i:0,mode,full,end:0};keep()}
+const fullSet=()=>{const P=pool(),m=[4,4,5,7,4,4,2],t=[1,1,1,2,2,2,1];return CH.flatMap((c,i)=>[...mix(P.filter(q=>q.c===c.n&&!q.tf)).slice(0,m[i]),...mix(P.filter(q=>q.c===c.n&&q.tf)).slice(0,t[i])])};
+function start(){const w=Object.keys(wrong).filter(i=>BY[i]);app.innerHTML=`<div class="wrap sec" style="padding-bottom:44px"><h1>الاختبار</h1><p>البنك فيه ${MCQ.length+TF.length} سؤالًا، والأسئلة وترتيب الخيارات تتغير كل مرة.</p><form id="f"><fieldset class="pick"><legend>وش تبي تختبر؟</legend>${[['full','اختبار كامل: 30 اختيار و 10 صح وخطأ من كل الفصول'],['all',`البنك كله (${MCQ.length+TF.length} سؤالًا)`],...(w.length?[['wrong',`أخطائي السابقة (${w.length})`]]:[]),...CH.map(c=>[c.id,`الفصل ${c.n}: ${c.t}`])].map((x,i)=>`<label><input type="radio" name="n" id="n-${x[0]}" value="${x[0]}" ${i?'':'checked'}>${x[1]}</label>`).join('')}</fieldset><fieldset class="pick"><legend>متى تشوف التصحيح؟</legend><label><input type="radio" name="m" id="m-now" value="now" checked>بعد كل سؤال، للتعلم</label><label><input type="radio" name="m" id="m-end" value="end">بعد التسليم، مثل الاختبار الحقيقي</label></fieldset><div class="act"><button class="btn pk">ابدأ</button></div></form></div>`;
+ $('#f').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target),n=d.get('n'),P=pool();begin(n==='full'?fullSet():n==='all'?P:n==='wrong'?w.map(i=>BY[i]):P.filter(q=>'c'+q.c===n),d.get('m'),n==='full');exam();scrollTo(0,0)}}
+function exam(){if(!ex)return start();if(ex.end)return result();const id=ex.ids[ex.i],q=BY[id],a=ex.ans[id],sh=ex.mode==='now'&&a!=null,n=ex.ids.length,left=ex.ids.filter(i=>ex.ans[i]==null).length;
+ app.innerHTML=`<div class="wrap sec" style="padding-bottom:44px"><p>السؤال ${ex.i+1} من ${n}، ${CH[q.c-1].t}</p><div class="bar"><i style="width:${(n-left)/n*100}%"></i></div><p class="qt" style="color:var(--ink)">${q.tf?'صح أم خطأ؟ ':''}${fmt(q.t)}</p><div class="opts ${q.tf?'two':''}">${ex.ord[id].map(o=>`<button type="button" data-o="${o}" ${sh?'disabled':''} aria-pressed="${a===o}" class="${sh?(o===q.r?'yes':o===a?'no':''):a===o?'sel':''}">${fmt(q.o[o])}</button>`).join('')}</div>${sh?`<div class="fb ${good(id)?'yes':'no'}" role="status"><b>${good(id)?'صحيح.':'مو هذي.'}</b> ${fmt(q.w)} (ص ${q.p})</div>`:''}
+<div class="act">${ex.i<n-1?'<button class="btn" type="button" id="nx">التالي</button>':'<button class="btn pk" type="button" id="fin">سلّم</button>'}${ex.i?'<button class="btn alt" type="button" id="pv">السابق</button>':''}${ex.i<n-1?'<button class="btn alt" type="button" id="fin">إنهاء الاختبار</button>':''}</div><div id="ask" aria-live="polite"></div></div>`;
+ for(const b of $$('[data-o]'))b.onclick=()=>{const y=scrollY;ex.ans[id]=+b.dataset.o;if(ex.mode==='now')track(id);keep();exam();scrollTo(0,y)};
+ const go=d=>{ex.i+=d;keep();exam();scrollTo(0,0)};if($('#nx'))$('#nx').onclick=()=>go(1);if($('#pv'))$('#pv').onclick=()=>go(-1);
+ $('#fin').onclick=()=>{const c=()=>{ex.end=1;for(const i of ex.ids)if(ex.ans[i]!=null)track(i);if(ex.full){const p=pct();if(best==null||p>best)put('best',best=p)}keep();result();scrollTo(0,0)};if(!left)return c();$('#ask').innerHTML=`<div class="warn" style="margin-top:14px"><b>باقي ${left} سؤالًا بدون إجابة.</b> إذا سلّمت الآن تُحسب خطأ.<div class="act"><button class="btn" type="button" id="yy">سلّم الآن</button><button class="btn alt" type="button" id="nn">كمّل</button></div></div>`;$('#yy').onclick=c;$('#nn').onclick=()=>{ex.i=ex.ids.findIndex(i=>ex.ans[i]==null);go(0)}}}
+const pct=()=>Math.round(ex.ids.filter(good).length/ex.ids.length*100),track=i=>{good(i)?delete wrong[i]:wrong[i]=1;put('wrong',wrong)};
+function result(){const n=ex.ids.length,bad=ex.ids.filter(i=>!good(i));
+ app.innerHTML=`<section class="chh"><div class="wrap"><div class="big" style="font-size:clamp(60px,16vw,120px)">${pct()}%</div><div><h1>${bad.length?'نتيجتك':'كاملة، ما شاء الله'}</h1><p>جاوبت صح على ${n-bad.length} من ${n}</p></div></div></section><div class="wrap sec"><h2>درجتك في كل فصل</h2>${CH.map(c=>{const a=ex.ids.filter(i=>BY[i].c===c.n);return a.length?`<p style="margin-top:12px;color:var(--ink)"><a href="#${c.id}">${c.t}</a>: ${a.filter(good).length} من ${a.length}</p><div class="bar" style="margin-top:4px"><i style="width:${a.filter(good).length/a.length*100}%"></i></div>`:''}).join('')}<div class="act">${bad.length?`<button class="btn pk" type="button" id="ag">أعد الأخطاء (${bad.length})</button>`:''}<button class="btn alt" type="button" id="nw">اختبار جديد</button></div></div>
+${bad.length?`<div class="wrap sec" style="padding-bottom:44px"><h2>أخطاؤك وشرحها</h2>${bad.map(i=>{const q=BY[i],a=ex.ans[i];return`<article class="card"><small>${CH[q.c-1].t}، ص ${q.p}</small><p>${fmt(q.t)}</p><div class="fb no">${a==null?'بدون إجابة':'إجابتك: '+fmt(q.o[a])}</div><div class="fb yes"><b>الصحيح: ${fmt(q.o[q.r])}</b><br>${fmt(q.w)}</div></article>`}).join('')}</div>`:''}`;
+ if(bad.length)$('#ag').onclick=()=>{begin(bad.map(i=>BY[i]),'now',0);exam();scrollTo(0,0)};$('#nw').onclick=()=>{ex=null;keep();start();scrollTo(0,0)}}
+
+function route(){const h=location.hash.slice(1)||'home',P={home,essay,easy,cup,names,review,exam};/^c[1-7]$/.test(h)?chapter(h):(P[h]||home)();const k=/^c\d|names/.test(h)?'home':h;for(const a of $$('nav a'))a.getAttribute('href')==='#'+k?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');mount(app);scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+}
+</script>
+
+</body></html>
