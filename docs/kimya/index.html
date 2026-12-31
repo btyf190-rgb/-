@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>مذاكرة الكيمياء</title>
-<meta name="claude:search" content="Arabic right-to-left chemistry study site for a secondary-school final: seven short chapters with worked problems, an essay section with hidden solutions, a guided mode that teaches one short fact then quizzes it at once and repeats mistakes, a one-line cheat list, an animated motion-graphics explainer with a Saudi Arabic voice-over for every question, a football penalty-shootout quiz game where the goal corners are the answers, small interactive drawings inside the lessons, a formula-naming drill, flashcards and a marked mock exam. Copper-sulfate blue with cobalt pink on white. موقع مذاكرة كيمياء، شرح واختبار نهائي.">
+<meta name="claude:search" content="Arabic right-to-left chemistry study site for a secondary-school final: seven short chapters with worked problems, an essay section with hidden solutions, a guided mode that teaches one short fact then quizzes it at once and repeats mistakes, a one-line cheat list, an animated motion-graphics explainer with a Saudi Arabic voice-over for every question, a football penalty-shootout quiz game where the goal corners are the answers, small interactive drawings inside the lessons, a formula-naming drill, flashcards, a marked mock exam, and a page of study prayers with a dhikr counter. Copper-sulfate blue with cobalt pink on white. موقع مذاكرة كيمياء، شرح واختبار نهائي.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Readex+Pro:wght@500;700&display=swap">
 <style>
 /* الألوان من بلورات الدرس نفسه: أزرق كبريتات النحاس المائية وزهري كلوريد الكوبلت المائي */
@@ -74,6 +74,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--pinkf);direction:ltr
 .vs{position:relative;background:#0a55b5;aspect-ratio:3/2}.vs text{fill:#fff;font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif}.vo{position:absolute;inset:0;padding:16px 18px;display:none;overflow:auto}.vo.on{display:grid;align-items:center}.vq{font-size:21px;font-weight:700;line-height:1.7;text-align:center;animation:pop .5s}.vo .o{font-size:17px;padding-inline-start:26px}.vo .o li::marker{color:#ffb0cc}.nw{animation:pop .4s}.va{text-align:center;font-size:21px;font-weight:700;line-height:1.7;animation:pop .5s cubic-bezier(.2,1.6,.4,1)}.va svg{width:58px;margin:0 auto 8px}.vo .m{white-space:normal}
 .vc{min-height:104px;padding:12px 18px 0;font-size:18px;line-height:1.7;text-align:center}.vc b{color:#ffb0cc}.vr{display:block;width:calc(100% - 32px)!important;margin:auto;accent-color:#ffb0cc}
 .vk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:4px 16px 16px}.vk button{min-height:46px;border:1.5px solid #ffffff80;background:none;color:#fff;border-radius:6px;font-weight:500;font-size:15.5px}.vk [aria-pressed=true]{background:#ffb0cc;color:#3b0a20}
+.ajb{display:block;background:var(--rose);color:var(--ink);text-decoration:none;padding:18px 20px;border-radius:8px}.ajb b{display:block;color:var(--pink);font:700 24px "Readex Pro",Tahoma,sans-serif}.dua{font-size:clamp(22px,5.5vw,30px)!important;line-height:2.1;font-weight:500}
 /* الكأس */
 .cupb{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:center;background:var(--fill);color:#fff;text-decoration:none;border-radius:8px;padding:18px}.cupb b{display:block;font:700 24px "Readex Pro",Tahoma,sans-serif}
 .gm{max-width:720px;padding-block:10px 40px}.gt{display:flex;justify-content:space-between;align-items:center;gap:8px}.gt .lk{padding:0;font-size:15px}.pens{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}.pens i{width:16px;height:16px;border-radius:50%;border:2px solid var(--soft)}.pens .in{background:var(--ok);border-color:var(--ok)}.pens .ms{background:var(--no);border-color:var(--no)}.pens .now{border-color:var(--pink);box-shadow:0 0 0 2px var(--pink)}
@@ -94,7 +95,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--pinkf);direction:ltr
 .mis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 20px;padding:14px 0;border-bottom:1px solid var(--line)}.mis p:first-child{color:var(--no)}.mis p:last-child{color:var(--ok);font-weight:500}@media(max-width:600px){.mis{grid-template-columns:minmax(0,1fr)}}
 </style>
 <main id="app"><section class="hero"><div class="wrap"><h1>جارٍ تجهيز الدروس…</h1></div></section></main>
-<footer><div class="wrap">الشرح مبني على صفحات كتاب الكيمياء المحددة بأرقامها المطبوعة. تقدمك محفوظ على هذا الجهاز فقط.</div></footer>
+<footer><div class="wrap"><p style="font-size:18px;font-weight:500">سبحان الله وبحمده، سبحان الله العظيم. <a href="#ajr" style="color:#ffb0cc">قسم الأجر والأدعية</a></p>الشرح مبني على صفحات كتاب الكيمياء المحددة بأرقامها المطبوعة. تقدمك محفوظ على هذا الجهاز فقط.</div></footer>
 <script>
 /* محتوى الدروس. الرموز: {H2O} صيغة، ~1s2~ توزيع، $..$ رياضيات، @..@ قانون بالعربي، *..* مهم */
 const D=(t,d)=>({k:'d',t,d}),L=(t,m,s)=>({k:'l',t,m,s}),U=(...a)=>({k:'u',a}),O=(...a)=>({k:'o',a}),T=(h,...r)=>({k:'t',h,r}),
@@ -881,6 +882,7 @@ function home(){const n=CH.filter(c=>done[c.id]).length,e=Object.values(es).filt
 <section class="wrap sec"><h2>الفصول</h2><p>أنهيت ${n} من 7 فصول، وأتقنت ${e} من ${ES.length} سؤالًا مقاليًّا${best!=null?`، وأعلى درجة لك في الاختبار الكامل ${best}%`:''}.</p><div class="tiles">${CH.map(c=>`<a class="tile" href="#${c.id}"><span><bdi>${c.n}</bdi><bdi>${done[c.id]?'✓ أنهيته':''}</bdi></span><span class="big" style="display:block">${c.sy}</span><b>${c.t}</b><small>ص ${c.pg}</small></a>`).join('')}<a class="tile x" href="#names"><span>تدريب</span><span class="big" style="display:block">Aa</span><b>الأسماء والصيغ</b><small>${NM.length} مركبًا</small></a></div></section>
 <section class="wrap" style="margin-top:36px"><a class="cupb" href="#cup"><span>${CUPS}</span><span><b>كأس الكيمياء</b>سدّد على الجواب الصحيح، واهزم الحارس، وارفع الكأس قبل الاختبار.</span></a></section>
 <section class="wrap sec"><h2>خطة إلى يوم الأحد</h2><div class="days"><div><h3>الخميس</h3><p>«ذاكر معي» للفصول 1 و 2 و 3، ثم أسئلة Mg و Na ونصف القطر.</p></div><div><h3>الجمعة</h3><p>الفصل 4 على مهل لأنه الأكبر، ثم تدريب الأسماء ورسم لويس.</p></div><div><h3>السبت</h3><p>الفصول 5 و 6 و 7، ثم نهائي الكأس، ثم الاختبار الكامل.</p></div></div></section>
+<section class="wrap sec"><a class="ajb" href="#ajr"><b>أجر</b><span>أدعية قبل المذاكرة والاختبار، وتسبيح، ونشر الخير</span></a></section>
 <section class="wrap sec" style="padding-bottom:40px"><h2>ملاحظات على التحديد</h2><ul class="u"><li>نسبة المردود المئوية مذكورة في ورقتك بدون رقم صفحة، وهي في الكتاب ص 194 و 195، فأضفتها.</li><li>التوزيع الإلكتروني شرحه موسع في ص 32 و 34، فأخذت منهما ما يحتاجه سؤال Mg و Na.</li><li>مثال 7-2 لقانون شارل يبدأ ص 266 ويكتمل حله ص 267.</li></ul></section>`}
 
 function chapter(id){const c=CH.find(x=>x.id===id);
@@ -966,6 +968,18 @@ function review(){const L=CH.flatMap(c=>c.ls.flatMap(l=>l.b.filter(b=>b.k==='l')
 <div class="wrap sec" style="padding-bottom:44px"><h2>كل التعاريف</h2>${CH.map(c=>`<h3 style="margin-top:22px;color:var(--pink)">${c.t}</h3>${D.filter(d=>d.c===c.n).map(B).join('')}`).join('')}</div>`;
  const f=()=>{const d=q[i];$('#df').className='flip'+(s?' b':'');$('#df').innerHTML=(s?`<span style="font-size:.8em">${fmt(d.d)}</span>`:d.t)+`<small>${s?'ص '+d.p:`بطاقة ${i+1} من ${q.length}، اضغط للتعريف`}</small>`};$('#df').onclick=()=>{s=1-s;f()};$('#dx').onclick=()=>{i=(i+1)%q.length;s=0;f()};$('#db').onclick=()=>{i=(i-1+q.length)%q.length;s=0;f()};f()}
 
+/* أجر: أدعية بمصادرها، ومسبحة، ونشر الموقع */
+const DUA=[['قبل ما تذاكر','رَبِّ اشْرَحْ لِي صَدْرِي ﴿٢٥﴾ وَيَسِّرْ لِي أَمْرِي ﴿٢٦﴾ وَاحْلُلْ عُقْدَةً مِّن لِّسَانِي ﴿٢٧﴾ يَفْقَهُوا قَوْلِي ﴿٢٨﴾','سورة طه، 25 إلى 28'],['لزيادة العلم','رَّبِّ زِدْنِي عِلْمًا','سورة طه، 114'],['إذا صعب عليك سؤال','اللَّهُمَّ لَا سَهْلَ إِلَّا مَا جَعَلْتَهُ سَهْلًا، وَأَنْتَ تَجْعَلُ الحَزْنَ إِذَا شِئْتَ سَهْلًا','رواه ابن حبان (974)، وصححه الألباني']],ZK=['سبحان الله وبحمده، سبحان الله العظيم','اللهم صلِّ وسلم على نبينا محمد','أستغفر الله وأتوب إليه','لا حول ولا قوة إلا بالله'],SITE='https://btyf190-rgb.github.io/-/kimya/';
+function ajr(){let k=0,z=get('zikr',{});
+ app.innerHTML=`<section class="hero"><div class="wrap" style="display:block"><h1>أجر</h1><p>مذاكرتك نفسها عبادة إذا نويتها لله. قال ﷺ: «من سلك طريقًا يلتمس فيه علمًا، سهّل الله له به طريقًا إلى الجنة» <small>(صحيح مسلم 2699)</small></p></div></section>
+<div class="wrap sec"><h2>أدعية ترافقك</h2>${DUA.map(d=>`<article class="card"><h3 style="color:var(--pink)">${d[0]}</h3><p class="dua">${d[1]}</p><small>${d[2]}</small></article>`).join('')}</div>
+<div class="wrap sec"><h2>سبّح في دقيقة</h2><p>«كلمتان خفيفتان على اللسان، ثقيلتان في الميزان، حبيبتان إلى الرحمن: سبحان الله وبحمده، سبحان الله العظيم» (متفق عليه)</p><div class="act">${ZK.map((x,i)=>`<button class="btn alt" type="button" data-z="${i}">${['التسبيح','الصلاة على النبي','الاستغفار','الحوقلة'][i]}</button>`).join('')}</div><button class="flip" type="button" id="zk"></button><div class="act"><button class="btn alt" type="button" id="zr">تصفير العدّاد</button></div></div>
+<div class="wrap sec" style="padding-bottom:44px"><h2>دلّ غيرك على الخير</h2><p>قال ﷺ: «من دلّ على خير فله مثل أجر فاعله» (صحيح مسلم 1893). أرسل الموقع لزميل يحتاجه.</p><div class="act"><button class="btn pk" type="button" id="cp">انسخ رسالة النشر</button></div><p id="cm" aria-live="polite" style="margin-top:10px"></p><div class="note" style="margin-top:20px"><b>لا تنسنا من دعائك:</b> اللهم انفعنا بما علّمتنا، ووفقنا جميعًا في اختباراتنا، واغفر لنا ولوالدينا ولمن عمل هذا الموقع ومن نشره.</div></div>`;
+ const f=()=>{$('#zk').innerHTML=`${ZK[k]}<span class="big" style="display:block;font-size:56px;color:var(--pinkf)">${z[k]||0}</span><small>اضغط بعد كل مرة</small>`;for(const b of $$('[data-z]')){const o=+b.dataset.z===k;b.className='btn'+(o?'':' alt');b.setAttribute('aria-pressed',o)}};
+ for(const b of $$('[data-z]'))b.onclick=()=>{k=+b.dataset.z;f()};$('#zk').onclick=()=>{z[k]=(z[k]||0)+1;put('zikr',z);f()};$('#zr').onclick=()=>{z[k]=0;put('zikr',z);f()};
+ const msg=`موقع يشرح الكيمياء بصوت ورسم متحرك وأسئلة محلولة، على الصفحات المحددة للاختبار:\n${SITE}\nانشره لمن يحتاجه، والدال على الخير كفاعله.`;
+ $('#cp').onclick=async()=>{try{await navigator.clipboard.writeText(msg);$('#cm').textContent='انتسخت الرسالة، الصقها في أي محادثة.'}catch{$('#cm').innerHTML=msg.replace(/\n/g,'<br>')}};f()}
+
 /* ---------- الاختبار ---------- */
 const pool=()=>[...MCQ.map((q,i)=>({id:'m'+i,c:q[0],t:q[1],o:q[2],r:0,w:q[3],p:q[4]})),...TF.map((q,i)=>({id:'t'+i,c:q[0],t:q[1],o:['صح','خطأ'],r:q[2]?0:1,w:q[3],p:q[4],tf:1}))],BY=Object.fromEntries(pool().map(q=>[q.id,q]));
 if(ex&&!(Array.isArray(ex.ids)&&ex.ids.length&&ex.ids.every(i=>BY[i]&&ex.ord?.[i])))ex=null;
@@ -986,7 +1000,7 @@ function result(){const n=ex.ids.length,bad=ex.ids.filter(i=>!good(i));
 ${bad.length?`<div class="wrap sec" style="padding-bottom:44px"><h2>أخطاؤك وشرحها</h2>${bad.map(i=>{const q=BY[i],a=ex.ans[i];return`<article class="card"><small>${CH[q.c-1].t}، ص ${q.p}</small><p>${fmt(q.t)}</p><div class="fb no">${a==null?'بدون إجابة':'إجابتك: '+fmt(q.o[a])}</div><div class="fb yes"><b>الصحيح: ${fmt(q.o[q.r])}</b><br>${fmt(q.w)}</div><div class="act">${vbtn(i)}</div></article>`}).join('')}</div>`:''}`;
  if(bad.length)$('#ag').onclick=()=>{begin(bad.map(i=>BY[i]),'now',0);exam();scrollTo(0,0)};$('#nw').onclick=()=>{ex=null;keep();start();scrollTo(0,0)}}
 
-function route(){const h=location.hash.slice(1)||'home',P={home,essay,easy,cup,names,review,exam};/^c[1-7]$/.test(h)?chapter(h):(P[h]||home)();const k=/^c\d|names/.test(h)?'home':h;for(const a of $$('nav a'))a.getAttribute('href')==='#'+k?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');mount(app);scrollTo(0,0)}
+function route(){const h=location.hash.slice(1)||'home',P={home,essay,easy,cup,ajr,names,review,exam};/^c[1-7]$/.test(h)?chapter(h):(P[h]||home)();const k=/^c\d|names/.test(h)?'home':h;for(const a of $$('nav a'))a.getAttribute('href')==='#'+k?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');mount(app);scrollTo(0,0)}
 addEventListener('hashchange',route);route();
 }
 </script>
