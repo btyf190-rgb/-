@@ -104,6 +104,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--pinkf);direction:ltr
 .mhd .mq{cursor:pointer}.mhd .mq:not(.r) .mx{background:var(--pinkf);color:transparent;border-radius:6px;padding:2px 10px;box-decoration-break:clone;-webkit-box-decoration-break:clone}.mhd .mq:not(.r) .mx *{color:transparent!important;border-color:transparent!important}
 .ptw{background:var(--fill);color:#fff;border-radius:8px;padding:14px 10px;max-width:640px}.pt{direction:ltr;display:grid;gap:4px}.pr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) minmax(0,1.5fr) repeat(6,minmax(0,1fr));gap:4px;position:relative}.pt button{min-height:42px;padding:0;border:0;border-radius:5px;font-weight:700;font-size:16px;grid-row:1}.kf{background:#9fd0ff;color:#06264f}.kn{background:#ffb0cc;color:#3b0a20}.ks{background:#fff;color:#0b1a2e}.pt .on{outline:3px solid #fff;outline-offset:1px}.tr{grid-column:3;grid-row:1;display:grid;place-items:center;text-align:center;font-size:12px;line-height:1.4;font-weight:700;background:#9fd0ff;color:#06264f;border-radius:5px;direction:rtl}.lg{margin-top:12px;font-size:15px}.lg i{display:inline-block;width:16px;height:16px;border-radius:4px;vertical-align:-2px;margin-inline:10px 4px}#ei{font-size:19px;text-align:center;margin-top:8px}#ei b{color:#ffb0cc}
 .kd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.kd div{border:2px solid var(--blue);border-radius:8px;padding:12px 6px;text-align:center;line-height:1.7}.kd b{display:block}.kd span{display:block;font:700 21px/1.6 "Readex Pro",Tahoma,sans-serif;color:var(--pink)}.kd small{display:block;font-size:14px;color:var(--soft)}.kf1{text-align:center;font:700 clamp(52px,16vw,84px)/1.5 "Readex Pro",Tahoma,sans-serif;color:var(--blue)}
+.bite .ek{font-size:21px;line-height:1.9;font-weight:600;margin-top:8px}.bite .ek b{color:#ffb0cc}
 .ta{display:block;width:100%;min-height:130px;margin-top:12px;padding:12px;font-size:16px;background:var(--bg);border:1.5px solid var(--soft);border-radius:8px;resize:vertical}
 /* الاختبار */
 .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}@media(max-width:560px){.opts{grid-template-columns:minmax(0,1fr)}.opts.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -1126,6 +1127,29 @@ window.KT=s=>'H C N O F P S Cl Se Br I He Ne Ar Kr Xe Rn'.split(' ').includes(s)
 window.KC=[['NaCl',0,'{Na} فلز و {Cl} لافلز.','كلوريد الصوديوم'],['CaO',0,'{Ca} فلز و {O} لافلز، فلا نقول «أول أكسيد».','أكسيد الكالسيوم'],['MgCl2',0,'{Mg} فلز و {Cl} لافلز.','كلوريد الماغنسيوم'],['Al2O3',0,'{Al} فلز و {O} لافلز.','أكسيد الألومنيوم'],['K2O',0,'{K} فلز و {O} لافلز.','أكسيد البوتاسيوم'],['FeO',0,'{Fe} فلز انتقالي و {O} لافلز، فنكتب رقمًا رومانيًّا.','أكسيد الحديد (II)'],['NaOH',0,'أوله فلز {Na} ومعه الأيون {OH^-}.','هيدروكسيد الصوديوم'],['Cu(NO3)2',0,'أوله فلز {Cu} ومعه أيون النترات.','نترات النحاس (II)'],['Ca3(PO4)2',0,'أوله فلز {Ca} ومعه أيون الفوسفات.','فوسفات الكالسيوم'],['(NH4)2S',0,'فخ! ما فيه فلز، لكن {NH4^+} أيون موجب ويشتغل شغل الفلز.','كبريتيد الأمونيوم'],['NH4ClO4',0,'فخ! {NH4^+} أيون موجب، فالمركب أيوني.','بيركلورات الأمونيوم'],
 ['CO',1,'{C} و {O} كلاهما لافلز، فنستخدم البادئات.','أول أكسيد الكربون'],['CO2',1,'{C} و {O} كلاهما لافلز.','ثاني أكسيد الكربون'],['SO3',1,'{S} و {O} كلاهما لافلز.','ثالث أكسيد الكبريت'],['N2O',1,'{N} و {O} كلاهما لافلز.','أكسيد ثنائي النيتروجين'],['P2O5',1,'{P} و {O} كلاهما لافلز.','خماسي أكسيد ثنائي الفوسفور'],['NF3',1,'{N} و {F} كلاهما لافلز.','ثلاثي فلوريد النيتروجين'],['CCl4',1,'{C} و {Cl} كلاهما لافلز.','رابع كلوريد الكربون'],['NH3',1,'{N} و {H} كلاهما لافلز، و H ليست في الأول فهو ليس حمضًا.','أمونيا'],['CH4',1,'{C} و {H} كلاهما لافلز، و H ليست في الأول.','ميثان'],['S2F10',1,'{S} و {F} كلاهما لافلز.','عشاري فلوريد ثنائي الكبريت'],
 ['HCl',2,'أول الصيغة H، وما فيه أكسجين، فنقول «هيدرو».','حمض الهيدروكلوريك'],['HI',2,'أول الصيغة H، وما فيه أكسجين.','حمض الهيدرويوديك'],['H2S',2,'أول الصيغة H، وما فيه أكسجين.','حمض الهيدروكبريتيك'],['HNO3',2,'أول الصيغة H ومعه نترات: ات تصير يك.','حمض النيتريك'],['H2SO4',2,'أول الصيغة H ومعه كبريتات: ات تصير يك.','حمض الكبريتيك'],['HClO2',2,'أول الصيغة H ومعه كلوريت: يت تصير وز.','حمض الكلوروز']];
+
+/* المقالي: سؤالان إضافيان ثم ترتيب القسم على ورقة التحديد */
+ES.push(['كتابة صيغ المركبات الأيونية','96','اكتب صيغة المركب الناتج من: {Mg} مع {Cl} ، {Al} مع {O} ، {Na} مع {Br} ، {K} مع {S}',['اكتب الموجب أولًا ومعه شحنته، ثم السالب وشحنته.','{Mg^2+} و {Cl^-} ، {Al^3+} و {O^2-} ، {Na^+} و {Br^-} ، {K^+} و {S^2-}','بدّل الأرقام: رقم كل شحنة ينزل تحت العنصر الثاني، بدون الإشارة.'],'{MgCl2} ، {Al2O3} ، {NaBr} ، {K2S}'],
+['درجة كلفن','266','صح أم خطأ: تُستخدم درجة الحرارة بالكلفن في قوانين الغازات. ثم حوّل $27 °C$ إلى كلفن.',['قوانين الغازات كلها بالكلفن.','$T_K = 273 + T_C$ ، أي $273 + 27$'],'صح. و $27 °C = 300 K$']);
+VM.e.push('cross:Mg,2,Cl,1','kel');
+/* [العنوان، الصفحة، ما تحفظه، أرقام أسئلته، 1 = رمز عليه] */
+window.EG=[
+['رسم تركيب لويس','132 و 133',['*المركز*، ثم *اجمع*، ثم *اقسم على 2*، ثم *ارسم الروابط*، ثم *وزّع الباقي*.','C عنده 4، و N عنده 5، و O عنده 6، و F عنده 7، و H عنده 1.'],[12,13,14]],
+['الجزيئات: من الاسم للصيغة والعكس','126',['الرقم تحت العنصر هو البادئة: أول، ثاني، ثالث، رابع، خامس.','العنصر الثاني في الصيغة نقوله *أولًا* في الاسم.'],[6,7]],
+['تسمية الأحماض والجداول الخضراء','128 و 129',['ما فيه أكسجين: *هيدرو...يك*','فيه أكسجين: *ات تصير يك*، و *يت تصير وز*'],[8,10,11]],
+['كتابة صيغة المركبات','96',['شحنات المجموعات: 1 = $+1$ ، 2 = $+2$ ، 15 = $-3$ ، 16 = $-2$ ، 17 = $-1$','*بدّل* أرقام الشحنات، ثم اختصر إذا تساوت.'],[24]],
+['الأحماض الأكسجينية: سؤال 21 و 22','129',['{ClO2^-} كلوريت، و {SO4^2-} كبريتات.','*يت تصير وز*، و *ات تصير يك*.'],[9]],
+['تسمية الصيغ الكيميائية','96',['أوله لافلز: *ببادئة*، مثل أول أكسيد الكربون.','أوله فلز: *بدون بادئة*، مثل أكسيد الكالسيوم.'],[4,5]],
+['التوزيع الإلكتروني لـ {Mg} و {Na}','30',['الترتيب: $1s → 2s → 2p → 3s$ ، و s تاخذ 2 و p تاخذ 6.','*الدورة* = أكبر رقم. *الفئة* = آخر حرف. *المجموعة* في فئة s = عدد إلكتروناتها.'],[0,1],1],
+['نصف القطر','64',['عبر الدورة يمينًا *يقل*: شحنة النواة تزيد والمستوى نفسه.','نزولًا في المجموعة *يزيد*: عدد المستويات يزيد.'],[2,3]],
+['نوع التهجين في {CH4} و {PH3}','142',['عدّ الروابط والأزواج غير الرابطة حول المركز: 4 تعني $sp^3$.','الاثنان *$sp^3$*، والشكل هو اللي يختلف.'],[15]],
+['جدول فرق الكهروسالبية','145',['صفر: *غير قطبية*. أقل من 0.4: *تساهمية غالبًا*.','من 0.4 إلى 1.7: *قطبية*. أكبر من 1.7: *أيونية غالبًا*.'],[16]],
+['قانون شارل مع التعريف','266',['$[V_1|T_1] = [V_2|T_2]$','ثلاث كلمات لازم تكتبها: *طرديًّا*، *بالكلفن*، *عند ثبوت الضغط*.'],[20]],
+['حسابات المولات ومثال 7-5','182 و 183',['مولات المجهول = مولات المعلوم × النسبة المولية.','النسبة من أرقام المعادلة: *المطلوب فوق* والمعلوم تحت.'],[17,18]],
+['نسبة المردود المئوية','195',['@[المردود الفعلي|المردود النظري] × 100@','*الفعلي فوق*، والنظري تحت.'],[19]],
+['تعريف قانون جاي لوساك','268',['$[P_1|T_1] = [P_2|T_2]$','مثل شارل، بدّل الحجم بالضغط، والثابت هو *الحجم*.'],[21]],
+['درجة كلفن للغازات','266',['تُستخدم الكلفن في قوانين الغازات: *صح*','$T_K = 273 + T_C$'],[25]],
+['الغاز المثالي ومثال 7-6','275 و 276',['$P V = n R T$','الضغط بوحدة atm؟ استخدم *$R = 0.0821$*.'],[22,23]]];
 </script><script>{
 const app=document.getElementById('app'),$=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const get=(k,d)=>{try{return JSON.parse(localStorage.getItem('chem-'+k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem('chem-'+k,JSON.stringify(v))}catch{}};
@@ -1170,11 +1194,17 @@ ${c.ls.map((l,i)=>`<section class="les" id="l${i}"><h2><small>ص ${l.p}${l.hot?'
  const d=$('#dn'),lab=()=>d.textContent=done[id]?'✓ أنهيته (إلغاء)':'علّمه كمنتهي';lab();d.onclick=()=>{done[id]?delete done[id]:done[id]=1;put('done',done);lab()};
  $('#qz').onclick=()=>{begin(pool().filter(q=>q.c===c.n),'now',0);location.hash='exam'};bindShow();bindChk()}
 
-function essay(){const cnt=()=>Object.values(es).filter(x=>x.ok).length;
- app.innerHTML=`<div class="wrap sec"><h1>الأسئلة المقالية</h1><p>كل بند في ورقة التحديد له سؤال هنا وبنفس الأهمية. حلّه بنفسك، ثم أظهر الحل، أو شاهد شرحه المتحرك.</p><p id="ec"></p><div class="bar"><i id="eb"></i></div>
-${ES.map((q,i)=>`<article class="card"><small>${q[1]==='مهم جدًّا'?'<span class="hot">مهم جدًّا</span>':'ص '+q[1]}</small><h3>${i+1}. ${q[0]}</h3><p>${fmt(q[2])}</p><textarea id="t${i}" aria-label="حلك للسؤال ${i+1}" placeholder="اكتب حلك هنا، أو حلّه على ورقة"></textarea>${sol('e'+i,q[3],q[4],q[5],'e'+i)}<div class="act" style="margin-top:10px"><button class="btn" type="button" data-ok="${i}"></button></div></article>`).join('')}<div style="height:36px"></div></div>`;
- const upd=()=>{$('#ec').textContent=`أتقنت ${cnt()} من ${ES.length}`;$('#eb').style.width=cnt()/ES.length*100+'%';for(const b of $$('[data-ok]')){const o=es[b.dataset.ok]?.ok;b.textContent=o?'✓ أتقنته':'أتقنته';b.className='btn'+(o?'':' alt');b.setAttribute('aria-pressed',!!o)}};
- ES.forEach((_,i)=>{const t=$('#t'+i);t.value=es[i]?.t||'';t.oninput=()=>{es[i]={...es[i],t:t.value};put('essay',es)}});for(const b of $$('[data-ok]'))b.onclick=()=>{const i=b.dataset.ok;es[i]={...es[i],ok:!es[i]?.ok};put('essay',es);upd()};upd();bindShow()}
+const egd=g=>g[3].filter(i=>es[i]?.ok).length;
+function essay(){const n=EG.filter(g=>egd(g)===g[3].length).length;
+ app.innerHTML=`<section class="chh"><div class="wrap" style="display:block"><h1>المقالي والمسائل</h1><p>${EG.length} بند من ورقة التحديد، بنفس ترتيبها. افتح بند واحد، احفظ سطرينه، ثم حل سؤاله.</p><p style="font-weight:700;color:var(--pinkf)">أتقنت ${n} من ${EG.length}</p><div class="bar" style="background:#ffffff40"><i style="width:${n/EG.length*100}%;background:var(--pinkf)"></i></div></div></section>
+<div class="wrap" style="padding-block:20px 44px">${EG.map((g,i)=>{const d=egd(g)===g[3].length;return`<a class="ezr" href="#e${i+1}" style="text-decoration:none;color:var(--ink)${g[4]?';border-color:var(--pink)':''}"><b>${i+1}. ${fmt(g[0])}</b>${go(d?'راجع':'افتح')}<span class="st">${d?'✓ أتقنته':'ص '+g[1]}${g[4]?' <span class="hot">رمز عليه</span>':''}</span></a>`}).join('')}</div>`}
+function essItem(n){const g=EG[n-1];if(!g)return essay();
+ app.innerHTML=`<div class="wrap sec" style="padding-bottom:44px"><p><a class="lk" href="#essay">كل البنود</a> البند ${n} من ${EG.length}</p><div class="bar" style="margin-top:4px"><i style="width:${n/EG.length*100}%"></i></div><h1 style="margin-top:16px">${fmt(g[0])}</h1><p>ص ${g[1]}${g[4]?' <span class="hot">رمز عليه</span>':''}</p>
+<div class="bite" style="margin-top:14px"><p>احفظ هذا بس</p>${g[2].map(x=>`<p class="ek">${fmt(x)}</p>`).join('')}</div>
+<h2 style="margin-top:28px">${g[3].length>1?'أسئلته':'سؤاله'}</h2>${g[3].map((i,k)=>{const q=ES[i];return`<article class="card"><h3>${g[3].length>1?k+1+'. ':''}${q[0]}</h3><p>${fmt(q[2])}</p><textarea id="t${i}" aria-label="حلك" placeholder="حلّه على ورقة، أو اكتبه هنا"></textarea>${sol('e'+i,q[3],q[4],q[5],'e'+i)}<div class="act" style="margin-top:10px"><button class="btn" type="button" data-ok="${i}"></button></div></article>`}).join('')}
+<div class="act">${n<EG.length?`<a class="btn pk" href="#e${n+1}">البند التالي</a>`:'<a class="btn pk" href="#essay">خلصت، شف القائمة</a>'}${n>1?`<a class="btn alt" href="#e${n-1}">السابق</a>`:''}</div></div>`;
+ const upd=()=>{for(const b of $$('[data-ok]')){const o=es[b.dataset.ok]?.ok;b.textContent=o?'✓ أتقنته':'أتقنته';b.className='btn'+(o?'':' alt');b.setAttribute('aria-pressed',!!o)}};
+ for(const i of g[3]){const t=$('#t'+i);t.value=es[i]?.t||'';t.oninput=()=>{es[i]={...es[i],t:t.value};put('essay',es)}}for(const b of $$('[data-ok]'))b.onclick=()=>{const i=b.dataset.ok;es[i]={...es[i],ok:!es[i]?.ok};put('essay',es);upd()};upd();bindShow()}
 
 /* ذاكر معي: معلومة قصيرة ثم سؤالها، والخطأ يرجع في آخر الدور */
 let ez=get('easy',{});
@@ -1343,7 +1373,7 @@ ${bad.length?`<h2 style="margin-top:34px">أخطاؤك في الاختيار</h2
  const st=f=>{t4={f,m:t4.m,i:0,a:{},r:{},x:{},ord:T4[0].q.map(()=>mix([0,1,2,3]))};ksv();test4();scrollTo(0,0)};if($('#n2'))$('#n2').onclick=()=>st(t4.f+1);$('#re').onclick=()=>st(t4.f);t4bk();
  for(const a of $$('[data-l]'))a.onclick=()=>{const l=a.dataset.l;addEventListener('hashchange',()=>setTimeout(()=>document.getElementById('l'+l)?.scrollIntoView(),0),{once:true})}}
 
-function route(){const h=location.hash.slice(1)||'home',P={home,sum:sums,must,kind,t4:test4,base,essay,easy,cup,ajr,names,review,exam};/^c[1-7]$/.test(h)?chapter(h):/^s[1-7]$/.test(h)?sumry(+h[1]):(P[h]||home)();const k=/^[cst]\d|names|base|^sum|^must|^kind/.test(h)?'home':h;for(const a of $$('nav a'))a.getAttribute('href')==='#'+k?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');mount(app);scrollTo(0,0)}
+function route(){const h=location.hash.slice(1)||'home',P={home,sum:sums,must,kind,t4:test4,base,essay,easy,cup,ajr,names,review,exam};/^c[1-7]$/.test(h)?chapter(h):/^s[1-7]$/.test(h)?sumry(+h[1]):/^e\d+$/.test(h)?essItem(+h.slice(1)):(P[h]||home)();const k=/^[cst]\d|names|base|^sum|^must|^kind/.test(h)?'home':/^e\d+$/.test(h)?'essay':h;for(const a of $$('nav a'))a.getAttribute('href')==='#'+k?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');mount(app);scrollTo(0,0)}
 addEventListener('hashchange',route);route();
 }
 </script>
